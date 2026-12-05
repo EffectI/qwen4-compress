@@ -1,0 +1,17 @@
+# 모델 파일과 외부 도구는 Git 에 올리지 않는다 (용량이 큼, 해시는 results/ 에 기록)
+models/
+*.gguf
+*.safetensors
+*.bin
+
+# 외부에서 받은 도구, 가상환경, 빌드 산출물
+tools/
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+
+# 비밀값
+.env
+*.key
