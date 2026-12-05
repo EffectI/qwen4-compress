@@ -1,0 +1,22 @@
+# 응답만 받는다. 채점(코드 실행)은 scripts/score_humaneval.py 가 격리된 컨테이너에서 한다.
+task: q4_humaneval
+dataset_path: json
+dataset_kwargs:
+  data_files:
+    test: data/eval/humaneval.jsonl
+test_split: test
+output_type: generate_until
+doc_to_text: !function utils.humaneval_text
+doc_to_target: task_id
+num_fewshot: 0
+generation_kwargs:
+  until: ["<|endoftext|>"]
+  max_gen_toks: 4096
+  do_sample: false
+  temperature: 0.0
+metric_list:
+  - metric: !function utils.not_scored_here
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0
