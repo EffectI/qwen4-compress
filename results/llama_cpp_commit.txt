@@ -1,0 +1,7 @@
+commit=a105b192467c08611c1a00aec4f322bb947275ee
+commit_date=2026-12-05T11:13:38+08:00
+describe=b13004
+built_at=2026-12-05T16:12:01Z
+cmake_flags=-DGGML_CUDA=ON -DCMAKE_BUILD_TYPE=Release -DLLAMA_CURL=OFF
+version: version: 1.1.1-dev (build 13004, commit a105b1924)
+version: built with GNU 13.3.0 for Linux aarch64
