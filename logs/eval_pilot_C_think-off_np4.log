@@ -1,0 +1,40 @@
+2026-12-05:17:02:16 WARNING  [config.evaluate_config:337] --limit SHOULD ONLY BE USED FOR TESTING. REAL METRICS SHOULD NOT BE COMPUTED USING LIMIT.
+2026-12-05:17:02:16 INFO     [config.evaluate_config:357] Using default fewshot_as_multiturn=True.
+2026-12-05:17:02:19 INFO     [_cli.run:391] Including path: scripts/lm_eval_tasks
+2026-12-05:17:02:19 INFO     [_cli.run:392] Selected Tasks: ['q4_mmlu_pro', 'q4_gsm8k', 'q4_kmmlu', 'q4_humaneval']
+2026-12-05:17:02:19 INFO     [evaluator:214] Setting random seed to 1234 | Setting numpy seed to 1234 | Setting torch manual seed to 1234 | Setting fewshot manual seed to 1234
+2026-12-05:17:02:19 INFO     [evaluator:239] Initializing local-chat-completions model, with arguments: {'model': 'pilot_C_think-off_np4', 'base_url': 'http://127.0.0.1:8090/v1/chat/completions', 'num_concurrent': 4, 'max_retries': 3, 'timeout': 3600, 'seed': 1234}
+2026-12-05:17:02:19 INFO     [models.api_models:176] Using max length 2048 - 1
+2026-12-05:17:02:19 INFO     [models.api_models:197] Using tokenizer None
+2026-12-05:17:02:20 INFO     [evaluator_utils:472] Selected tasks:
+2026-12-05:17:02:20 INFO     [evaluator_utils:506] Task: q4_gsm8k (scripts/lm_eval_tasks/q4_gsm8k.yaml)
+2026-12-05:17:02:20 INFO     [evaluator_utils:506] Task: q4_humaneval (scripts/lm_eval_tasks/q4_humaneval.yaml)
+2026-12-05:17:02:20 INFO     [evaluator_utils:506] Task: q4_kmmlu (scripts/lm_eval_tasks/q4_kmmlu.yaml)
+2026-12-05:17:02:20 INFO     [evaluator_utils:506] Task: q4_mmlu_pro (scripts/lm_eval_tasks/q4_mmlu_pro.yaml)
+2026-12-05:17:02:20 INFO     [evaluator:314] q4_mmlu_pro: Using gen_kwargs: {'until': ['<|endoftext|>'], 'max_gen_toks': 4096, 'do_sample': False, 'temperature': 0.0}
+2026-12-05:17:02:20 INFO     [evaluator:314] q4_gsm8k: Using gen_kwargs: {'until': ['<|endoftext|>'], 'max_gen_toks': 4096, 'do_sample': False, 'temperature': 0.0}
+2026-12-05:17:02:20 INFO     [evaluator:314] q4_kmmlu: Using gen_kwargs: {'until': ['<|endoftext|>'], 'max_gen_toks': 4096, 'do_sample': False, 'temperature': 0.0}
+2026-12-05:17:02:20 INFO     [evaluator:314] q4_humaneval: Using gen_kwargs: {'until': ['<|endoftext|>'], 'max_gen_toks': 4096, 'do_sample': False, 'temperature': 0.0}
+2026-12-05:17:02:20 INFO     [api.task:312] Building contexts for q4_mmlu_pro on rank 0...
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 47554.47it/s]
+2026-12-05:17:02:20 INFO     [api.task:312] Building contexts for q4_gsm8k on rank 0...
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 81442.80it/s]
+2026-12-05:17:02:20 INFO     [api.task:312] Building contexts for q4_kmmlu on rank 0...
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 89051.04it/s]
+2026-12-05:17:02:20 INFO     [api.task:312] Building contexts for q4_humaneval on rank 0...
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 85077.16it/s]
+2026-12-05:17:02:20 INFO     [evaluator:589] Running generate_until requests
+2026-12-05:17:02:20 INFO     [models.api_models:752] Tokenized requests are disabled. Context + generation length is not checked.
+Requesting API:   0%|          | 0/40 [00:00<?, ?it/s]Requesting API:   2%|▎         | 1/40 [00:08<05:19,  8.20s/it]Requesting API:   5%|▌         | 2/40 [00:09<02:47,  4.41s/it]Requesting API:   8%|▊         | 3/40 [00:11<02:01,  3.29s/it]Requesting API:  10%|█         | 4/40 [00:14<01:54,  3.19s/it]Requesting API:  12%|█▎        | 5/40 [00:19<02:10,  3.73s/it]Requesting API:  15%|█▌        | 6/40 [00:22<01:56,  3.42s/it]Requesting API:  18%|█▊        | 7/40 [00:23<01:25,  2.60s/it]Requesting API:  20%|██        | 8/40 [00:24<01:10,  2.22s/it]Requesting API:  22%|██▎       | 9/40 [00:28<01:24,  2.72s/it]Requesting API:  25%|██▌       | 10/40 [00:31<01:24,  2.81s/it]Requesting API:  28%|██▊       | 11/40 [00:35<01:28,  3.06s/it]Requesting API:  30%|███       | 12/40 [00:36<01:14,  2.66s/it]Requesting API:  32%|███▎      | 13/40 [00:39<01:08,  2.55s/it]Requesting API:  35%|███▌      | 14/40 [00:42<01:09,  2.68s/it]Requesting API:  38%|███▊      | 15/40 [00:42<00:49,  1.96s/it]Requesting API:  40%|████      | 16/40 [00:47<01:09,  2.88s/it]Requesting API:  42%|████▎     | 17/40 [00:48<00:50,  2.20s/it]Requesting API:  45%|████▌     | 18/40 [00:50<00:51,  2.34s/it]Requesting API:  48%|████▊     | 19/40 [00:52<00:41,  2.00s/it]Requesting API:  50%|█████     | 20/40 [00:53<00:35,  1.77s/it]Requesting API:  52%|█████▎    | 21/40 [00:54<00:28,  1.52s/it]Requesting API:  55%|█████▌    | 22/40 [00:59<00:46,  2.57s/it]Requesting API:  57%|█████▊    | 23/40 [01:01<00:40,  2.38s/it]Requesting API:  60%|██████    | 24/40 [01:01<00:27,  1.75s/it]Requesting API:  62%|██████▎   | 25/40 [01:04<00:31,  2.11s/it]Requesting API:  65%|██████▌   | 26/40 [01:05<00:26,  1.88s/it]Requesting API:  68%|██████▊   | 27/40 [01:07<00:22,  1.75s/it]Requesting API:  70%|███████   | 28/40 [01:08<00:19,  1.65s/it]Requesting API:  72%|███████▎  | 29/40 [01:11<00:20,  1.89s/it]Requesting API:  75%|███████▌  | 30/40 [01:13<00:19,  1.94s/it]Requesting API:  78%|███████▊  | 31/40 [01:14<00:15,  1.77s/it]Requesting API:  80%|████████  | 32/40 [01:16<00:13,  1.70s/it]Requesting API:  82%|████████▎ | 33/40 [01:18<00:13,  1.97s/it]Requesting API:  85%|████████▌ | 34/40 [01:19<00:09,  1.61s/it]Requesting API:  88%|████████▊ | 35/40 [01:20<00:06,  1.32s/it]Requesting API:  90%|█████████ | 36/40 [01:21<00:05,  1.31s/it]Requesting API:  92%|█████████▎| 37/40 [01:23<00:04,  1.55s/it]Requesting API:  95%|█████████▌| 38/40 [01:25<00:03,  1.68s/it]Requesting API:  98%|█████████▊| 39/40 [01:26<00:01,  1.53s/it]Requesting API: 100%|██████████| 40/40 [01:26<00:00,  1.15s/it]Requesting API: 100%|██████████| 40/40 [01:26<00:00,  2.17s/it]
+2026-12-05:17:03:47 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
+2026-12-05:17:03:47 INFO     [loggers.evaluation_tracker:119] Saving per-task samples to results/raw/pilot_C_think-off_np4/pilot_C_think-off_np4/*.jsonl
+local-chat-completions ({'model': 'pilot_C_think-off_np4', 'base_url': 'http://127.0.0.1:8090/v1/chat/completions', 'num_concurrent': 4, 'max_retries': 3, 'timeout': 3600, 'seed': 1234}), gen_kwargs: ({}), limit: 10.0, num_fewshot: None, batch_size: 1
+|   Tasks    |Version|Filter |n-shot|    Metric     |   |Value|   |Stderr|
+|------------|------:|-------|-----:|---------------|---|----:|---|-----:|
+|q4_gsm8k    |      1|extract|     0|exact_match    |↑  |  1.0|±  |0.0000|
+|q4_humaneval|      1|none   |     0|not_scored_here|↑  |  0.0|±  |0.0000|
+|q4_kmmlu    |      1|extract|     0|exact_match    |↑  |  0.5|±  |0.1667|
+|q4_mmlu_pro |      1|extract|     0|exact_match    |↑  |  0.9|±  |0.1000|
+
+lm-eval 소요: 91초
+HumanEval pass@1 = 9/10 = 0.9000

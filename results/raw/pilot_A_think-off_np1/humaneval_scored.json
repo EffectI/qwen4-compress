@@ -1,0 +1,51 @@
+{
+ "samples_file": "results/raw/pilot_A_think-off_np1/pilot_A_think-off_np1/samples_q4_humaneval_2026-12-05T16-58-36.671464.jsonl",
+ "sandbox_image": "spark-llm-sandbox:latest",
+ "sandbox_image_id": "sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d",
+ "timeout_s": 10,
+ "n": 10,
+ "passed": 9,
+ "pass_at_1": 0.9,
+ "items": {
+  "humaneval/HumanEval/0": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/1": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/2": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/3": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/4": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/5": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/6": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/7": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/8": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/9": {
+   "passed": false,
+   "error": "4, in <module>\n    check(rolling_max)\n  File \"/tmp/tmp9rikom94/prog.py\", line 28, in check\n    assert candidate([]) == []\n           ^^^^^^^^^^^^^\n  File \"/tmp/tmp9rikom94/prog.py\", line 11, in rolling_max\n    current_max = numbers[0]\n                  ~~~~~~~^^^\nIndexError: list index out of range\n"
+  }
+ }
+}

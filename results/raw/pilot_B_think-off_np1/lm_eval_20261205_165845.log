@@ -1,0 +1,40 @@
+2026-12-05:16:58:45 WARNING  [config.evaluate_config:337] --limit SHOULD ONLY BE USED FOR TESTING. REAL METRICS SHOULD NOT BE COMPUTED USING LIMIT.
+2026-12-05:16:58:45 INFO     [config.evaluate_config:357] Using default fewshot_as_multiturn=True.
+2026-12-05:16:58:48 INFO     [_cli.run:391] Including path: scripts/lm_eval_tasks
+2026-12-05:16:58:48 INFO     [_cli.run:392] Selected Tasks: ['q4_mmlu_pro', 'q4_gsm8k', 'q4_kmmlu', 'q4_humaneval']
+2026-12-05:16:58:48 INFO     [evaluator:214] Setting random seed to 1234 | Setting numpy seed to 1234 | Setting torch manual seed to 1234 | Setting fewshot manual seed to 1234
+2026-12-05:16:58:48 INFO     [evaluator:239] Initializing local-chat-completions model, with arguments: {'model': 'pilot_B_think-off_np1', 'base_url': 'http://127.0.0.1:8090/v1/chat/completions', 'num_concurrent': 1, 'max_retries': 3, 'timeout': 3600, 'seed': 1234}
+2026-12-05:16:58:48 INFO     [models.api_models:176] Using max length 2048 - 1
+2026-12-05:16:58:48 INFO     [models.api_models:179] Concurrent requests are disabled. To enable concurrent requests, set `num_concurrent` > 1.
+2026-12-05:16:58:48 INFO     [models.api_models:197] Using tokenizer None
+2026-12-05:16:58:49 INFO     [evaluator_utils:472] Selected tasks:
+2026-12-05:16:58:49 INFO     [evaluator_utils:506] Task: q4_gsm8k (scripts/lm_eval_tasks/q4_gsm8k.yaml)
+2026-12-05:16:58:49 INFO     [evaluator_utils:506] Task: q4_humaneval (scripts/lm_eval_tasks/q4_humaneval.yaml)
+2026-12-05:16:58:49 INFO     [evaluator_utils:506] Task: q4_kmmlu (scripts/lm_eval_tasks/q4_kmmlu.yaml)
+2026-12-05:16:58:49 INFO     [evaluator_utils:506] Task: q4_mmlu_pro (scripts/lm_eval_tasks/q4_mmlu_pro.yaml)
+2026-12-05:16:58:49 INFO     [evaluator:314] q4_mmlu_pro: Using gen_kwargs: {'until': ['<|endoftext|>'], 'max_gen_toks': 4096, 'do_sample': False, 'temperature': 0.0}
+2026-12-05:16:58:49 INFO     [evaluator:314] q4_gsm8k: Using gen_kwargs: {'until': ['<|endoftext|>'], 'max_gen_toks': 4096, 'do_sample': False, 'temperature': 0.0}
+2026-12-05:16:58:49 INFO     [evaluator:314] q4_kmmlu: Using gen_kwargs: {'until': ['<|endoftext|>'], 'max_gen_toks': 4096, 'do_sample': False, 'temperature': 0.0}
+2026-12-05:16:58:49 INFO     [evaluator:314] q4_humaneval: Using gen_kwargs: {'until': ['<|endoftext|>'], 'max_gen_toks': 4096, 'do_sample': False, 'temperature': 0.0}
+2026-12-05:16:58:49 INFO     [api.task:312] Building contexts for q4_mmlu_pro on rank 0...
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 47074.12it/s]
+2026-12-05:16:58:49 INFO     [api.task:312] Building contexts for q4_gsm8k on rank 0...
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 81442.80it/s]
+2026-12-05:16:58:49 INFO     [api.task:312] Building contexts for q4_kmmlu on rank 0...
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 87930.90it/s]
+2026-12-05:16:58:49 INFO     [api.task:312] Building contexts for q4_humaneval on rank 0...
+  0%|          | 0/10 [00:00<?, ?it/s]100%|██████████| 10/10 [00:00<00:00, 85598.04it/s]
+2026-12-05:16:58:49 INFO     [evaluator:589] Running generate_until requests
+2026-12-05:16:58:49 INFO     [models.api_models:752] Tokenized requests are disabled. Context + generation length is not checked.
+Requesting API:   0%|          | 0/40 [00:00<?, ?it/s]2026-12-05:16:58:49 WARNING  [models.api_models:375] Cannot determine EOS string to pass to stop sequence. Manually set by passing `eos_string` to model_args.
+Requesting API:   2%|▎         | 1/40 [00:05<03:27,  5.33s/it]Requesting API:   5%|▌         | 2/40 [00:08<02:35,  4.09s/it]Requesting API:   8%|▊         | 3/40 [00:16<03:30,  5.68s/it]Requesting API:  10%|█         | 4/40 [00:24<04:04,  6.80s/it]Requesting API:  12%|█▎        | 5/40 [00:33<04:29,  7.71s/it]Requesting API:  15%|█▌        | 6/40 [00:41<04:24,  7.77s/it]Requesting API:  18%|█▊        | 7/40 [00:45<03:28,  6.31s/it]Requesting API:  20%|██        | 8/40 [00:49<03:02,  5.71s/it]Requesting API:  22%|██▎       | 9/40 [00:58<03:27,  6.69s/it]Requesting API:  25%|██▌       | 10/40 [01:07<03:42,  7.40s/it]Requesting API:  28%|██▊       | 11/40 [01:12<03:15,  6.76s/it]Requesting API:  30%|███       | 12/40 [01:17<02:55,  6.27s/it]Requesting API:  32%|███▎      | 13/40 [01:23<02:43,  6.06s/it]Requesting API:  35%|███▌      | 14/40 [01:29<02:38,  6.10s/it]Requesting API:  38%|███▊      | 15/40 [01:33<02:12,  5.29s/it]Requesting API:  40%|████      | 16/40 [01:38<02:08,  5.34s/it]Requesting API:  42%|████▎     | 17/40 [01:44<02:09,  5.64s/it]Requesting API:  45%|████▌     | 18/40 [01:50<02:07,  5.78s/it]Requesting API:  48%|████▊     | 19/40 [01:55<01:51,  5.30s/it]Requesting API:  50%|█████     | 20/40 [02:01<01:50,  5.54s/it]Requesting API:  52%|█████▎    | 21/40 [02:08<01:55,  6.06s/it]Requesting API:  55%|█████▌    | 22/40 [02:11<01:33,  5.22s/it]Requesting API:  57%|█████▊    | 23/40 [02:20<01:44,  6.13s/it]Requesting API:  60%|██████    | 24/40 [02:23<01:24,  5.31s/it]Requesting API:  62%|██████▎   | 25/40 [02:27<01:13,  4.87s/it]Requesting API:  65%|██████▌   | 26/40 [02:32<01:07,  4.85s/it]Requesting API:  68%|██████▊   | 27/40 [02:34<00:55,  4.23s/it]Requesting API:  70%|███████   | 28/40 [02:38<00:48,  4.03s/it]Requesting API:  72%|███████▎  | 29/40 [02:42<00:43,  3.99s/it]Requesting API:  75%|███████▌  | 30/40 [02:46<00:41,  4.16s/it]Requesting API:  78%|███████▊  | 31/40 [02:50<00:35,  3.94s/it]Requesting API:  80%|████████  | 32/40 [02:54<00:32,  4.00s/it]Requesting API:  82%|████████▎ | 33/40 [02:56<00:23,  3.40s/it]Requesting API:  85%|████████▌ | 34/40 [02:59<00:19,  3.33s/it]Requesting API:  88%|████████▊ | 35/40 [03:02<00:16,  3.23s/it]Requesting API:  90%|█████████ | 36/40 [03:05<00:12,  3.13s/it]Requesting API:  92%|█████████▎| 37/40 [03:09<00:10,  3.39s/it]Requesting API:  95%|█████████▌| 38/40 [03:11<00:06,  3.06s/it]Requesting API:  98%|█████████▊| 39/40 [03:14<00:03,  3.11s/it]Requesting API: 100%|██████████| 40/40 [03:17<00:00,  3.08s/it]Requesting API: 100%|██████████| 40/40 [03:17<00:00,  4.95s/it]
+2026-12-05:17:02:07 INFO     [loggers.evaluation_tracker:247] Saving results aggregated
+2026-12-05:17:02:07 INFO     [loggers.evaluation_tracker:119] Saving per-task samples to results/raw/pilot_B_think-off_np1/pilot_B_think-off_np1/*.jsonl
+local-chat-completions ({'model': 'pilot_B_think-off_np1', 'base_url': 'http://127.0.0.1:8090/v1/chat/completions', 'num_concurrent': 1, 'max_retries': 3, 'timeout': 3600, 'seed': 1234}), gen_kwargs: ({}), limit: 10.0, num_fewshot: None, batch_size: 1
+|   Tasks    |Version|Filter |n-shot|    Metric     |   |Value|   |Stderr|
+|------------|------:|-------|-----:|---------------|---|----:|---|-----:|
+|q4_gsm8k    |      1|extract|     0|exact_match    |↑  |  1.0|±  |0.0000|
+|q4_humaneval|      1|none   |     0|not_scored_here|↑  |  0.0|±  |0.0000|
+|q4_kmmlu    |      1|extract|     0|exact_match    |↑  |  0.5|±  |0.1667|
+|q4_mmlu_pro |      1|extract|     0|exact_match    |↑  |  0.9|±  |0.1000|
+
