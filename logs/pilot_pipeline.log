@@ -118,3 +118,7 @@ local-chat-completions ({'model': 'pilot_D_think-on_np1', 'base_url': 'http://12
 lm-eval 소요: 612초
 HumanEval pass@1 = 10/10 = 1.0000
 stopped
+client_loop: send disconnect: Broken pipe
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+[2026-12-05 17:30:05] 끝 (FAIL=0)
