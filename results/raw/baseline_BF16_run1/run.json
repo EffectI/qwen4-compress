@@ -1,0 +1,121 @@
+{
+ "run_id": "baseline_BF16_run1",
+ "started_at": "2026-12-05T21:53:22+0000",
+ "resumed_at": [],
+ "limit": null,
+ "settings": {
+  "reasoning": "off",
+  "np": 4,
+  "seed": 1234,
+  "temperature": "0",
+  "ctx_per_slot_target": 32768,
+  "max_gen_toks": 4096
+ },
+ "server": {
+  "args": "/home/data/qwen4-compression/tools/llama.cpp/build/bin/llama-server -m models/Qwen4-35B-A3B-GGUF/BF16/Qwen4-35B-A3B-BF16-00001-of-00003.gguf -ngl 999 -fa on --jinja -c 131072 -np 4 -ot per_layer_token_embd=CPU --reasoning off --seed 1234 --temp 0 --host 127.0.0.1 --port 8090 --metrics",
+  "log": "/home/data/qwen4-compression/logs/server_baseline_BF16_run1_20261205_215126.log",
+  "n_slots": 4,
+  "n_ctx_slot": 32768,
+  "topology": "1대"
+ },
+ "model_files": [
+  {
+   "file": "models/Qwen4-35B-A3B-GGUF/BF16/Qwen4-35B-A3B-BF16-00001-of-00003.gguf",
+   "size_bytes": 36113704416,
+   "sha256": "395c2816afa6350a6ad980d892c562912962d59c3057bde68c186536ead23bf1",
+   "matches_published": "yes"
+  },
+  {
+   "file": "models/Qwen4-35B-A3B-GGUF/BF16/Qwen4-35B-A3B-BF16-00002-of-00003.gguf",
+   "size_bytes": 35736365888,
+   "sha256": "9a246475f213489e57de82cea4838838f71d82c18dd084ac237107172d21d61f",
+   "matches_published": "yes"
+  },
+  {
+   "file": "models/Qwen4-35B-A3B-GGUF/BF16/Qwen4-35B-A3B-BF16-00003-of-00003.gguf",
+   "size_bytes": 40960917696,
+   "sha256": "44bd68cdb9d018921156a0f8616163ca89876c37f61152f8ecb88f6496d11dc9",
+   "matches_published": "yes"
+  }
+ ],
+ "llama_cpp_commit": "a105b192467c08611c1a00aec4f322bb947275ee",
+ "eval_files_sha256": {
+  "scripts/50_run_eval.sh": "ebabd2ea654fc9aa4eefde35817341c57bdfb945b0b520825b46932144cf0389",
+  "scripts/55_run_record.py": "61a30b4a7890a690d23d102ffb555f3fe9ba017d5cfa3dbbb2c54e907efdfb8d",
+  "scripts/score_humaneval.py": "3cecfb403d43c28d2319ddc24ca75c0ec471d2f4964e6f371628ee2cb70ae546",
+  "scripts/lm_eval_tasks/utils.py": "b337f488aaa6bbc9e3a6f05df6939b5eeaaf8516077e774422e9ddcf69895ba3",
+  "results/eval_items.json": "a7dd79890a2b4c7a2390d3620844f4828eb821f62ef86ae58b8ef47502ecde06",
+  "scripts/lm_eval_tasks/q4_gsm8k.yaml": "72c31af2f5c6f25cf63181416cb508bb3d23f101c8e73031ea6e604217ebbf1e",
+  "scripts/lm_eval_tasks/q4_humaneval.yaml": "781a32db7674030a9e91cbec0097503369081271e877d9912c8b56bb5438c70b",
+  "scripts/lm_eval_tasks/q4_kmmlu.yaml": "597747d9b27cb2ae8ac63ba79ccd3724b134da26e6411125dffecd7412f9d7e3",
+  "scripts/lm_eval_tasks/q4_mmlu_pro.yaml": "1501bc32d08f2ded4a019cbcabb6e79b3a9385b46fac3580ab30e6817d52eb8e",
+  "data/eval/gsm8k.jsonl": "d2be25fba5b2395cdb099f510c25936b9e75769e52c00f981880a83e58b4cf9e",
+  "data/eval/humaneval.jsonl": "54b4da8d87f9e2948627633244d932bd8680874370a520e41a65f5c4e38f231d",
+  "data/eval/kmmlu.jsonl": "e47b10be6ef7a8710de3b411ef616c35e565468ab6519ca6891d6b40635d1c5c",
+  "data/eval/mmlu_pro.jsonl": "f9cd2ea22470fecc9536d18981867ac286d8b37606d2b7e8780b86eb0a03e471"
+ },
+ "log_offsets": {
+  "server": 4236,
+  "mem": 686,
+  "temp": 1071
+ },
+ "log_paths": {
+  "server": "/home/data/qwen4-compression/logs/server_baseline_BF16_run1_20261205_215126.log",
+  "mem": "/home/data/qwen4-compression/logs/mem_baseline_BF16_run1_20261205_215126.csv",
+  "temp": "/home/data/qwen4-compression/logs/temp_baseline_BF16_run1_20261205_215126.csv"
+ },
+ "finished_at": "2026-12-05T23:36:26+0000",
+ "benchmarks": {
+  "mmlu_pro": {
+   "n": 300,
+   "score": 0.77,
+   "empty": 0,
+   "invalid_incl_empty": 2,
+   "fail_rate": 0.006666666666666667,
+   "samples": "results/raw/baseline_BF16_run1/baseline_BF16_run1/samples_q4_mmlu_pro_2026-12-05T23-36-19.721172.jsonl"
+  },
+  "gsm8k": {
+   "n": 300,
+   "score": 0.9633333333333334,
+   "empty": 0,
+   "invalid_incl_empty": 0,
+   "fail_rate": 0.0,
+   "samples": "results/raw/baseline_BF16_run1/baseline_BF16_run1/samples_q4_gsm8k_2026-12-05T23-36-19.721172.jsonl"
+  },
+  "kmmlu": {
+   "n": 300,
+   "score": 0.7166666666666667,
+   "empty": 0,
+   "invalid_incl_empty": 0,
+   "fail_rate": 0.0,
+   "samples": "results/raw/baseline_BF16_run1/baseline_BF16_run1/samples_q4_kmmlu_2026-12-05T23-36-19.721172.jsonl"
+  },
+  "humaneval": {
+   "n": 164,
+   "score": 0.9390243902439024,
+   "empty": 0,
+   "invalid_incl_empty": 0,
+   "fail_rate": 0.0,
+   "samples": "results/raw/baseline_BF16_run1/baseline_BF16_run1/samples_q4_humaneval_2026-12-05T23-36-19.721172.jsonl"
+  }
+ },
+ "mean_score": 0.8472560975609756,
+ "speed": {
+  "requests": 1064,
+  "gen_tokens": 348173,
+  "gen_seconds_sum": 23898.8,
+  "tok_per_s_per_slot": 14.57,
+  "hit_max_gen_toks": 4
+ },
+ "memory_mib": {
+  "system_used_max": 124176,
+  "available_min": 431,
+  "server_rss_max": 46100
+ },
+ "gpu_temp_max_c": 69,
+ "elapsed": [
+  "lm-eval 소요: 6181초"
+ ],
+ "violations": [],
+ "auto_check": "통과"
+}

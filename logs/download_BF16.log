@@ -1,0 +1,7 @@
+[2026-12-05 19:22:48] 받기 시작: unsloth/Qwen4-35B-A3B-GGUF BF16 -> /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+path=/home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+[2026-12-05 21:49:43] 받기 끝
+합계 110167000
+-rw-rw-r-- 1 data data 36113704416 12월  5 21:49 Qwen4-35B-A3B-BF16-00001-of-00003.gguf
+-rw-rw-r-- 1 data data 35736365888 12월  5 21:49 Qwen4-35B-A3B-BF16-00002-of-00003.gguf
+-rw-rw-r-- 1 data data 40960917696 12월  5 20:26 Qwen4-35B-A3B-BF16-00003-of-00003.gguf
