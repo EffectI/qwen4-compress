@@ -3,13 +3,16 @@
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"; cd "$ROOT"
 echo "=== Qwen4 압축 실험 진행 상황   $(date '+%F %T')"
 echo
-echo "[파이프라인]  $(tmux has-session -t q4pilot 2>/dev/null && echo '실행 중 (tmux q4pilot)' || echo '실행 중 아님')"
-grep -E '^\[20' logs/pilot_pipeline.log 2>/dev/null | tail -8
+SESS="$(tmux ls -F '#S' 2>/dev/null | grep -E '^q4' | tr '\n' ' ')"
+echo "[파이프라인]  $([ -n "$SESS" ] && echo "실행 중 (tmux $SESS)" || echo '실행 중 아님')"
+grep -hE '^\[20' "$(ls -t logs/*_pipeline.log 2>/dev/null | head -1)" 2>/dev/null | tail -8
 echo
 echo "[다운로드]"
 if pgrep -f "hf download unsloth" >/dev/null; then
-  TOTAL=36238492448   # UD-Q4_K_XL 본체 + 테이블 (results/unsloth_gguf_files.tsv)
-  NOW=$(find models -type f \( -name '*.gguf' -o -name '*.incomplete' \) -printf '%s\n' 2>/dev/null | awk '{s+=$1} END {printf "%d", s}')
+  Q="$(pgrep -af "bin/hf download unsloth" | sed -nE "s/.*--include ([^/ ]+).*/\1/p" | head -1)"   # 받는 중인 양자화본
+  TOTAL=$(awk -F'\t' -v q="$Q/" 'index($4,q)==1 {s+=$2} END {printf "%d", s}' results/unsloth_gguf_files.tsv)
+  NOW=$(find "models/Qwen4-35B-A3B-GGUF/$Q" models/Qwen4-35B-A3B-GGUF/.cache -type f \( -name '*.gguf' -o -name '*.incomplete' \) -printf '%s\n' 2>/dev/null | awk '{s+=$1} END {printf "%d", s}')
+  echo "  $Q"
   T=$(date +%s.%N); PREV_FILE="${TMPDIR:-/tmp}/q4_status_prev"
   SPEED=0; [ -f "$PREV_FILE" ] && read -r PT PB < "$PREV_FILE" && SPEED=$(awk -v n="$NOW" -v b="$PB" -v t="$T" -v p="$PT" 'BEGIN {d=t-p; print (d>0.2 && d<120) ? (n-b)/d : 0}')
   # 속도는 약 30초 구간 평균 (조각을 모아 쓰는 방식이라 순간값은 들쭉날쭉함)
