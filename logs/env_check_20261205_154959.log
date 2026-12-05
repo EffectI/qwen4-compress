@@ -1,0 +1,51 @@
+
+== 1. 장비
+spark-7c0b
+aarch64
+7.0.0-1019-nvidia
+2026-12-05 15:49:59 UTC
+NVIDIA GB10, 580.178.04, 47, 1 %
+
+== 2. 메모리와 디스크
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:        121Gi        99Gi       753Mi        34Gi        56Gi        22Gi
+스  왑:         15Gi       7.2Gi       8.8Gi
+/dev/nvme0n1p2  3.7T  343G  3.2T   10% /
+
+== 3. llama.cpp
+PATH 에 llama-server / llama-cli 없음
+/home/data/.local/ollama/lib/ollama/llama-server
+빌드 도구:
+cmake version 3.28.3
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Cuda compilation tools, release 13.0, V13.0.88
+Build cuda_13.0.r13.0/compiler.36424714_0
+
+== 4. Python 과 lm-eval
+Python 3.12.3
+ModuleNotFoundError: No module named 'lm_eval'
+venv 모듈 사용 가능
+
+== 5. Hugging Face 접속
+huggingface.co HTTP 200 (0.243092s)
+
+== 6. 메모리를 쓰는 다른 작업
+[GPU 프로세스]
+194925, 53179 MiB, VLLM::Worker_TP0
+[컨테이너]
+llm-litellm-1	ghcr.io/berriai/litellm:main-stable	Up 2 hours
+spark_llm	vllm/vllm-openai:v0.34.0	Up 2 hours
+llm-grafana-1	grafana/grafana:latest	Up 4 hours
+llm-prometheus-1	prom/prometheus:latest	Up 4 hours
+llm-searxng-1	searxng/searxng:latest	Up 4 hours
+[메모리 상위 5개 프로세스 (RSS GB)]
+194925	root	26.0	VLLM::Worker_TP
+194008	root	1.1	vllm
+194761	root	1.1	VLLM::EngineCor
+343975	data	0.5	MainThread
+347290	data	0.4	MainThread
+[Ollama 에 올라간 모델]
+NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL 
+
+== 7. 격리 실행 환경 (HumanEval 용)
+Docker version 29.6.2, build dfc4efb
