@@ -18,3 +18,7 @@ build/
 
 # 평가·보정 문항 원문 (ID 는 results/eval_items.json, 스크립트로 다시 만들 수 있음)
 data/
+
+# lm-eval 응답 캐시 (끊긴 실행을 잇는 용도), 가지치기 보정 데이터 원문 (ID 목록은 calib/items.json)
+results/raw/*/cache/
+calib/data/
