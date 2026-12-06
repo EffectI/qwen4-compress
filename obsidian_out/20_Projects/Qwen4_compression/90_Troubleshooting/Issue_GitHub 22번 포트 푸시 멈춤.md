@@ -2,28 +2,25 @@
 created: 2026-12-06
 type: issue_log
 component:
-  - git
-  - GitHub SSH
+  - GitHub
 hardware:
   - DGX Spark
-error_msg: "git push가 전송 89% 근처에서 멈추고 Broken pipe로 끊김"
+error_msg: "GitHub에 올리는 도중 89% 근처에서 멈추고 연결이 끊김"
 status: solved
-solution_summary: GitHub의 443 포트 SSH(ssh.github.com)로 푸시하도록 저장소 설정에 core.sshCommand를 넣음
+solution_summary: GitHub가 제공하는 다른 접속 경로(443 포트)로 바꿈
 ---
 
 # GitHub 22번 포트 푸시 멈춤
 
 ## 1. 증상
-- 2026-12-05, `git push`가 인증은 통과하는데 전송 89% 근처에서 멈추고 끊겼다. 보낼 양은 1MB 미만이었다.
-- 파이프라인의 자동 푸시도 `Broken pipe`로 실패했다 (`logs/pilot_pipeline.log`).
+- 이 장비에서 GitHub로 올리면(push) 로그인은 되는데 전송 도중 멈추고 끊겼다. 올릴 양은 1MB도 안 됐다.
 
 ## 2. 시도한 해결책
-- 기본 푸시 재시도, keep-alive를 켠 푸시: 같은 지점에서 실패.
+- 다시 시도, 연결 유지 옵션을 켜고 시도: 같은 지점에서 실패했다.
 
 ## 3. 해결 방법
-- 저장소 설정에만 넣었다(`~/.ssh`는 건드리지 않음).
-```
-git config core.sshCommand "ssh -p 443 -o HostName=ssh.github.com -o HostKeyAlias=github.com -o ServerAliveInterval=15"
-```
-- `HostKeyAlias=github.com`으로 이미 신뢰한 호스트 키를 그대로 쓴다.
-- 이후 푸시는 모두 이 경로로 됐다. 22번 포트만 멈추는 원인은 확인하지 못했다.
+- GitHub는 기본 접속 경로(22번 포트) 말고 443번 포트로도 접속을 받는다. 이 경로로 바꾸니 바로 올라갔다.
+- 설정은 이 프로젝트 저장소에만 넣었다. 다른 프로젝트에서 같은 증상이 나오면 같은 방법을 쓰면 된다.
+
+## 4. 배운 점
+- 22번 포트만 멈추는 원인은 확인하지 못했다. 네트워크 장비(공유기, 방화벽)가 22번 포트의 전송을 막는 환경에서 생기는 증상이다.
