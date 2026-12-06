@@ -6,8 +6,8 @@
 #
 # 결과: results/raw/<실행 ID>/ (실행 기록 run.json, lm-eval 원본 출력과 문항별 응답, HumanEval 채점 결과)
 # 이미 있는 실행 ID 는 덮어쓰지 않는다. 다시 재려면 새 ID 를 쓴다.
-# 평가 뒤 자동 점검(scripts/55_run_record.py)이 기준을 넘으면 종료 코드 3 으로 끝난다.
-# 기준선 측정 뒤에는 이 파일과 scripts/lm_eval_tasks/, score_humaneval.py 를 고치지 않는다 (고치면 전 구성을 다시 재야 함).
+# 점수는 scripts/57_score.py 가 만든 scores.json 에서만 읽는다 (채점 규칙과 근거: EVAL_CRITERIA.md 3장).
+# 이 파일과 scripts/lm_eval_tasks/ 는 프롬프트와 생성 설정을 정한다. 고치면 기준선을 포함한 전 구성을 다시 재야 한다.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"                     # 태스크가 data/eval/*.jsonl 을 상대 경로로 읽음
@@ -36,11 +36,8 @@ START=$(date +%s)
 OPENAI_API_KEY=none .venv/bin/lm_eval "${ARGS[@]}" 2>&1 | tee "$OUT/lm_eval_$(date +%Y%m%d_%H%M%S).log"
 echo "lm-eval 소요: $(( $(date +%s) - START ))초" | tee -a "$OUT/elapsed.txt"
 
-# HumanEval: 가장 최근 응답 파일을 격리 컨테이너에서 채점
-if [[ ",$TASKS," == *",q4_humaneval,"* ]]; then
-  SAMPLES="$(ls -t "$OUT"/*/samples_q4_humaneval_*.jsonl | head -1)"
-  .venv/bin/python scripts/score_humaneval.py "$SAMPLES" "$OUT/humaneval_scored.json"
-fi
+# 채점: 저장된 응답 원문을 scripts/57_score.py 로 채점한다 (HumanEval 은 격리 컨테이너에서 실행). 결과는 scores.json
+.venv/bin/python scripts/57_score.py "$NAME"
 
-# 자동 점검: 빈 응답·추출 실패 비율, 출력 상한 도달 수, 속도·메모리·온도 집계. 기준을 넘으면 여기서 실패한다
+# 실행 기록 마무리: 점수와 실패 문항 수, 출력 상한 도달 수, 속도·메모리·온도 집계
 .venv/bin/python scripts/55_run_record.py finish "$NAME"

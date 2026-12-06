@@ -2,14 +2,16 @@
 """실행 기록과 자동 점검. scripts/50_run_eval.sh 가 평가 앞뒤로 부른다.
 
   55_run_record.py start  <실행 ID> [문항 수 제한]   → results/raw/<실행 ID>/run.json 을 만든다
-  55_run_record.py finish <실행 ID>                  → 점수·빈 응답·속도·메모리·온도를 채우고 기준을 넘으면 실패(종료 코드 3)
+  55_run_record.py finish <실행 ID>                  → scores.json 의 점수와 실패 문항 수, 속도·메모리·온도를 채운다
 
-run.json 에 남기는 것: 실행 ID, 모델 파일과 해시, llama.cpp 커밋, 서버 실행 인자, 장비 구성(1대/RPC),
-슬롯 수와 슬롯당 컨텍스트(서버 로그에서 읽은 값), 평가 스크립트·문항 파일의 해시.
+run.json 에 남기는 것: 실행 ID, 이 저장소의 커밋, 모델 파일과 해시, llama.cpp 커밋, 서버 실행 인자, 장비 구성(1대/RPC),
+슬롯 수와 슬롯당 컨텍스트(서버 로그에서 읽은 값), 평가·채점·분석 스크립트와 문항 파일의 해시.
 
-자동 실패 기준 (CLAUDE.md "수치 기준"):
-  - 서버 로그의 슬롯당 컨텍스트가 32768 이 아님, 또는 슬롯 수가 동시 요청 수와 다름
-  - 벤치마크 하나에서 빈 응답 + 추출 실패([invalid])가 문항의 2% 를 넘음 (문항 50개 이상일 때)
+시작 전 점검 (맞지 않으면 평가를 시작하지 않는다, 종료 코드 3):
+  - 서버 로그의 슬롯당 컨텍스트가 32768 이 아님, 또는 슬롯 수가 동시 요청 수와 다름 (고정 설정과 다른 실행을 막는다)
+  - 모델 파일의 해시 기록이 없음
+점수는 scripts/57_score.py 가 만든 scores.json 에서만 읽는다. 빈 응답과 추출 실패는 오답으로 세어 분모에 남기고
+건수를 따로 적는다. 실패 비율로 실행을 버리는 기준은 두지 않는다 (EVAL_CRITERIA.md 3.5).
 """
 import csv
 import glob
@@ -24,9 +26,8 @@ ROOT = Path(__file__).resolve().parent.parent
 RUN = ROOT / "logs" / "run"
 CTX_PER_SLOT = 32768
 MAX_GEN_TOKS = 4096
-MAX_FAIL_RATE = 0.02
-MIN_N_FOR_RATE = 50
-EVAL_FILES = ["scripts/50_run_eval.sh", "scripts/55_run_record.py", "scripts/score_humaneval.py",
+EVAL_FILES = ["scripts/50_run_eval.sh", "scripts/55_run_record.py", "scripts/57_score.py", "scripts/score_humaneval.py",
+              "scripts/56_compare_runs.py", "scripts/58_retention.py", "EVAL_CRITERIA.md",
               "scripts/lm_eval_tasks/utils.py", "results/eval_items.json",
               *sorted(str(p.relative_to(ROOT)) for p in (ROOT / "scripts/lm_eval_tasks").glob("*.yaml")),
               *sorted(str(p.relative_to(ROOT)) for p in (ROOT / "data/eval").glob("*.jsonl"))]
@@ -69,6 +70,11 @@ def tail_from(path, offset):
         return f.read().decode("utf-8", "replace")
 
 
+def _git(args):
+    import subprocess
+    return subprocess.run(["git", "-C", str(ROOT), *args], capture_output=True, text=True).stdout.strip()
+
+
 def start(run_id, limit):
     out = ROOT / "results" / "raw" / run_id
     out.mkdir(parents=True, exist_ok=True)
@@ -98,6 +104,8 @@ def start(run_id, limit):
     prev = json.loads(rec_path.read_text()) if rec_path.exists() else None
     rec = {
         "run_id": run_id,
+        "code_commit": _git(["rev-parse", "HEAD"]),
+        "code_uncommitted_changes": _git(["status", "--porcelain", "--", "scripts", "EVAL_CRITERIA.md"]).splitlines(),
         "started_at": prev["started_at"] if prev else now(),
         "resumed_at": (prev.get("resumed_at", []) + [now()]) if prev else [],
         "limit": int(limit) if limit else None,
@@ -133,28 +141,13 @@ def finish(run_id):
     out = ROOT / "results" / "raw" / run_id
     rec_path = out / "run.json"
     rec = json.loads(rec_path.read_text())
-    bench, violations = {}, []
-    for task in ("mmlu_pro", "gsm8k", "kmmlu"):
-        files = sorted(glob.glob(str(out / "*" / f"samples_q4_{task}_*.jsonl")))
-        if not files:
-            continue
-        rows = [json.loads(l) for l in open(files[-1])]
-        empty = sum(1 for r in rows if not (r["resps"][0][0] or "").strip())
-        invalid = sum(1 for r in rows if r["filtered_resps"][0] == "[invalid]")
-        n = len(rows)
-        bench[task] = {"n": n, "score": sum(r["exact_match"] for r in rows) / n, "empty": empty,
-                       "invalid_incl_empty": invalid, "fail_rate": invalid / n, "samples": str(Path(files[-1]).relative_to(ROOT))}
-    hp = out / "humaneval_scored.json"
-    hs = sorted(glob.glob(str(out / "*" / "samples_q4_humaneval_*.jsonl")))
-    if hp.exists() and hs:
-        h = json.loads(hp.read_text())
-        rows = [json.loads(l) for l in open(hs[-1])]
-        empty = sum(1 for r in rows if not (r["resps"][0][0] or "").strip())
-        bench["humaneval"] = {"n": h["n"], "score": h["pass_at_1"], "empty": empty, "invalid_incl_empty": empty,
-                              "fail_rate": empty / max(h["n"], 1), "samples": str(Path(hs[-1]).relative_to(ROOT))}
-    for task, b in bench.items():
-        if b["n"] >= MIN_N_FOR_RATE and b["fail_rate"] > MAX_FAIL_RATE:
-            violations.append(f"{task}: 빈 응답·추출 실패 {b['invalid_incl_empty']}/{b['n']} ({b['fail_rate']:.1%}) > {MAX_FAIL_RATE:.0%}")
+    sp = out / "scores.json"
+    if not sp.exists():
+        print(f"채점 결과 없음: {sp}", file=sys.stderr)
+        sys.exit(3)
+    sc = json.loads(sp.read_text())
+    bench = {t: {k: v for k, v in b.items() if k != "items"} for t, b in sc["benchmarks"].items()}
+    violations = []
 
     off, paths = rec["log_offsets"], rec["log_paths"]
     gen = [(float(a), int(b)) for a, b in re.findall(r"\|\s+eval time =\s*([0-9.]+) ms /\s*(\d+) tokens", tail_from(paths["server"], off["server"]))]
@@ -168,8 +161,10 @@ def finish(run_id):
     elapsed = (out / "elapsed.txt").read_text().strip().splitlines() if (out / "elapsed.txt").exists() else []
     rec.update({
         "finished_at": now(),
+        "scoring_version": sc["scoring_version"],
+        "scorer_sha256": sc["scorer_sha256"],
         "benchmarks": bench,
-        "mean_score": sum(b["score"] for b in bench.values()) / len(bench) if bench else None,
+        "mean_score": sc["mean_score"],
         "speed": speed,
         "memory_mib": {"system_used_max": max((int(r[1]) for r in mem), default=None),
                        "available_min": min((int(r[2]) for r in mem), default=None),
@@ -181,7 +176,7 @@ def finish(run_id):
     })
     rec_path.write_text(json.dumps(rec, ensure_ascii=False, indent=1))
     for task, b in bench.items():
-        print(f"{task:10s} n={b['n']:4d} 점수={b['score']:.4f} 빈응답={b['empty']} 추출실패(빈응답 포함)={b['invalid_incl_empty']}")
+        print(f"{task:10s} n={b['n']:4d} 점수={b['score']:.4f} 빈응답={b['empty']} 추출실패={b['no_match']}")
     print(f"평균={rec['mean_score']:.4f}  출력 상한 도달={speed['hit_max_gen_toks']}  tok/s(슬롯당)={speed['tok_per_s_per_slot']}  "
           f"최대 메모리={rec['memory_mib']['system_used_max']}MiB  최고 온도={rec['gpu_temp_max_c']}°C")
     if violations:

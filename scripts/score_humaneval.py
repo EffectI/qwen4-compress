@@ -16,7 +16,8 @@ import sys
 import tempfile
 
 IMAGE = os.environ.get("SANDBOX_IMAGE", "spark-llm-sandbox:latest")
-TIMEOUT_S = 10  # 문항당 실행 제한
+# 문항당 실행 제한. openai/human-eval 의 기본값(human_eval/evaluation.py: timeout: float = 3.0)을 그대로 쓴다.
+TIMEOUT_S = 3.0
 
 
 def extract_code(response: str) -> str:
@@ -27,10 +28,14 @@ def extract_code(response: str) -> str:
 
 
 def build_program(doc: dict, response: str) -> str:
-    code = extract_code(response)
-    if not re.search(rf"^\s*def\s+{re.escape(doc['entry_point'])}\s*\(", code, flags=re.MULTILINE):
-        code = doc["prompt"] + code  # 함수 본문만 답한 경우
-    return f"{code}\n\n{doc['test']}\n\ncheck({doc['entry_point']})\n"
+    """채점 프로그램. openai/human-eval (human_eval/execution.py 의 check_program) 과 같은 구성이다:
+        problem["prompt"] + completion + "\n" + problem["test"] + "\n" + f"check({problem['entry_point']})"
+    문항 원문(prompt)은 항상 앞에 붙인다. prompt 에만 있는 import 와 보조 함수가 빠지지 않게 하기 위해서다
+    (lm-evaluation-harness 의 humaneval/utils.py 도 doc["prompt"] + 응답 으로 만든다).
+    채팅 모델은 함수 전체를 코드 블록으로 답하므로 completion 자리에는 코드 블록의 내용을 넣는다.
+    응답이 함수를 다시 정의하면 뒤의 정의가 앞의 것을 덮어쓴다.
+    """
+    return f"{doc['prompt']}\n{extract_code(response)}\n{doc['test']}\ncheck({doc['entry_point']})\n"
 
 
 def worker() -> None:

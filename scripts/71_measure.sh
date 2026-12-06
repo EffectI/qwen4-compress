@@ -11,7 +11,8 @@
 # 실행마다 서버를 새로 띄운다. 같은 서버에서 이어서 재면 앞 실행의 상태가 남아 응답이 달라진다 (2026-12-05 확인).
 #
 # 자동으로 멈추는 경우 (다시 시도하지 않고 로그를 올린 뒤 끝낸다):
-#   서버가 올라가지 않음 / GPU 90°C 이상 60초 연속 / 평가 오류 / 자동 점검 실패(빈 응답·추출 실패 2% 초과, 슬롯당 컨텍스트 불일치)
+#   서버가 올라가지 않음 / GPU 90°C 이상 60초 연속 / 평가 오류 / 시작 전 점검 실패(슬롯당 컨텍스트 불일치, 모델 해시 기록 없음)
+# 실행마다 results/ledger.csv 에 한 줄을 추가한다. NOTE="무엇을 바꾼 구성인지" 를 주면 가설 칸에 들어간다.
 set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"; cd "$ROOT"
 CONFIG="${1:?구성 이름}"; MODEL="${2:?본체 첫 조각 gguf}"; RUNS="${3:-1}"
@@ -25,6 +26,20 @@ publish() {
   git commit -q -m "$1
 
 Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>" && git push -q && say "커밋·푸시: $1"
+}
+LEDGER=results/ledger.csv
+[ -f "$LEDGER" ] || echo "run_id,started,hypothesis,command,items,mean_score,failed_items,outcome,evidence,decision,decision_reason" > "$LEDGER"
+ledger() {   # ledger <실행 ID> <결과>
+  .venv/bin/python - "$1" "$2" "${NOTE:-}" "scripts/71_measure.sh $CONFIG $MODEL $RUNS${LIMIT:+ (LIMIT=$LIMIT)}" <<'PY' >> "$LEDGER"
+import csv, json, sys, os
+rid, outcome, note, cmd = sys.argv[1:5]
+p = f"results/raw/{rid}/run.json"
+d = json.load(open(p)) if os.path.exists(p) else {}
+b = d.get("benchmarks", {})
+csv.writer(sys.stdout).writerow([rid, d.get("started_at", ""), note, cmd, sum(v["n"] for v in b.values()) if b else "",
+    f"{d['mean_score']:.4f}" if d.get("mean_score") is not None else "",
+    sum(v["empty"] + v["no_match"] for v in b.values()) if b else "", outcome, f"results/raw/{rid}/", "", ""])
+PY
 }
 GUARD=""
 cleanup() { scripts/40_serve.sh stop >/dev/null 2>&1; [ -n "$GUARD" ] && kill "$GUARD" 2>/dev/null; GUARD=""; }
@@ -52,16 +67,17 @@ for i in $(seq "$RUNS"); do
   GUARD=$!
   say "== 평가 $id"
   NP="$NP" scripts/50_run_eval.sh "$id" $LIMIT > "logs/eval_$id.log" 2>&1; rc=$?
-  tr '\r' '\n' < "logs/eval_$id.log" | grep -E "점수=|평균=|자동 점검|소요|실패|중단" | tail -12
+  tr '\r' '\n' < "logs/eval_$id.log" | grep -E "점수=|평균=|소요|실패|중단" | tail -12
   cleanup
-  if [ $rc -ne 0 ] || [ -f logs/run/overheat ]; then say "실패: $id (종료 코드 $rc)"; FAIL=1; break; fi
+  if [ $rc -ne 0 ] || [ -f logs/run/overheat ]; then say "실패: $id (종료 코드 $rc)"; ledger "$id" "실패(종료 코드 $rc)"; FAIL=1; break; fi
+  ledger "$id" "측정 완료"
   IDS+=("$id")
   publish "측정: $id 결과"
 done
 cleanup
 if [ $FAIL -eq 0 ] && [ "${#IDS[@]}" -ge 2 ]; then
   say "== 두 실행 대조: ${IDS[0]} / ${IDS[1]}"
-  .venv/bin/python scripts/56_compare_runs.py "${IDS[0]}" "${IDS[1]}" | grep -v '^{' || { say "두 실행의 차이가 허용 범위 밖 → 보고 필요"; FAIL=2; }
+  .venv/bin/python scripts/56_compare_runs.py "${IDS[0]}" "${IDS[1]}" | grep -v '^{' || { say "두 실행 사이에 유의한 차이 → 보고 필요"; FAIL=2; }
 fi
 [ $FAIL -eq 0 ] || publish "측정: $CONFIG 실패 또는 중단 (로그 포함)"
 say "끝 (FAIL=$FAIL)"
