@@ -1,0 +1,667 @@
+{
+ "samples_file": "/home/data/qwen4-compression/results/raw/quant_UD-Q3_K_XL/quant_UD-Q3_K_XL/samples_q4_humaneval_2026-12-06T21-52-15.629896.jsonl",
+ "sandbox_image": "spark-llm-sandbox:latest",
+ "sandbox_image_id": "sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d",
+ "timeout_s": 3.0,
+ "n": 164,
+ "passed": 158,
+ "pass_at_1": 0.9634146341463414,
+ "items": {
+  "humaneval/HumanEval/0": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/1": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/2": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/3": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/4": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/5": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/6": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/7": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/8": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/9": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/10": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/11": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/12": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/13": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/14": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/15": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/16": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/17": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/18": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/19": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/20": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/21": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/22": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/23": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/24": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/25": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/26": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/27": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/28": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/29": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/30": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/31": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/32": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/33": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/34": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/35": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/36": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/37": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/38": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/39": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/40": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/41": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/42": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/43": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/44": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/45": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/46": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/47": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/48": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/49": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/50": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/51": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/52": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/53": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/54": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/55": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/56": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/57": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/58": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/59": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/60": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/61": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/62": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/63": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/64": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/65": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/66": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/67": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/68": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/69": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/70": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/71": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/72": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/73": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/74": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/75": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/76": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/77": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/78": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/79": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/80": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/81": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/82": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/83": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/84": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/85": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/86": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/87": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/88": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/89": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/90": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/91": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmprclqv0ob/prog.py\", line 45, in <module>\n    check(is_bored)\n  File \"/tmp/tmprclqv0ob/prog.py\", line 35, in check\n    assert candidate(\"Is the sky blue?\") == 0, \"Test 2\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 2\n"
+  },
+  "humaneval/HumanEval/92": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/93": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/94": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/95": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/96": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/97": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/98": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/99": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/100": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/101": {
+   "passed": false,
+   "error": "words_string)\n  File \"/tmp/tmp63vfhlwm/prog.py\", line 32, in check\n    assert candidate(\"One,, two, three, four, five, six,\") == [\"One\", \"two\", \"three\", \"four\", \"five\", \"six\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/102": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/103": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/104": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/105": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/106": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/107": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/108": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/109": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/110": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/111": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/112": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/113": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/114": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/115": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/116": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/117": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/118": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/119": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/120": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp9ucfoqg9/prog.py\", line 75, in <module>\n    check(maximum)\n  File \"/tmp/tmp9ucfoqg9/prog.py\", line 60, in check\n    assert candidate([-3, -4, 5], 3) == [-4, -3, 5]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/121": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/122": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/123": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/124": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/125": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/126": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/127": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpktalhpyl/prog.py\", line 75, in <module>\n    check(intersection)\n  File \"/tmp/tmpktalhpyl/prog.py\", line 64, in check\n    assert candidate((-1, 1), (0, 4)) == \"NO\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/128": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/129": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/130": {
+   "passed": false,
+   "error": "ne 49, in check\n    assert candidate(3) == [1, 3, 2.0, 8.0]\n           ^^^^^^^^^^^^\n  File \"/tmp/tmphp8tp9r3/prog.py\", line 42, in tri\n    result.append(result[i - 1] + result[i - 2] + result[i + 1])\n                                                  ~~~~~~^^^^^^^\nIndexError: list index out of range\n"
+  },
+  "humaneval/HumanEval/131": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/132": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/133": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/134": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/135": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/136": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/137": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/138": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/139": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/140": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/141": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/142": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/143": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/144": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/145": {
+   "passed": false,
+   "error": "all last):\n  File \"/tmp/tmpzpq00nxx/prog.py\", line 44, in <module>\n    check(order_by_points)\n  File \"/tmp/tmpzpq00nxx/prog.py\", line 33, in check\n    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/146": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/147": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/148": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/149": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/150": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/151": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/152": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/153": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/154": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/155": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/156": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/157": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/158": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/159": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/160": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/161": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/162": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/163": {
+   "passed": true,
+   "error": ""
+  }
+ }
+}
