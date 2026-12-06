@@ -18,3 +18,17 @@ kmmlu      n= 300 점수=0.7167 빈응답=0 추출실패(빈응답 포함)=0
 humaneval  n= 164 점수=0.9390 빈응답=0 추출실패(빈응답 포함)=0
 평균=0.8473  출력 상한 도달=4  tok/s(슬롯당)=14.57  최대 메모리=124176MiB  최고 온도=69°C
 자동 점검 통과
+Timeout, server ssh.github.com not responding.
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+[2026-12-05 23:37:35] 서버 구동 (baseline_BF16_run2)
+로딩 대기..................................... 준비됨
+로그: /home/data/qwen4-compression/logs/server_baseline_BF16_run2_20261205_233735.log
+[2026-12-05 23:39:30] == 평가 baseline_BF16_run2
+lm-eval 소요: 5765초
+mmlu_pro   n= 300 점수=0.7967 빈응답=0 추출실패(빈응답 포함)=0
+gsm8k      n= 300 점수=0.9600 빈응답=0 추출실패(빈응답 포함)=0
+kmmlu      n= 300 점수=0.7300 빈응답=0 추출실패(빈응답 포함)=0
+humaneval  n= 164 점수=0.9268 빈응답=0 추출실패(빈응답 포함)=0
+평균=0.8534  출력 상한 도달=0  tok/s(슬롯당)=14.92  최대 메모리=124341MiB  최고 온도=69°C
+자동 점검 통과
