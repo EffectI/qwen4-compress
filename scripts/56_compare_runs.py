@@ -4,8 +4,10 @@
   56_compare_runs.py <실행 ID A> <실행 ID B>
 
 벤치마크별 점수 차이, 응답 원문이 달라진 문항 수, 정오가 뒤바뀐 문항 수를 낸다.
-허용 범위 (CLAUDE.md "수치 기준"): 평균 점수 차이 1.0%p 이하, 벤치마크별 2.0%p 이하. 넘으면 종료 코드 5.
-동시 요청으로 돌리면 temperature 0, 고정 시드여도 응답 원문이 조금 달라질 수 있어 완전 일치를 요구하지 않는다.
+허용 범위 (CLAUDE.md "수치 기준"): 평균 점수 차이 1.0%p 이하, 벤치마크별 3.0%p 이하. 넘으면 종료 코드 5.
+동시 4로 돌리면 temperature 0, 고정 시드, 새로 띄운 서버여도 응답 원문이 실행마다 달라진다
+(기준선 BF16 2회 실측: 평균 차이 0.6%p, 벤치마크별 최대 2.7%p). 그래서 완전 일치를 요구하지 않는다.
+벤치마크별 허용치는 처음에 2.0%p 였고, 기준선 실측 뒤 2026-12-06 사용자 결정으로 3.0%p 로 넓혔다.
 """
 import glob
 import json
@@ -13,7 +15,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-TOL_MEAN, TOL_BENCH = 0.010, 0.020
+TOL_MEAN, TOL_BENCH = 0.010, 0.030
 
 
 def load(run_id):
