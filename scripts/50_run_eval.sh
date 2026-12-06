@@ -6,7 +6,7 @@
 #
 # 결과: results/raw/<실행 ID>/ (실행 기록 run.json, lm-eval 원본 출력과 문항별 응답, HumanEval 채점 결과)
 # 이미 있는 실행 ID 는 덮어쓰지 않는다. 다시 재려면 새 ID 를 쓴다.
-# 점수는 scripts/57_score.py 가 만든 scores.json 에서만 읽는다 (채점 규칙과 근거: EVAL_CRITERIA.md 3장).
+# 점수는 scripts/57_score.py 가 만든 scores.json 에서만 읽는다 (채점 규칙과 근거: EVAL_CRITERIA.md 4장).
 # 이 파일과 scripts/lm_eval_tasks/ 는 프롬프트와 생성 설정을 정한다. 고치면 기준선을 포함한 전 구성을 다시 재야 한다.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"

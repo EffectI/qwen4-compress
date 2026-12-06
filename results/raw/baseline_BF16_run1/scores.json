@@ -1,17 +1,17 @@
 {
  "run_id": "baseline_BF16_run1",
- "scoring_version": "2",
+ "scoring_version": "3",
  "scorer_sha256": {
-  "scripts/57_score.py": "e6eee4b755c6fb90025f45be3ab41178fd8ebb99ae977b454308c1dc40706656",
-  "scripts/score_humaneval.py": "53a8fd18b83e2de6ed2b2282efa56c8bb6732509645ba6a1457fe18889bdee18"
+  "scripts/57_score.py": "5afddf2cccbfdf11bd27f624e8e9caf36853fa677cf2e57220cd1b7d0154b262",
+  "scripts/score_humaneval.py": "5a839c8d9402b0812ed159347049271023fc94ce4e7c356f624fa3a6e8f02e07"
  },
  "benchmarks": {
   "mmlu_pro": {
    "n": 300,
-   "score": 0.76,
-   "score_last_match": 0.7633333333333333,
+   "score": 0.7666666666666667,
+   "score_last_match": 0.77,
    "empty": 0,
-   "no_match": 7,
+   "no_match": 2,
    "samples": "results/raw/baseline_BF16_run1/baseline_BF16_run1/samples_q4_mmlu_pro_2026-12-05T23-36-19.721172.jsonl",
    "items": {
     "0": {
@@ -19,6 +19,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "1": {
@@ -26,6 +27,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "2": {
@@ -33,6 +35,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "3": {
@@ -40,6 +43,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "4": {
@@ -47,6 +51,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "5": {
@@ -54,6 +59,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "6": {
@@ -61,6 +67,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "7": {
@@ -68,6 +75,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "8": {
@@ -75,6 +83,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "9": {
@@ -82,6 +91,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "10": {
@@ -89,6 +99,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "11": {
@@ -96,6 +107,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "12": {
@@ -103,6 +115,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "13": {
@@ -110,6 +123,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "14": {
@@ -117,6 +131,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "15": {
@@ -124,6 +139,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "16": {
@@ -131,6 +147,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "17": {
@@ -138,6 +155,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "18": {
@@ -145,6 +163,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "19": {
@@ -152,6 +171,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "20": {
@@ -159,6 +179,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "21": {
@@ -166,6 +187,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "22": {
@@ -173,6 +195,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "23": {
@@ -180,6 +203,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "24": {
@@ -187,6 +211,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "25": {
@@ -194,6 +219,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "26": {
@@ -201,6 +227,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "27": {
@@ -208,6 +235,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "28": {
@@ -215,6 +243,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "29": {
@@ -222,6 +251,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "30": {
@@ -229,6 +259,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "31": {
@@ -236,6 +267,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "32": {
@@ -243,6 +275,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "33": {
@@ -250,6 +283,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "34": {
@@ -257,6 +291,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "35": {
@@ -264,6 +299,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "36": {
@@ -271,6 +307,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "37": {
@@ -278,6 +315,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "38": {
@@ -285,6 +323,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "39": {
@@ -292,6 +331,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "40": {
@@ -299,6 +339,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "41": {
@@ -306,6 +347,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "42": {
@@ -313,13 +355,15 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "43": {
      "correct": 0,
-     "pred": null,
-     "failure": "no_match",
+     "pred": "A",
+     "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "44": {
@@ -327,6 +371,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "45": {
@@ -334,6 +379,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "46": {
@@ -341,6 +387,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "47": {
@@ -348,6 +395,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "48": {
@@ -355,6 +403,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "49": {
@@ -362,6 +411,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "50": {
@@ -369,6 +419,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "51": {
@@ -376,6 +427,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "52": {
@@ -383,6 +435,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "53": {
@@ -390,6 +443,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "54": {
@@ -397,6 +451,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "55": {
@@ -404,6 +459,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "56": {
@@ -411,6 +467,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "57": {
@@ -418,6 +475,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "58": {
@@ -425,6 +483,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "59": {
@@ -432,6 +491,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "60": {
@@ -439,6 +499,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "61": {
@@ -446,6 +507,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "62": {
@@ -453,6 +515,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "63": {
@@ -460,6 +523,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "64": {
@@ -467,6 +531,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "65": {
@@ -474,6 +539,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "66": {
@@ -481,6 +547,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "67": {
@@ -488,6 +555,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "68": {
@@ -495,6 +563,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "69": {
@@ -502,6 +571,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "70": {
@@ -509,6 +579,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "71": {
@@ -516,6 +587,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "72": {
@@ -523,6 +595,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "73": {
@@ -530,6 +603,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "74": {
@@ -537,6 +611,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "75": {
@@ -544,6 +619,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "76": {
@@ -551,6 +627,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "77": {
@@ -558,6 +635,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "78": {
@@ -565,6 +643,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "79": {
@@ -572,6 +651,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "80": {
@@ -579,6 +659,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "81": {
@@ -586,6 +667,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "82": {
@@ -593,6 +675,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "83": {
@@ -600,6 +683,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "84": {
@@ -607,6 +691,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "85": {
@@ -614,6 +699,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "86": {
@@ -621,6 +707,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "87": {
@@ -628,6 +715,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "88": {
@@ -635,6 +723,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "89": {
@@ -642,6 +731,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "90": {
@@ -649,6 +739,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "91": {
@@ -656,6 +747,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "92": {
@@ -663,6 +755,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "93": {
@@ -670,6 +763,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "94": {
@@ -677,6 +771,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "95": {
@@ -684,6 +779,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "96": {
@@ -691,6 +787,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "97": {
@@ -698,6 +795,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "98": {
@@ -705,6 +803,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "99": {
@@ -712,6 +811,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "100": {
@@ -719,6 +819,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "101": {
@@ -726,6 +827,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "102": {
@@ -733,6 +835,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "103": {
@@ -740,6 +843,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "104": {
@@ -747,6 +851,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "105": {
@@ -754,6 +859,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "106": {
@@ -761,6 +867,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "107": {
@@ -768,6 +875,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "108": {
@@ -775,6 +883,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "109": {
@@ -782,6 +891,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "110": {
@@ -789,6 +899,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "111": {
@@ -796,13 +907,15 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "112": {
-     "correct": 0,
-     "pred": null,
-     "failure": "no_match",
-     "correct_last_match": 0,
+     "correct": 1,
+     "pred": "E",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 0,
      "v1_exact_match": 1
     },
     "113": {
@@ -810,6 +923,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "114": {
@@ -817,6 +931,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "115": {
@@ -824,6 +939,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "116": {
@@ -831,6 +947,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "117": {
@@ -838,6 +955,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "118": {
@@ -845,6 +963,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "119": {
@@ -852,6 +971,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "120": {
@@ -859,6 +979,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "121": {
@@ -866,6 +987,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "122": {
@@ -873,6 +995,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "123": {
@@ -880,6 +1003,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "124": {
@@ -887,6 +1011,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "125": {
@@ -894,6 +1019,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "126": {
@@ -901,13 +1027,15 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "127": {
      "correct": 0,
-     "pred": null,
-     "failure": "no_match",
+     "pred": "F",
+     "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "128": {
@@ -915,6 +1043,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "129": {
@@ -922,6 +1051,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "130": {
@@ -929,6 +1059,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "131": {
@@ -936,6 +1067,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "132": {
@@ -943,6 +1075,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "133": {
@@ -950,6 +1083,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "134": {
@@ -957,6 +1091,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "135": {
@@ -964,6 +1099,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "136": {
@@ -971,6 +1107,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "137": {
@@ -978,6 +1115,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "138": {
@@ -985,6 +1123,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "139": {
@@ -992,6 +1131,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "140": {
@@ -999,6 +1139,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "141": {
@@ -1006,6 +1147,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "142": {
@@ -1013,6 +1155,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "143": {
@@ -1020,6 +1163,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "144": {
@@ -1027,6 +1171,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "145": {
@@ -1034,6 +1179,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "146": {
@@ -1041,6 +1187,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "147": {
@@ -1048,13 +1195,15 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "148": {
      "correct": 0,
-     "pred": null,
-     "failure": "no_match",
+     "pred": "H",
+     "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "149": {
@@ -1062,6 +1211,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "150": {
@@ -1069,6 +1219,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "151": {
@@ -1076,6 +1227,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "152": {
@@ -1083,6 +1235,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "153": {
@@ -1090,6 +1243,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "154": {
@@ -1097,6 +1251,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "155": {
@@ -1104,6 +1259,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "156": {
@@ -1111,6 +1267,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "157": {
@@ -1118,6 +1275,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "158": {
@@ -1125,6 +1283,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "159": {
@@ -1132,6 +1291,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "160": {
@@ -1139,6 +1299,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "161": {
@@ -1146,6 +1307,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "162": {
@@ -1153,6 +1315,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "163": {
@@ -1160,6 +1323,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "164": {
@@ -1167,6 +1331,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "165": {
@@ -1174,6 +1339,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "166": {
@@ -1181,6 +1347,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "167": {
@@ -1188,6 +1355,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "168": {
@@ -1195,6 +1363,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "169": {
@@ -1202,6 +1371,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "170": {
@@ -1209,6 +1379,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "171": {
@@ -1216,6 +1387,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "172": {
@@ -1223,6 +1395,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "173": {
@@ -1230,6 +1403,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "174": {
@@ -1237,6 +1411,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "175": {
@@ -1244,6 +1419,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "176": {
@@ -1251,6 +1427,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "177": {
@@ -1258,6 +1435,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "178": {
@@ -1265,6 +1443,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "179": {
@@ -1272,6 +1451,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "180": {
@@ -1279,6 +1459,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "181": {
@@ -1286,6 +1467,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "182": {
@@ -1293,6 +1475,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "183": {
@@ -1300,6 +1483,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "184": {
@@ -1307,6 +1491,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "185": {
@@ -1314,6 +1499,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "186": {
@@ -1321,6 +1507,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "187": {
@@ -1328,6 +1515,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "188": {
@@ -1335,6 +1523,7 @@
      "pred": null,
      "failure": "no_match",
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "189": {
@@ -1342,6 +1531,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "190": {
@@ -1349,6 +1539,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "191": {
@@ -1356,6 +1547,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "192": {
@@ -1363,6 +1555,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "193": {
@@ -1370,6 +1563,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "194": {
@@ -1377,6 +1571,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "195": {
@@ -1384,6 +1579,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "196": {
@@ -1391,6 +1587,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "197": {
@@ -1398,6 +1595,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "198": {
@@ -1405,6 +1603,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "199": {
@@ -1412,6 +1611,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "200": {
@@ -1419,6 +1619,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "201": {
@@ -1426,6 +1627,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "202": {
@@ -1433,6 +1635,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "203": {
@@ -1440,6 +1643,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "204": {
@@ -1447,6 +1651,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "205": {
@@ -1454,6 +1659,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "206": {
@@ -1461,6 +1667,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "207": {
@@ -1468,6 +1675,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "208": {
@@ -1475,6 +1683,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "209": {
@@ -1482,6 +1691,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "210": {
@@ -1489,6 +1699,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "211": {
@@ -1496,6 +1707,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "212": {
@@ -1503,6 +1715,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "213": {
@@ -1510,6 +1723,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "214": {
@@ -1517,6 +1731,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "215": {
@@ -1524,6 +1739,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "216": {
@@ -1531,6 +1747,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "217": {
@@ -1538,6 +1755,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "218": {
@@ -1545,6 +1763,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "219": {
@@ -1552,6 +1771,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "220": {
@@ -1559,6 +1779,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "221": {
@@ -1566,6 +1787,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "222": {
@@ -1573,6 +1795,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "223": {
@@ -1580,6 +1803,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "224": {
@@ -1587,6 +1811,7 @@
      "pred": null,
      "failure": "no_match",
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "225": {
@@ -1594,6 +1819,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "226": {
@@ -1601,6 +1827,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "227": {
@@ -1608,6 +1835,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "228": {
@@ -1615,6 +1843,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "229": {
@@ -1622,13 +1851,15 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "230": {
-     "correct": 0,
-     "pred": null,
-     "failure": "no_match",
-     "correct_last_match": 0,
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 0,
      "v1_exact_match": 1
     },
     "231": {
@@ -1636,6 +1867,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "232": {
@@ -1643,6 +1875,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "233": {
@@ -1650,6 +1883,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "234": {
@@ -1657,6 +1891,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "235": {
@@ -1664,6 +1899,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "236": {
@@ -1671,6 +1907,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "237": {
@@ -1678,6 +1915,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "238": {
@@ -1685,6 +1923,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "239": {
@@ -1692,6 +1931,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "240": {
@@ -1699,6 +1939,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "241": {
@@ -1706,6 +1947,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "242": {
@@ -1713,6 +1955,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "243": {
@@ -1720,6 +1963,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "244": {
@@ -1727,6 +1971,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "245": {
@@ -1734,6 +1979,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "246": {
@@ -1741,6 +1987,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "247": {
@@ -1748,6 +1995,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "248": {
@@ -1755,6 +2003,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "249": {
@@ -1762,6 +2011,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "250": {
@@ -1769,6 +2019,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "251": {
@@ -1776,6 +2027,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "252": {
@@ -1783,6 +2035,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "253": {
@@ -1790,6 +2043,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 0,
      "v1_exact_match": 1
     },
     "254": {
@@ -1797,6 +2051,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "255": {
@@ -1804,6 +2059,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "256": {
@@ -1811,6 +2067,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "257": {
@@ -1818,6 +2075,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "258": {
@@ -1825,6 +2083,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "259": {
@@ -1832,6 +2091,7 @@
      "pred": "E",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "260": {
@@ -1839,6 +2099,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "261": {
@@ -1846,6 +2107,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "262": {
@@ -1853,6 +2115,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "263": {
@@ -1860,6 +2123,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "264": {
@@ -1867,6 +2131,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "265": {
@@ -1874,6 +2139,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "266": {
@@ -1881,6 +2147,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "267": {
@@ -1888,6 +2155,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "268": {
@@ -1895,6 +2163,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "269": {
@@ -1902,6 +2171,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "270": {
@@ -1909,6 +2179,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "271": {
@@ -1916,6 +2187,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "272": {
@@ -1923,6 +2195,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "273": {
@@ -1930,6 +2203,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "274": {
@@ -1937,6 +2211,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "275": {
@@ -1944,6 +2219,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "276": {
@@ -1951,6 +2227,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "277": {
@@ -1958,6 +2235,7 @@
      "pred": "I",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "278": {
@@ -1965,6 +2243,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "279": {
@@ -1972,6 +2251,7 @@
      "pred": "G",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "280": {
@@ -1979,6 +2259,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "281": {
@@ -1986,6 +2267,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "282": {
@@ -1993,6 +2275,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "283": {
@@ -2000,6 +2283,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "284": {
@@ -2007,6 +2291,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "285": {
@@ -2014,6 +2299,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "286": {
@@ -2021,6 +2307,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "287": {
@@ -2028,6 +2315,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "288": {
@@ -2035,6 +2323,7 @@
      "pred": "J",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "289": {
@@ -2042,6 +2331,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "290": {
@@ -2049,6 +2339,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "291": {
@@ -2056,6 +2347,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "292": {
@@ -2063,6 +2355,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "293": {
@@ -2070,6 +2363,7 @@
      "pred": "H",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "294": {
@@ -2077,6 +2371,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "295": {
@@ -2084,6 +2379,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "296": {
@@ -2091,6 +2387,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "297": {
@@ -2098,6 +2395,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "298": {
@@ -2105,6 +2403,7 @@
      "pred": "F",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "299": {
@@ -2112,6 +2411,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     }
    }
@@ -2129,6 +2429,7 @@
      "pred": "3",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "1": {
@@ -2136,6 +2437,7 @@
      "pred": "20",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "2": {
@@ -2143,6 +2445,7 @@
      "pred": "460",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "3": {
@@ -2150,6 +2453,7 @@
      "pred": "694",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "4": {
@@ -2157,6 +2461,7 @@
      "pred": "60",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "5": {
@@ -2164,6 +2469,7 @@
      "pred": "57500",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "6": {
@@ -2171,6 +2477,7 @@
      "pred": "15",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "7": {
@@ -2178,6 +2485,7 @@
      "pred": "243",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "8": {
@@ -2185,6 +2493,7 @@
      "pred": "104",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "9": {
@@ -2192,6 +2501,7 @@
      "pred": "80",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "10": {
@@ -2199,6 +2509,7 @@
      "pred": "23",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "11": {
@@ -2206,6 +2517,7 @@
      "pred": "10",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "12": {
@@ -2213,6 +2525,7 @@
      "pred": "18",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "13": {
@@ -2220,6 +2533,7 @@
      "pred": "163",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "14": {
@@ -2227,6 +2541,7 @@
      "pred": "800",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "15": {
@@ -2234,6 +2549,7 @@
      "pred": "40",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "16": {
@@ -2241,6 +2557,7 @@
      "pred": "83",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "17": {
@@ -2248,6 +2565,7 @@
      "pred": "1596",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "18": {
@@ -2255,6 +2573,7 @@
      "pred": "300",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "19": {
@@ -2262,6 +2581,7 @@
      "pred": "36",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "20": {
@@ -2269,6 +2589,7 @@
      "pred": "60",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "21": {
@@ -2276,6 +2597,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "22": {
@@ -2283,6 +2605,7 @@
      "pred": "6",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "23": {
@@ -2290,6 +2613,7 @@
      "pred": "600",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "24": {
@@ -2297,6 +2621,7 @@
      "pred": "15",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "25": {
@@ -2304,6 +2629,7 @@
      "pred": "22",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "26": {
@@ -2311,6 +2637,7 @@
      "pred": "24",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "27": {
@@ -2318,6 +2645,7 @@
      "pred": "40",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "28": {
@@ -2325,6 +2653,7 @@
      "pred": "140",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "29": {
@@ -2332,6 +2661,7 @@
      "pred": "20",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "30": {
@@ -2339,6 +2669,7 @@
      "pred": "42",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "31": {
@@ -2346,6 +2677,7 @@
      "pred": "4",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "32": {
@@ -2353,6 +2685,7 @@
      "pred": null,
      "failure": "no_match",
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "33": {
@@ -2360,6 +2693,7 @@
      "pred": "10000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "34": {
@@ -2367,6 +2701,7 @@
      "pred": "720",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "35": {
@@ -2374,6 +2709,7 @@
      "pred": "140",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "36": {
@@ -2381,6 +2717,7 @@
      "pred": "16",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "37": {
@@ -2388,6 +2725,7 @@
      "pred": "280",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "38": {
@@ -2395,6 +2733,7 @@
      "pred": "18000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "39": {
@@ -2402,6 +2741,7 @@
      "pred": "350",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "40": {
@@ -2409,6 +2749,7 @@
      "pred": "130",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "41": {
@@ -2416,6 +2757,7 @@
      "pred": "160",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "42": {
@@ -2423,6 +2765,7 @@
      "pred": "23",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "43": {
@@ -2430,6 +2773,7 @@
      "pred": "2",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "44": {
@@ -2437,6 +2781,7 @@
      "pred": "30",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "45": {
@@ -2444,6 +2789,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "46": {
@@ -2451,6 +2797,7 @@
      "pred": "91",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "47": {
@@ -2458,6 +2805,7 @@
      "pred": "6277",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "48": {
@@ -2465,6 +2813,7 @@
      "pred": "7500",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "49": {
@@ -2472,6 +2821,7 @@
      "pred": "100",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "50": {
@@ -2479,6 +2829,7 @@
      "pred": "98",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "51": {
@@ -2486,6 +2837,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "52": {
@@ -2493,6 +2845,7 @@
      "pred": "220",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "53": {
@@ -2500,6 +2853,7 @@
      "pred": "15",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "54": {
@@ -2507,6 +2861,7 @@
      "pred": "45",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "55": {
@@ -2514,6 +2869,7 @@
      "pred": "140",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "56": {
@@ -2521,6 +2877,7 @@
      "pred": "20000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "57": {
@@ -2528,6 +2885,7 @@
      "pred": "180",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "58": {
@@ -2535,6 +2893,7 @@
      "pred": "50",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "59": {
@@ -2542,6 +2901,7 @@
      "pred": "75",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "60": {
@@ -2549,6 +2909,7 @@
      "pred": "21",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "61": {
@@ -2556,6 +2917,7 @@
      "pred": "300",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "62": {
@@ -2563,6 +2925,7 @@
      "pred": "73",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "63": {
@@ -2570,6 +2933,7 @@
      "pred": "45",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "64": {
@@ -2577,6 +2941,7 @@
      "pred": "315",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "65": {
@@ -2584,6 +2949,7 @@
      "pred": "3200",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "66": {
@@ -2591,6 +2957,7 @@
      "pred": "138",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "67": {
@@ -2598,6 +2965,7 @@
      "pred": "360",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "68": {
@@ -2605,6 +2973,7 @@
      "pred": "8",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "69": {
@@ -2612,6 +2981,7 @@
      "pred": "16",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "70": {
@@ -2619,6 +2989,7 @@
      "pred": "83",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "71": {
@@ -2626,6 +2997,7 @@
      "pred": "500",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "72": {
@@ -2633,6 +3005,7 @@
      "pred": "1",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "73": {
@@ -2640,6 +3013,7 @@
      "pred": "14",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "74": {
@@ -2647,6 +3021,7 @@
      "pred": "2",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "75": {
@@ -2654,6 +3029,7 @@
      "pred": "14",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "76": {
@@ -2661,6 +3037,7 @@
      "pred": "6",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "77": {
@@ -2668,6 +3045,7 @@
      "pred": "72",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "78": {
@@ -2675,6 +3053,7 @@
      "pred": "36",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "79": {
@@ -2682,6 +3061,7 @@
      "pred": "8",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "80": {
@@ -2689,6 +3069,7 @@
      "pred": "6",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "81": {
@@ -2696,6 +3077,7 @@
      "pred": "19",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "82": {
@@ -2703,6 +3085,7 @@
      "pred": "48",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "83": {
@@ -2710,6 +3093,7 @@
      "pred": "15",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "84": {
@@ -2717,6 +3101,7 @@
      "pred": "50",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "85": {
@@ -2724,6 +3109,7 @@
      "pred": "32",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "86": {
@@ -2731,6 +3117,7 @@
      "pred": "36",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "87": {
@@ -2738,6 +3125,7 @@
      "pred": "6",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "88": {
@@ -2745,6 +3133,7 @@
      "pred": "12",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "89": {
@@ -2752,6 +3141,7 @@
      "pred": "15",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "90": {
@@ -2759,6 +3149,7 @@
      "pred": "3",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "91": {
@@ -2766,6 +3157,7 @@
      "pred": "168",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "92": {
@@ -2773,6 +3165,7 @@
      "pred": "135",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "93": {
@@ -2780,6 +3173,7 @@
      "pred": "168000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "94": {
@@ -2787,6 +3181,7 @@
      "pred": "56",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "95": {
@@ -2794,6 +3189,7 @@
      "pred": "17000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "96": {
@@ -2801,6 +3197,7 @@
      "pred": "-8",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "97": {
@@ -2808,6 +3205,7 @@
      "pred": "6",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "98": {
@@ -2815,6 +3213,7 @@
      "pred": "112",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "99": {
@@ -2822,6 +3221,7 @@
      "pred": "6400",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "100": {
@@ -2829,6 +3229,7 @@
      "pred": "78",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "101": {
@@ -2836,6 +3237,7 @@
      "pred": "45",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "102": {
@@ -2843,6 +3245,7 @@
      "pred": "120",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "103": {
@@ -2850,6 +3253,7 @@
      "pred": "80",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "104": {
@@ -2857,6 +3261,7 @@
      "pred": "20",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "105": {
@@ -2864,6 +3269,7 @@
      "pred": "15400",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "106": {
@@ -2871,6 +3277,7 @@
      "pred": "84",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "107": {
@@ -2878,6 +3285,7 @@
      "pred": "220",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "108": {
@@ -2885,6 +3293,7 @@
      "pred": "4",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "109": {
@@ -2892,6 +3301,7 @@
      "pred": "16",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "110": {
@@ -2899,6 +3309,7 @@
      "pred": "32",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "111": {
@@ -2906,6 +3317,7 @@
      "pred": "25",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "112": {
@@ -2913,6 +3325,7 @@
      "pred": "112",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "113": {
@@ -2920,6 +3333,7 @@
      "pred": "10",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "114": {
@@ -2927,6 +3341,7 @@
      "pred": "273",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "115": {
@@ -2934,6 +3349,7 @@
      "pred": "18",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "116": {
@@ -2941,6 +3357,7 @@
      "pred": "4",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "117": {
@@ -2948,6 +3365,7 @@
      "pred": "300",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "118": {
@@ -2955,6 +3373,7 @@
      "pred": "25",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "119": {
@@ -2962,6 +3381,7 @@
      "pred": "16",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "120": {
@@ -2969,6 +3389,7 @@
      "pred": "188",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "121": {
@@ -2976,6 +3397,7 @@
      "pred": "130",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "122": {
@@ -2983,6 +3405,7 @@
      "pred": "27",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "123": {
@@ -2990,6 +3413,7 @@
      "pred": "450",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "124": {
@@ -2997,6 +3421,7 @@
      "pred": "54",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "125": {
@@ -3004,6 +3429,7 @@
      "pred": "70",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "126": {
@@ -3011,6 +3437,7 @@
      "pred": "45",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "127": {
@@ -3018,6 +3445,7 @@
      "pred": "82",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "128": {
@@ -3025,6 +3453,7 @@
      "pred": "240",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "129": {
@@ -3032,6 +3461,7 @@
      "pred": "23",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "130": {
@@ -3039,6 +3469,7 @@
      "pred": "37",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "131": {
@@ -3046,6 +3477,7 @@
      "pred": "11232",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "132": {
@@ -3053,6 +3485,7 @@
      "pred": "7",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "133": {
@@ -3060,6 +3493,7 @@
      "pred": "500",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "134": {
@@ -3067,6 +3501,7 @@
      "pred": "120",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "135": {
@@ -3074,6 +3509,7 @@
      "pred": "2",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "136": {
@@ -3081,6 +3517,7 @@
      "pred": "30",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "137": {
@@ -3088,6 +3525,7 @@
      "pred": "15",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "138": {
@@ -3095,6 +3533,7 @@
      "pred": "69",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "139": {
@@ -3102,6 +3541,7 @@
      "pred": "10",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "140": {
@@ -3109,6 +3549,7 @@
      "pred": "1800",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "141": {
@@ -3116,6 +3557,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "142": {
@@ -3123,6 +3565,7 @@
      "pred": "54",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "143": {
@@ -3130,6 +3573,7 @@
      "pred": "10800",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "144": {
@@ -3137,6 +3581,7 @@
      "pred": "840",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "145": {
@@ -3144,6 +3589,7 @@
      "pred": "48",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "146": {
@@ -3151,6 +3597,7 @@
      "pred": "160000",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "147": {
@@ -3158,6 +3605,7 @@
      "pred": "2100",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "148": {
@@ -3165,6 +3613,7 @@
      "pred": "105",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "149": {
@@ -3172,6 +3621,7 @@
      "pred": "15",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "150": {
@@ -3179,6 +3629,7 @@
      "pred": "44",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "151": {
@@ -3186,6 +3637,7 @@
      "pred": "120",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "152": {
@@ -3193,6 +3645,7 @@
      "pred": "80",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "153": {
@@ -3200,6 +3653,7 @@
      "pred": "50",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "154": {
@@ -3207,6 +3661,7 @@
      "pred": "11",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "155": {
@@ -3214,6 +3669,7 @@
      "pred": "80",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "156": {
@@ -3221,6 +3677,7 @@
      "pred": "13",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "157": {
@@ -3228,6 +3685,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "158": {
@@ -3235,6 +3693,7 @@
      "pred": "27",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "159": {
@@ -3242,6 +3701,7 @@
      "pred": "2800",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "160": {
@@ -3249,6 +3709,7 @@
      "pred": "168",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "161": {
@@ -3256,6 +3717,7 @@
      "pred": "6",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "162": {
@@ -3263,6 +3725,7 @@
      "pred": "2450",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "163": {
@@ -3270,6 +3733,7 @@
      "pred": "8",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "164": {
@@ -3277,6 +3741,7 @@
      "pred": "1100",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "165": {
@@ -3284,6 +3749,7 @@
      "pred": "128",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "166": {
@@ -3291,6 +3757,7 @@
      "pred": "7",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "167": {
@@ -3298,6 +3765,7 @@
      "pred": "16",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "168": {
@@ -3305,6 +3773,7 @@
      "pred": "12",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "169": {
@@ -3312,6 +3781,7 @@
      "pred": "110",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "170": {
@@ -3319,6 +3789,7 @@
      "pred": "10",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "171": {
@@ -3326,6 +3797,7 @@
      "pred": "276",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "172": {
@@ -3333,6 +3805,7 @@
      "pred": "25",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "173": {
@@ -3340,6 +3813,7 @@
      "pred": "4",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "174": {
@@ -3347,6 +3821,7 @@
      "pred": "32",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "175": {
@@ -3354,6 +3829,7 @@
      "pred": "428",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "176": {
@@ -3361,6 +3837,7 @@
      "pred": "1240",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "177": {
@@ -3368,6 +3845,7 @@
      "pred": "1170",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "178": {
@@ -3375,6 +3853,7 @@
      "pred": "16",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "179": {
@@ -3382,6 +3861,7 @@
      "pred": "1260",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "180": {
@@ -3389,6 +3869,7 @@
      "pred": "153",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "181": {
@@ -3396,6 +3877,7 @@
      "pred": "324",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "182": {
@@ -3403,6 +3885,7 @@
      "pred": "36",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "183": {
@@ -3410,6 +3893,7 @@
      "pred": "19",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "184": {
@@ -3417,6 +3901,7 @@
      "pred": "10",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "185": {
@@ -3424,6 +3909,7 @@
      "pred": "13",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "186": {
@@ -3431,6 +3917,7 @@
      "pred": "30",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "187": {
@@ -3438,6 +3925,7 @@
      "pred": "23",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "188": {
@@ -3445,6 +3933,7 @@
      "pred": "7",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "189": {
@@ -3452,6 +3941,7 @@
      "pred": "12",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "190": {
@@ -3459,6 +3949,7 @@
      "pred": "60",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "191": {
@@ -3466,6 +3957,7 @@
      "pred": "41",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "192": {
@@ -3473,6 +3965,7 @@
      "pred": "7000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "193": {
@@ -3480,6 +3973,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "194": {
@@ -3487,6 +3981,7 @@
      "pred": "16",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "195": {
@@ -3494,6 +3989,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "196": {
@@ -3501,6 +3997,7 @@
      "pred": "25",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "197": {
@@ -3508,6 +4005,7 @@
      "pred": "500",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "198": {
@@ -3515,6 +4013,7 @@
      "pred": "26",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "199": {
@@ -3522,6 +4021,7 @@
      "pred": "74",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "200": {
@@ -3529,6 +4029,7 @@
      "pred": "1",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "201": {
@@ -3536,6 +4037,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "202": {
@@ -3543,6 +4045,7 @@
      "pred": "10",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "203": {
@@ -3550,6 +4053,7 @@
      "pred": "23",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "204": {
@@ -3557,6 +4061,7 @@
      "pred": "14",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "205": {
@@ -3564,6 +4069,7 @@
      "pred": "47",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "206": {
@@ -3571,6 +4077,7 @@
      "pred": "14",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "207": {
@@ -3578,6 +4085,7 @@
      "pred": "85000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "208": {
@@ -3585,6 +4093,7 @@
      "pred": "50",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "209": {
@@ -3592,6 +4101,7 @@
      "pred": "4",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "210": {
@@ -3599,6 +4109,7 @@
      "pred": "13",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "211": {
@@ -3606,6 +4117,7 @@
      "pred": "15",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "212": {
@@ -3613,6 +4125,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "213": {
@@ -3620,6 +4133,7 @@
      "pred": "452",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "214": {
@@ -3627,6 +4141,7 @@
      "pred": "1",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "215": {
@@ -3634,6 +4149,7 @@
      "pred": "48",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "216": {
@@ -3641,6 +4157,7 @@
      "pred": "227",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "217": {
@@ -3648,6 +4165,7 @@
      "pred": "79",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "218": {
@@ -3655,6 +4173,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "219": {
@@ -3662,6 +4181,7 @@
      "pred": "540",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "220": {
@@ -3669,6 +4189,7 @@
      "pred": "160",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "221": {
@@ -3676,6 +4197,7 @@
      "pred": "63",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "222": {
@@ -3683,6 +4205,7 @@
      "pred": "3",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "223": {
@@ -3690,6 +4213,7 @@
      "pred": "6",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "224": {
@@ -3697,6 +4221,7 @@
      "pred": "45",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "225": {
@@ -3704,6 +4229,7 @@
      "pred": "6000",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "226": {
@@ -3711,6 +4237,7 @@
      "pred": "1",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "227": {
@@ -3718,6 +4245,7 @@
      "pred": "2",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "228": {
@@ -3725,6 +4253,7 @@
      "pred": "1490",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "229": {
@@ -3732,6 +4261,7 @@
      "pred": "6000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "230": {
@@ -3739,6 +4269,7 @@
      "pred": "45",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "231": {
@@ -3746,6 +4277,7 @@
      "pred": "43200",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "232": {
@@ -3753,6 +4285,7 @@
      "pred": "12",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "233": {
@@ -3760,6 +4293,7 @@
      "pred": "2",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "234": {
@@ -3767,6 +4301,7 @@
      "pred": "35",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "235": {
@@ -3774,6 +4309,7 @@
      "pred": "3.5",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "236": {
@@ -3781,6 +4317,7 @@
      "pred": "130000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "237": {
@@ -3788,6 +4325,7 @@
      "pred": "420",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "238": {
@@ -3795,6 +4333,7 @@
      "pred": "9860.78",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "239": {
@@ -3802,6 +4341,7 @@
      "pred": "20",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "240": {
@@ -3809,6 +4349,7 @@
      "pred": "55",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "241": {
@@ -3816,6 +4357,7 @@
      "pred": "2400",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "242": {
@@ -3823,6 +4365,7 @@
      "pred": "156",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "243": {
@@ -3830,6 +4373,7 @@
      "pred": "250",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "244": {
@@ -3837,6 +4381,7 @@
      "pred": "320",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "245": {
@@ -3844,6 +4389,7 @@
      "pred": "24",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "246": {
@@ -3851,6 +4397,7 @@
      "pred": "21",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "247": {
@@ -3858,6 +4405,7 @@
      "pred": "162",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "248": {
@@ -3865,6 +4413,7 @@
      "pred": "145",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "249": {
@@ -3872,6 +4421,7 @@
      "pred": "2",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "250": {
@@ -3879,6 +4429,7 @@
      "pred": "20",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "251": {
@@ -3886,6 +4437,7 @@
      "pred": "30",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "252": {
@@ -3893,6 +4445,7 @@
      "pred": "1080",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "253": {
@@ -3900,6 +4453,7 @@
      "pred": "144",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "254": {
@@ -3907,6 +4461,7 @@
      "pred": "480",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "255": {
@@ -3914,6 +4469,7 @@
      "pred": "20",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "256": {
@@ -3921,6 +4477,7 @@
      "pred": "3",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "257": {
@@ -3928,6 +4485,7 @@
      "pred": "60",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "258": {
@@ -3935,6 +4493,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "259": {
@@ -3942,6 +4501,7 @@
      "pred": "750",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "260": {
@@ -3949,6 +4509,7 @@
      "pred": "45000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "261": {
@@ -3956,6 +4517,7 @@
      "pred": "7",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "262": {
@@ -3963,6 +4525,7 @@
      "pred": "1",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "263": {
@@ -3970,6 +4533,7 @@
      "pred": "21",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "264": {
@@ -3977,6 +4541,7 @@
      "pred": "120",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "265": {
@@ -3984,6 +4549,7 @@
      "pred": "1125",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "266": {
@@ -3991,6 +4557,7 @@
      "pred": "170",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "267": {
@@ -3998,6 +4565,7 @@
      "pred": "2",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "268": {
@@ -4005,6 +4573,7 @@
      "pred": "240",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "269": {
@@ -4012,6 +4581,7 @@
      "pred": "24",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "270": {
@@ -4019,6 +4589,7 @@
      "pred": "19",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "271": {
@@ -4026,6 +4597,7 @@
      "pred": "1200",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "272": {
@@ -4033,6 +4605,7 @@
      "pred": "168",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "273": {
@@ -4040,6 +4613,7 @@
      "pred": "27",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "274": {
@@ -4047,6 +4621,7 @@
      "pred": "150",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "275": {
@@ -4054,6 +4629,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "276": {
@@ -4061,6 +4637,7 @@
      "pred": "75",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "277": {
@@ -4068,6 +4645,7 @@
      "pred": "350",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "278": {
@@ -4075,6 +4653,7 @@
      "pred": "3",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "279": {
@@ -4082,6 +4661,7 @@
      "pred": "66",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "280": {
@@ -4089,6 +4669,7 @@
      "pred": "15",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "281": {
@@ -4096,6 +4677,7 @@
      "pred": "12",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "282": {
@@ -4103,6 +4685,7 @@
      "pred": "60",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "283": {
@@ -4110,6 +4693,7 @@
      "pred": "520",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "284": {
@@ -4117,6 +4701,7 @@
      "pred": "96",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "285": {
@@ -4124,6 +4709,7 @@
      "pred": "120",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "286": {
@@ -4131,6 +4717,7 @@
      "pred": "30",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "287": {
@@ -4138,6 +4725,7 @@
      "pred": "15",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "288": {
@@ -4145,6 +4733,7 @@
      "pred": "210",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "289": {
@@ -4152,6 +4741,7 @@
      "pred": "40",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "290": {
@@ -4159,6 +4749,7 @@
      "pred": "54",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "291": {
@@ -4166,6 +4757,7 @@
      "pred": "70",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "292": {
@@ -4173,6 +4765,7 @@
      "pred": "180",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "293": {
@@ -4180,6 +4773,7 @@
      "pred": "7",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "294": {
@@ -4187,6 +4781,7 @@
      "pred": "67",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "295": {
@@ -4194,6 +4789,7 @@
      "pred": "2",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "296": {
@@ -4201,6 +4797,7 @@
      "pred": "120",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "297": {
@@ -4208,6 +4805,7 @@
      "pred": "4",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "298": {
@@ -4215,6 +4813,7 @@
      "pred": "1000",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "299": {
@@ -4222,6 +4821,7 @@
      "pred": "5",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     }
    }
@@ -4239,6 +4839,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "1": {
@@ -4246,6 +4847,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "2": {
@@ -4253,6 +4855,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "3": {
@@ -4260,6 +4863,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "4": {
@@ -4267,6 +4871,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "5": {
@@ -4274,6 +4879,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "6": {
@@ -4281,6 +4887,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "7": {
@@ -4288,6 +4895,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "8": {
@@ -4295,6 +4903,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "9": {
@@ -4302,6 +4911,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "10": {
@@ -4309,6 +4919,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "11": {
@@ -4316,6 +4927,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "12": {
@@ -4323,6 +4935,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "13": {
@@ -4330,6 +4943,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "14": {
@@ -4337,6 +4951,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "15": {
@@ -4344,6 +4959,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "16": {
@@ -4351,6 +4967,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "17": {
@@ -4358,6 +4975,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "18": {
@@ -4365,6 +4983,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "19": {
@@ -4372,6 +4991,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "20": {
@@ -4379,6 +4999,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "21": {
@@ -4386,6 +5007,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "22": {
@@ -4393,6 +5015,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "23": {
@@ -4400,6 +5023,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "24": {
@@ -4407,6 +5031,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "25": {
@@ -4414,6 +5039,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "26": {
@@ -4421,6 +5047,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "27": {
@@ -4428,6 +5055,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "28": {
@@ -4435,6 +5063,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "29": {
@@ -4442,6 +5071,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "30": {
@@ -4449,6 +5079,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "31": {
@@ -4456,6 +5087,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "32": {
@@ -4463,6 +5095,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "33": {
@@ -4470,6 +5103,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "34": {
@@ -4477,6 +5111,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "35": {
@@ -4484,6 +5119,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "36": {
@@ -4491,6 +5127,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "37": {
@@ -4498,6 +5135,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "38": {
@@ -4505,6 +5143,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "39": {
@@ -4512,6 +5151,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "40": {
@@ -4519,6 +5159,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "41": {
@@ -4526,6 +5167,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "42": {
@@ -4533,6 +5175,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "43": {
@@ -4540,6 +5183,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "44": {
@@ -4547,6 +5191,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "45": {
@@ -4554,6 +5199,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "46": {
@@ -4561,6 +5207,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "47": {
@@ -4568,6 +5215,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "48": {
@@ -4575,6 +5223,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "49": {
@@ -4582,6 +5231,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "50": {
@@ -4589,6 +5239,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "51": {
@@ -4596,6 +5247,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "52": {
@@ -4603,6 +5255,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "53": {
@@ -4610,6 +5263,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "54": {
@@ -4617,6 +5271,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "55": {
@@ -4624,6 +5279,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "56": {
@@ -4631,6 +5287,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "57": {
@@ -4638,6 +5295,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "58": {
@@ -4645,6 +5303,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "59": {
@@ -4652,6 +5311,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "60": {
@@ -4659,6 +5319,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "61": {
@@ -4666,6 +5327,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "62": {
@@ -4673,6 +5335,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "63": {
@@ -4680,6 +5343,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "64": {
@@ -4687,6 +5351,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "65": {
@@ -4694,6 +5359,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "66": {
@@ -4701,6 +5367,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "67": {
@@ -4708,6 +5375,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "68": {
@@ -4715,6 +5383,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "69": {
@@ -4722,6 +5391,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "70": {
@@ -4729,6 +5399,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "71": {
@@ -4736,6 +5407,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "72": {
@@ -4743,6 +5415,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "73": {
@@ -4750,6 +5423,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "74": {
@@ -4757,6 +5431,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "75": {
@@ -4764,6 +5439,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "76": {
@@ -4771,6 +5447,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "77": {
@@ -4778,6 +5455,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "78": {
@@ -4785,6 +5463,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "79": {
@@ -4792,6 +5471,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "80": {
@@ -4799,6 +5479,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "81": {
@@ -4806,6 +5487,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "82": {
@@ -4813,6 +5495,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "83": {
@@ -4820,6 +5503,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "84": {
@@ -4827,6 +5511,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "85": {
@@ -4834,6 +5519,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "86": {
@@ -4841,6 +5527,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "87": {
@@ -4848,6 +5535,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "88": {
@@ -4855,6 +5543,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "89": {
@@ -4862,6 +5551,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "90": {
@@ -4869,6 +5559,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "91": {
@@ -4876,6 +5567,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "92": {
@@ -4883,6 +5575,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "93": {
@@ -4890,6 +5583,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "94": {
@@ -4897,6 +5591,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "95": {
@@ -4904,6 +5599,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "96": {
@@ -4911,6 +5607,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "97": {
@@ -4918,6 +5615,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "98": {
@@ -4925,6 +5623,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "99": {
@@ -4932,6 +5631,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "100": {
@@ -4939,6 +5639,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "101": {
@@ -4946,6 +5647,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "102": {
@@ -4953,6 +5655,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "103": {
@@ -4960,6 +5663,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "104": {
@@ -4967,6 +5671,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "105": {
@@ -4974,6 +5679,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "106": {
@@ -4981,6 +5687,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "107": {
@@ -4988,6 +5695,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "108": {
@@ -4995,6 +5703,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "109": {
@@ -5002,6 +5711,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "110": {
@@ -5009,6 +5719,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "111": {
@@ -5016,6 +5727,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "112": {
@@ -5023,6 +5735,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "113": {
@@ -5030,6 +5743,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "114": {
@@ -5037,6 +5751,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "115": {
@@ -5044,6 +5759,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "116": {
@@ -5051,6 +5767,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "117": {
@@ -5058,6 +5775,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "118": {
@@ -5065,6 +5783,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "119": {
@@ -5072,6 +5791,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "120": {
@@ -5079,6 +5799,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "121": {
@@ -5086,6 +5807,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "122": {
@@ -5093,6 +5815,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "123": {
@@ -5100,6 +5823,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "124": {
@@ -5107,6 +5831,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "125": {
@@ -5114,6 +5839,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "126": {
@@ -5121,6 +5847,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "127": {
@@ -5128,6 +5855,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "128": {
@@ -5135,6 +5863,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "129": {
@@ -5142,6 +5871,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "130": {
@@ -5149,6 +5879,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "131": {
@@ -5156,6 +5887,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "132": {
@@ -5163,6 +5895,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "133": {
@@ -5170,6 +5903,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "134": {
@@ -5177,6 +5911,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "135": {
@@ -5184,6 +5919,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "136": {
@@ -5191,6 +5927,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "137": {
@@ -5198,6 +5935,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "138": {
@@ -5205,6 +5943,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "139": {
@@ -5212,6 +5951,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "140": {
@@ -5219,6 +5959,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "141": {
@@ -5226,6 +5967,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "142": {
@@ -5233,6 +5975,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "143": {
@@ -5240,6 +5983,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "144": {
@@ -5247,6 +5991,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "145": {
@@ -5254,6 +5999,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "146": {
@@ -5261,6 +6007,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "147": {
@@ -5268,6 +6015,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "148": {
@@ -5275,6 +6023,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "149": {
@@ -5282,6 +6031,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "150": {
@@ -5289,6 +6039,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "151": {
@@ -5296,6 +6047,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "152": {
@@ -5303,6 +6055,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "153": {
@@ -5310,6 +6063,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "154": {
@@ -5317,6 +6071,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "155": {
@@ -5324,6 +6079,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "156": {
@@ -5331,6 +6087,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "157": {
@@ -5338,6 +6095,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "158": {
@@ -5345,6 +6103,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "159": {
@@ -5352,6 +6111,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "160": {
@@ -5359,6 +6119,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "161": {
@@ -5366,6 +6127,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "162": {
@@ -5373,6 +6135,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "163": {
@@ -5380,6 +6143,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "164": {
@@ -5387,6 +6151,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "165": {
@@ -5394,6 +6159,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "166": {
@@ -5401,6 +6167,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "167": {
@@ -5408,6 +6175,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "168": {
@@ -5415,6 +6183,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "169": {
@@ -5422,6 +6191,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "170": {
@@ -5429,6 +6199,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "171": {
@@ -5436,6 +6207,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "172": {
@@ -5443,6 +6215,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "173": {
@@ -5450,6 +6223,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "174": {
@@ -5457,6 +6231,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "175": {
@@ -5464,6 +6239,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "176": {
@@ -5471,6 +6247,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "177": {
@@ -5478,6 +6255,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "178": {
@@ -5485,6 +6263,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "179": {
@@ -5492,6 +6271,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "180": {
@@ -5499,6 +6279,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "181": {
@@ -5506,6 +6287,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "182": {
@@ -5513,6 +6295,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "183": {
@@ -5520,6 +6303,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "184": {
@@ -5527,6 +6311,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "185": {
@@ -5534,6 +6319,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "186": {
@@ -5541,6 +6327,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "187": {
@@ -5548,6 +6335,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "188": {
@@ -5555,6 +6343,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "189": {
@@ -5562,6 +6351,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "190": {
@@ -5569,6 +6359,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "191": {
@@ -5576,6 +6367,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "192": {
@@ -5583,6 +6375,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "193": {
@@ -5590,6 +6383,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "194": {
@@ -5597,6 +6391,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "195": {
@@ -5604,6 +6399,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "196": {
@@ -5611,6 +6407,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "197": {
@@ -5618,6 +6415,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "198": {
@@ -5625,6 +6423,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "199": {
@@ -5632,6 +6431,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "200": {
@@ -5639,6 +6439,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "201": {
@@ -5646,6 +6447,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "202": {
@@ -5653,6 +6455,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "203": {
@@ -5660,6 +6463,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "204": {
@@ -5667,6 +6471,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "205": {
@@ -5674,6 +6479,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "206": {
@@ -5681,6 +6487,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "207": {
@@ -5688,6 +6495,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "208": {
@@ -5695,6 +6503,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "209": {
@@ -5702,6 +6511,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "210": {
@@ -5709,6 +6519,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "211": {
@@ -5716,6 +6527,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "212": {
@@ -5723,6 +6535,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "213": {
@@ -5730,6 +6543,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "214": {
@@ -5737,6 +6551,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "215": {
@@ -5744,6 +6559,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "216": {
@@ -5751,6 +6567,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "217": {
@@ -5758,6 +6575,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "218": {
@@ -5765,6 +6583,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "219": {
@@ -5772,6 +6591,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "220": {
@@ -5779,6 +6599,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "221": {
@@ -5786,6 +6607,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "222": {
@@ -5793,6 +6615,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "223": {
@@ -5800,6 +6623,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "224": {
@@ -5807,6 +6631,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "225": {
@@ -5814,6 +6639,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "226": {
@@ -5821,6 +6647,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "227": {
@@ -5828,6 +6655,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "228": {
@@ -5835,6 +6663,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "229": {
@@ -5842,6 +6671,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "230": {
@@ -5849,6 +6679,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "231": {
@@ -5856,6 +6687,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "232": {
@@ -5863,6 +6695,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "233": {
@@ -5870,6 +6703,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "234": {
@@ -5877,6 +6711,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "235": {
@@ -5884,6 +6719,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "236": {
@@ -5891,6 +6727,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "237": {
@@ -5898,6 +6735,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "238": {
@@ -5905,6 +6743,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "239": {
@@ -5912,6 +6751,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "240": {
@@ -5919,6 +6759,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "241": {
@@ -5926,6 +6767,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "242": {
@@ -5933,6 +6775,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "243": {
@@ -5940,6 +6783,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "244": {
@@ -5947,6 +6791,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "245": {
@@ -5954,6 +6799,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "246": {
@@ -5961,6 +6807,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "247": {
@@ -5968,6 +6815,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "248": {
@@ -5975,6 +6823,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "249": {
@@ -5982,6 +6831,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "250": {
@@ -5989,6 +6839,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "251": {
@@ -5996,6 +6847,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "252": {
@@ -6003,6 +6855,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "253": {
@@ -6010,6 +6863,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "254": {
@@ -6017,6 +6871,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "255": {
@@ -6024,6 +6879,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "256": {
@@ -6031,6 +6887,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "257": {
@@ -6038,6 +6895,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "258": {
@@ -6045,6 +6903,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "259": {
@@ -6052,6 +6911,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "260": {
@@ -6059,6 +6919,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "261": {
@@ -6066,6 +6927,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "262": {
@@ -6073,6 +6935,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "263": {
@@ -6080,6 +6943,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "264": {
@@ -6087,6 +6951,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "265": {
@@ -6094,6 +6959,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "266": {
@@ -6101,6 +6967,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "267": {
@@ -6108,6 +6975,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "268": {
@@ -6115,6 +6983,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "269": {
@@ -6122,6 +6991,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "270": {
@@ -6129,6 +6999,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "271": {
@@ -6136,6 +7007,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "272": {
@@ -6143,6 +7015,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "273": {
@@ -6150,6 +7023,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "274": {
@@ -6157,6 +7031,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "275": {
@@ -6164,6 +7039,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "276": {
@@ -6171,6 +7047,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "277": {
@@ -6178,6 +7055,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "278": {
@@ -6185,6 +7063,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "279": {
@@ -6192,6 +7071,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "280": {
@@ -6199,6 +7079,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "281": {
@@ -6206,6 +7087,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "282": {
@@ -6213,6 +7095,7 @@
      "pred": "A",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "283": {
@@ -6220,6 +7103,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "284": {
@@ -6227,6 +7111,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "285": {
@@ -6234,6 +7119,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "286": {
@@ -6241,6 +7127,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "287": {
@@ -6248,6 +7135,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "288": {
@@ -6255,6 +7143,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "289": {
@@ -6262,6 +7151,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "290": {
@@ -6269,6 +7159,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "291": {
@@ -6276,6 +7167,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "292": {
@@ -6283,6 +7175,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "293": {
@@ -6290,6 +7183,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "v1_exact_match": 0
     },
     "294": {
@@ -6297,6 +7191,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "295": {
@@ -6304,6 +7199,7 @@
      "pred": "C",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "296": {
@@ -6311,6 +7207,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "297": {
@@ -6318,6 +7215,7 @@
      "pred": "D",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "298": {
@@ -6325,6 +7223,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     },
     "299": {
@@ -6332,6 +7231,7 @@
      "pred": "B",
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "v1_exact_match": 1
     }
    }
@@ -6349,6 +7249,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "1": {
@@ -6356,6 +7257,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "2": {
@@ -6363,6 +7265,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "3": {
@@ -6370,6 +7273,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "4": {
@@ -6377,6 +7281,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "5": {
@@ -6384,6 +7289,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "6": {
@@ -6391,6 +7297,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "7": {
@@ -6398,6 +7305,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "8": {
@@ -6405,6 +7313,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "9": {
@@ -6412,13 +7321,15 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 0,
-     "error": "t candidate([]) == []\n           ^^^^^^^^^^^^^\n  File \"/tmp/tmpusvkjdle/prog.py\", line 21, in rolling_max\n    current_max = numbers[0]\n                  ~~~~~~~^^^\nIndexError: list index out of range\n"
+     "correct_no_strip": 0,
+     "error": "t candidate([]) == []\n           ^^^^^^^^^^^^^\n  File \"/tmp/tmpzjtrpq6j/prog.py\", line 21, in rolling_max\n    current_max = numbers[0]\n                  ~~~~~~~^^^\nIndexError: list index out of range\n"
     },
     "10": {
      "correct": 1,
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "11": {
@@ -6426,6 +7337,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "12": {
@@ -6433,6 +7345,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "13": {
@@ -6440,6 +7353,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "14": {
@@ -6447,6 +7361,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "15": {
@@ -6454,6 +7369,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "16": {
@@ -6461,6 +7377,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "17": {
@@ -6468,6 +7385,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "18": {
@@ -6475,6 +7393,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "19": {
@@ -6482,6 +7401,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "20": {
@@ -6489,6 +7409,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "21": {
@@ -6496,6 +7417,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "22": {
@@ -6503,6 +7425,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "23": {
@@ -6510,6 +7433,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "24": {
@@ -6517,6 +7441,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "25": {
@@ -6524,6 +7449,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "26": {
@@ -6531,6 +7457,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "27": {
@@ -6538,6 +7465,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "28": {
@@ -6545,6 +7473,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "29": {
@@ -6552,6 +7481,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "30": {
@@ -6559,6 +7489,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "31": {
@@ -6566,6 +7497,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "32": {
@@ -6573,6 +7505,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "33": {
@@ -6580,6 +7513,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "34": {
@@ -6587,6 +7521,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "35": {
@@ -6594,6 +7529,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "36": {
@@ -6601,6 +7537,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "37": {
@@ -6608,6 +7545,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "38": {
@@ -6615,6 +7553,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "39": {
@@ -6622,6 +7561,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "40": {
@@ -6629,6 +7569,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "41": {
@@ -6636,6 +7577,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "42": {
@@ -6643,6 +7585,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "43": {
@@ -6650,6 +7593,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "44": {
@@ -6657,6 +7601,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "45": {
@@ -6664,6 +7609,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "46": {
@@ -6671,6 +7617,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "47": {
@@ -6678,6 +7625,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "48": {
@@ -6685,6 +7633,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "49": {
@@ -6692,6 +7641,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "50": {
@@ -6699,6 +7649,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "51": {
@@ -6706,6 +7657,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "52": {
@@ -6713,6 +7665,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "53": {
@@ -6720,6 +7673,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "54": {
@@ -6727,6 +7681,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "55": {
@@ -6734,6 +7689,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "56": {
@@ -6741,6 +7697,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "57": {
@@ -6748,6 +7705,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "58": {
@@ -6755,6 +7713,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "59": {
@@ -6762,6 +7721,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "60": {
@@ -6769,6 +7729,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "61": {
@@ -6776,6 +7737,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "62": {
@@ -6783,6 +7745,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "63": {
@@ -6790,6 +7753,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "64": {
@@ -6797,6 +7761,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "65": {
@@ -6804,6 +7769,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "66": {
@@ -6811,6 +7777,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "67": {
@@ -6818,6 +7785,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "68": {
@@ -6825,6 +7793,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "69": {
@@ -6832,6 +7801,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "70": {
@@ -6839,6 +7809,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "71": {
@@ -6846,6 +7817,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "72": {
@@ -6853,6 +7825,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "73": {
@@ -6860,6 +7833,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "74": {
@@ -6867,6 +7841,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "75": {
@@ -6874,6 +7849,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "76": {
@@ -6881,6 +7857,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "77": {
@@ -6888,6 +7865,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "78": {
@@ -6895,6 +7873,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "79": {
@@ -6902,6 +7881,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "80": {
@@ -6909,6 +7889,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "81": {
@@ -6916,6 +7897,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "82": {
@@ -6923,6 +7905,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "83": {
@@ -6930,6 +7913,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "84": {
@@ -6937,6 +7921,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "85": {
@@ -6944,6 +7929,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "86": {
@@ -6951,6 +7937,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "87": {
@@ -6958,6 +7945,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "88": {
@@ -6965,6 +7953,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "89": {
@@ -6972,6 +7961,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "90": {
@@ -6979,6 +7969,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "91": {
@@ -6986,13 +7977,15 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 0,
-     "error": ">\n    check(is_bored)\n  File \"/tmp/tmp0l7wptbg/prog.py\", line 35, in check\n    assert candidate(\"Is the sky blue?\") == 0, \"Test 2\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 2\n"
+     "correct_no_strip": 0,
+     "error": ">\n    check(is_bored)\n  File \"/tmp/tmpxutwnbpy/prog.py\", line 35, in check\n    assert candidate(\"Is the sky blue?\") == 0, \"Test 2\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 2\n"
     },
     "92": {
      "correct": 1,
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "93": {
@@ -7000,6 +7993,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "94": {
@@ -7007,6 +8001,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "95": {
@@ -7014,6 +8009,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "96": {
@@ -7021,6 +8017,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "97": {
@@ -7028,6 +8025,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "98": {
@@ -7035,6 +8033,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "99": {
@@ -7042,6 +8041,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "100": {
@@ -7049,6 +8049,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "101": {
@@ -7056,6 +8057,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 0,
+     "correct_no_strip": 0,
      "error": "three, four, five, six,\") == [\"One\", \"two\", \"three\", \"four\", \"five\", \"six\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
     },
     "102": {
@@ -7063,6 +8065,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "103": {
@@ -7070,6 +8073,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "104": {
@@ -7077,6 +8081,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "105": {
@@ -7084,6 +8089,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "106": {
@@ -7091,6 +8097,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "107": {
@@ -7098,6 +8105,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "108": {
@@ -7105,6 +8113,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "109": {
@@ -7112,6 +8121,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "110": {
@@ -7119,6 +8129,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "111": {
@@ -7126,6 +8137,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "112": {
@@ -7133,6 +8145,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "113": {
@@ -7140,6 +8153,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "114": {
@@ -7147,6 +8161,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "115": {
@@ -7154,6 +8169,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "116": {
@@ -7161,6 +8177,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "117": {
@@ -7168,6 +8185,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "118": {
@@ -7175,13 +8193,15 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 0,
-     "error": "6zbuzvaw/prog.py\", line 36, in get_closest_vowel\n    if word[i - 1] not in vowels and word[i + 1] not in vowels:\n                                     ~~~~^^^^^^^\nIndexError: string index out of range\n"
+     "correct_no_strip": 0,
+     "error": "i7gbaaqa/prog.py\", line 36, in get_closest_vowel\n    if word[i - 1] not in vowels and word[i + 1] not in vowels:\n                                     ~~~~^^^^^^^\nIndexError: string index out of range\n"
     },
     "119": {
      "correct": 1,
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "120": {
@@ -7189,13 +8209,15 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 0,
-     "error": "<module>\n    check(maximum)\n  File \"/tmp/tmp5aibuoof/prog.py\", line 58, in check\n    assert candidate([-3, -4, 5], 3) == [-4, -3, 5]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+     "correct_no_strip": 0,
+     "error": "<module>\n    check(maximum)\n  File \"/tmp/tmp7fp_d3uj/prog.py\", line 58, in check\n    assert candidate([-3, -4, 5], 3) == [-4, -3, 5]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
     },
     "121": {
      "correct": 1,
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "122": {
@@ -7203,6 +8225,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "123": {
@@ -7210,6 +8233,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "124": {
@@ -7217,6 +8241,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "125": {
@@ -7224,6 +8249,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "126": {
@@ -7231,6 +8257,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "127": {
@@ -7238,13 +8265,15 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 0,
-     "error": "75, in <module>\n    check(intersection)\n  File \"/tmp/tmpnvqv2mec/prog.py\", line 64, in check\n    assert candidate((-1, 1), (0, 4)) == \"NO\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+     "correct_no_strip": 0,
+     "error": "75, in <module>\n    check(intersection)\n  File \"/tmp/tmp5u1de_5a/prog.py\", line 64, in check\n    assert candidate((-1, 1), (0, 4)) == \"NO\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
     },
     "128": {
      "correct": 1,
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "129": {
@@ -7252,6 +8281,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "130": {
@@ -7259,6 +8289,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "131": {
@@ -7266,6 +8297,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "132": {
@@ -7273,13 +8305,15 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 0,
-     "error": "        ^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpdx51hqa2/prog.py\", line 34, in is_nested\n    if string[j] == ']' and dp[j + 1] > 0:\n                            ~~^^^^^^^\nIndexError: list index out of range\n"
+     "correct_no_strip": 0,
+     "error": "        ^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmp9oefrnqd/prog.py\", line 34, in is_nested\n    if string[j] == ']' and dp[j + 1] > 0:\n                            ~~^^^^^^^\nIndexError: list index out of range\n"
     },
     "133": {
      "correct": 1,
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "134": {
@@ -7287,6 +8321,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "135": {
@@ -7294,6 +8329,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "136": {
@@ -7301,6 +8337,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "137": {
@@ -7308,6 +8345,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "138": {
@@ -7315,6 +8353,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "139": {
@@ -7322,6 +8361,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "140": {
@@ -7329,6 +8369,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "141": {
@@ -7336,6 +8377,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "142": {
@@ -7343,6 +8385,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "143": {
@@ -7350,6 +8393,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "144": {
@@ -7357,6 +8401,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "145": {
@@ -7364,13 +8409,15 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 0,
-     "error": " \"/tmp/tmph8kv5zfa/prog.py\", line 33, in check\n    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+     "correct_no_strip": 0,
+     "error": " \"/tmp/tmpz8qsputz/prog.py\", line 33, in check\n    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
     },
     "146": {
      "correct": 1,
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "147": {
@@ -7378,6 +8425,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "148": {
@@ -7385,6 +8433,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "149": {
@@ -7392,6 +8441,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "150": {
@@ -7399,6 +8449,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "151": {
@@ -7406,6 +8457,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "152": {
@@ -7413,6 +8465,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "153": {
@@ -7420,6 +8473,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "154": {
@@ -7427,6 +8481,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "155": {
@@ -7434,6 +8489,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "156": {
@@ -7441,6 +8497,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "157": {
@@ -7448,6 +8505,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "158": {
@@ -7455,6 +8513,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "159": {
@@ -7462,6 +8521,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "160": {
@@ -7469,6 +8529,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "161": {
@@ -7476,6 +8537,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "162": {
@@ -7483,6 +8545,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     },
     "163": {
@@ -7490,6 +8553,7 @@
      "pred": null,
      "failure": null,
      "correct_last_match": 1,
+     "correct_no_strip": 1,
      "error": ""
     }
    },
@@ -7497,5 +8561,5 @@
    "sandbox_image_id": "sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d"
   }
  },
- "mean_score": 0.8478048780487805
+ "mean_score": 0.8494715447154472
 }

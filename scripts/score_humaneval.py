@@ -76,7 +76,10 @@ def host(samples_path: str, out_path: str) -> None:
         "-v", f"{os.path.abspath(__file__)}:/score.py:ro",
         "--entrypoint", "python3", IMAGE, "/score.py", "--worker",
     ]
-    p = subprocess.run(cmd, input=json.dumps(jobs), capture_output=True, text=True)
+    try:      # 문항별 제한은 3.0초. 컨테이너 전체가 멈추는 경우를 막는 상한 (문항당 10초)
+        p = subprocess.run(cmd, input=json.dumps(jobs), capture_output=True, text=True, timeout=60 + 10 * len(jobs))
+    except subprocess.TimeoutExpired:
+        sys.exit("채점 컨테이너가 제한 시간 안에 끝나지 않음 (채점 중단, 점수 없음)")
     if p.returncode != 0:
         sys.exit(f"채점 컨테이너 실패 (exit {p.returncode}): {p.stderr[-500:]}")
     results = json.loads(p.stdout)

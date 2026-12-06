@@ -118,6 +118,10 @@ def main():
     c2, _ = load(a.config, "correct_last_match", a.limit)
     b2, _ = load(a.baseline, "correct_last_match", a.limit)
     res["sensitivity_last_match"] = analyse(c2, b2, a.level)
+    # 민감도 분석 3: MMLU-Pro 에서 '**' 를 지우지 않는 lm-eval 필터 그대로일 때
+    c4, _ = load(a.config, "correct_no_strip", a.limit)
+    b4, _ = load(a.baseline, "correct_no_strip", a.limit)
+    res["sensitivity_no_strip"] = analyse(c4, b4, a.level)
     # 민감도 분석 2: 기준선의 실패 문항을 정답으로 본 경우 (구성에 가장 불리한 가정)
     b3, _ = load(a.baseline, "correct", a.limit, fail_as=1.0)
     res["sensitivity_baseline_failures_correct"] = analyse(cfg, b3, a.level)
@@ -132,10 +136,14 @@ def main():
         flag = "  ← 80% 미만" if v["below_80"] else ""
         print(f"  {b:10s} 구성 {v['config']:.4f} 기준선 {v['baseline']:.4f} 유지율 {v['retention']:.4f} "
               f"95% [{v['ci95'][0]:.4f}, {v['ci95'][1]:.4f}]{flag}")
-    for k, name in (("sensitivity_last_match", "민감도(마지막 일치)"), ("sensitivity_baseline_failures_correct", "민감도(기준선 실패=정답)")):
+    for k, name in (("sensitivity_last_match", "민감도(마지막 일치)"), ("sensitivity_no_strip", "민감도(굵은 글씨 표시를 지우지 않음)"), ("sensitivity_baseline_failures_correct", "민감도(기준선 실패=정답)")):
         s = res[k]
         print(f"{name}: 유지율 {s['retention']:.4f} [{s['ci'][0]:.4f}, {s['ci'][1]:.4f}] → {s['verdict']}")
-    print(f"오답으로 센 실패 문항: 구성 {cfails}, 기준선 {bfails}")
+    print(f"오답으로 센 실패 응답 수(실행을 합친 값): 구성 {cfails}, 기준선 {bfails}")
+    if a.limit:
+        res["trial_rejected"] = bool(p["ci95"][1] < MARGIN)
+        print("작은 시험 판정 (95% 구간 상한 < 0.90 이면 기각): " + ("기각" if res["trial_rejected"] else "기각 아님")
+              + "  ※ 작은 시험에서는 위 '확증 판정'을 쓰지 않는다")
     if a.out:
         Path(a.out).parent.mkdir(parents=True, exist_ok=True)
         Path(a.out).write_text(json.dumps(res, ensure_ascii=False, indent=1))

@@ -8,10 +8,11 @@ run.json 에 남기는 것: 실행 ID, 이 저장소의 커밋, 모델 파일과
 슬롯 수와 슬롯당 컨텍스트(서버 로그에서 읽은 값), 평가·채점·분석 스크립트와 문항 파일의 해시.
 
 시작 전 점검 (맞지 않으면 평가를 시작하지 않는다, 종료 코드 3):
-  - 서버 로그의 슬롯당 컨텍스트가 32768 이 아님, 또는 슬롯 수가 동시 요청 수와 다름 (고정 설정과 다른 실행을 막는다)
+  - 서버 로그의 슬롯당 컨텍스트가 32768 이 아님, 슬롯 수가 4 가 아님, 서버 인자의 추론이 off 가 아님,
+    temperature 가 0 이 아님, 시드가 1234 가 아님 (고정 설정과 다른 실행을 막는다)
   - 모델 파일의 해시 기록이 없음
 점수는 scripts/57_score.py 가 만든 scores.json 에서만 읽는다. 빈 응답과 추출 실패는 오답으로 세어 분모에 남기고
-건수를 따로 적는다. 실패 비율로 실행을 버리는 기준은 두지 않는다 (EVAL_CRITERIA.md 3.5).
+건수를 따로 적는다. 실패 비율로 실행을 버리는 기준은 두지 않는다 (EVAL_CRITERIA.md 4.1).
 """
 import csv
 import glob
@@ -25,7 +26,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RUN = ROOT / "logs" / "run"
 CTX_PER_SLOT = 32768
-MAX_GEN_TOKS = 4096
+MAX_GEN_TOKS = 4096       # 태스크 설정(scripts/lm_eval_tasks/*.yaml)의 max_gen_toks. 그 파일의 해시가 함께 기록된다
+FIXED = {"np": 4, "reasoning": "off", "temperature": 0.0, "seed": 1234}
 EVAL_FILES = ["scripts/50_run_eval.sh", "scripts/55_run_record.py", "scripts/57_score.py", "scripts/score_humaneval.py",
               "scripts/56_compare_runs.py", "scripts/58_retention.py", "EVAL_CRITERIA.md",
               "scripts/lm_eval_tasks/utils.py", "results/eval_items.json",
@@ -128,8 +130,17 @@ def start(run_id, limit):
     bad = []
     if rec["server"]["n_ctx_slot"] != CTX_PER_SLOT:
         bad.append(f"슬롯당 컨텍스트 {rec['server']['n_ctx_slot']} (기대 {CTX_PER_SLOT})")
-    if rec["server"]["n_slots"] != rec["settings"]["np"]:
-        bad.append(f"슬롯 수 {rec['server']['n_slots']} ≠ 동시 요청 수 {rec['settings']['np']}")
+    if rec["server"]["n_slots"] != FIXED["np"] or rec["settings"]["np"] != FIXED["np"]:
+        bad.append(f"슬롯 수 {rec['server']['n_slots']}, -np {rec['settings']['np']} (기대 {FIXED['np']})")
+    if rec["settings"]["reasoning"] != FIXED["reasoning"]:
+        bad.append(f"추론 설정 {rec['settings']['reasoning']} (기대 {FIXED['reasoning']})")
+    if rec["settings"]["temperature"] is None or float(rec["settings"]["temperature"]) != FIXED["temperature"]:
+        bad.append(f"temperature {rec['settings']['temperature']} (기대 {FIXED['temperature']})")
+    if rec["settings"]["seed"] != FIXED["seed"]:
+        bad.append(f"시드 {rec['settings']['seed']} (기대 {FIXED['seed']})")
+    missing = [f for f in EVAL_FILES if not (ROOT / f).exists()]
+    if missing:
+        bad.append("평가 파일 없음: " + ", ".join(missing))
     if any(f["sha256"] is None for f in files) or not files:
         bad.append("모델 해시 기록 없음 (scripts/11_verify_hashes.py 를 먼저 실행)")
     if bad:
