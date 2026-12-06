@@ -106,6 +106,8 @@ def main(run_id):
     files = sorted(glob.glob(str(out / "*" / "samples_q4_humaneval_*.jsonl")))
     if not files:
         sys.exit(f"humaneval: 응답 파일 없음 ({out})")
+    if len(files) > 1:
+        sys.exit(f"humaneval: 응답 파일이 {len(files)}개 (어느 것을 채점할지 정할 수 없음): {files}")
     he_out = out / "humaneval_scored_v2.json"
     p = subprocess.run([sys.executable, str(ROOT / "scripts" / "score_humaneval.py"), files[-1], str(he_out)],
                        capture_output=True, text=True, cwd=ROOT)

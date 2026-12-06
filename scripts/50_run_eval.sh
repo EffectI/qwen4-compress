@@ -14,6 +14,7 @@ cd "$ROOT"                     # 태스크가 data/eval/*.jsonl 을 상대 경�
 NAME="${1:?구성 이름}"; LIMIT="${2:-}"
 PORT="${PORT:-8090}"; NP="${NP:-1}"; SEED="${SEED:-1234}"
 TASKS="${TASKS:-q4_mmlu_pro,q4_gsm8k,q4_kmmlu,q4_humaneval}"
+[ "$NP" = 4 ] || [ "${ALLOW_NP:-}" = 1 ] || { echo "동시 요청 수 NP=$NP (고정 설정은 4). scripts/71_measure.sh 로 실행한다" >&2; exit 3; }
 OUT="results/raw/$NAME"
 if [ -e "$OUT" ] && [ "${RESUME:-0}" != 1 ]; then
   echo "이미 있는 실행 ID: $NAME. 덮어쓰지 않는다. 다시 재려면 새 ID, 끊긴 실행을 이으려면 RESUME=1" >&2; exit 4

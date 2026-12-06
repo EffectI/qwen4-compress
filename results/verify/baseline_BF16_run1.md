@@ -34,3 +34,35 @@
 
 - Hugging Face 공개 해시와의 직접 대조(기록된 "yes" 만 확인).
 - HumanEval/38, /50 응답이 실제로 테스트를 통과하는지(읽기 전용이라 실행하지 않음).
+
+
+---
+
+## 재검증 (2026-12-06, 채점 규칙 v3) — 판정: 통과
+
+위의 실패 판정은 v1 채점의 결함 때문이었다. 응답은 그대로 두고 채점만 고쳐 다시 검증했다. 검증은 `q4-verify`가 두 번 했다(v2 검토, v3 변경분 재확인). 아래는 그 보고를 지휘가 옮겨 적은 것이다.
+
+경위
+- v2(lm-evaluation-harness 공식 추출식, openai/human-eval 실행 구성) 검토에서 `q4-verify`가 실패로 판정: 모델이 굵은 글씨로 적은 MMLU-Pro 정답이 `**` 때문에 추출 실패가 됨.
+- v3: 출제 측 TIGER-AI-Lab/MMLU-Pro `evaluate_from_api.py`의 `response.replace('**', '')`를 추출 전에 적용(지휘가 원본 파일 236행에서 확인). 재확인에서 통과.
+
+점수 (v3, `scores.json`의 문항별 정오를 `q4-verify`가 직접 평균)
+- MMLU-Pro 0.7667, GSM8K 0.9633, KMMLU 0.7167, HumanEval 0.9512, 평균 0.8495
+
+항목별
+- 0 실행 기록: 일치. 모델 해시 3개가 공개값과 일치로 기록, 서버 로그 `n_slots = 4, n_ctx_slot = 32768`, 장비 1대.
+- 1 정답 추출: 일치. 설치된 lm-eval 0.4.13의 필터 코드로 독립 재채점해 문항 단위 불일치 0건. `**` 제거로 추출값이 바뀐 문항 전부(실행당 5건)를 원문으로 확인, 모두 모델의 최종 답과 같음. MMLU-Pro 오답 전체를 관대한 정규식과 기계 대조, GSM8K 오답 전부와 KMMLU 오답 22문항을 원문으로 확인.
+- 규칙대로 채점됐지만 모델의 실제 답과 다르게 처리된 문항: MMLU-Pro 3건(224: `\boxed{}` 형식이라 추출 실패, 119·253: 잘린 응답의 가정문에서 첫 일치). 셋 다 어느 쪽으로 채점해도 오답이라 점수 영향 없음.
+- 남은 추출 실패: MMLU-Pro 188(4,096토큰에서 잘림), 224, GSM8K 32(잘림). 출력 상한에 닿은 요청 4건.
+- 2 빈 응답·잘림: 일치 (위 건수).
+- 3 점수 재계산: 일치. HumanEval은 컨테이너에서 다시 채점해 164문항 모두 같음. 실패 문항은 모두 모델 코드의 논리 오류(AssertionError, IndexError)이고 NameError·프롬프트 누락·시간 초과 0건. 38·50번 통과.
+- 4 문항 동일성: 일치. 두 실행의 doc_hash·prompt_hash·target_hash·item_id가 모두 같고 `results/eval_items.json`의 순서와 같음.
+- 5 설정 동일성: 일치. 서버 인자 문자열, llama.cpp 커밋(a105b192…), 생성에 쓰인 평가 파일 해시, lm-eval 설정(동시 4, 시드 1234, max_gen_toks 4096, temperature 0, 0-shot)이 두 실행에서 같음.
+- 6 재현성: 일치. `56_compare_runs.py baseline_BF16_run1 baseline_BF16_run2` 기각 없음. 정확 p = 0.163(MMLU-Pro, 한쪽만 정답 12/21), 1.000(GSM8K, 6/5), 0.585(KMMLU, 13/17), 0.625(HumanEval, 3/1). 평균 차이 +0.0070.
+- 7 파일: 일치.
+
+확인하지 못한 것
+- Hugging Face 공개 해시와의 직접 대조(`results/model_hashes.tsv`의 일치 기록만 확인).
+- 출력 상한에 닿은 요청이 어느 문항인지(서버 로그에 문항 식별자가 없어 응답 길이로 추정).
+- `q4-verify`는 출제 측 원본 코드(openai/human-eval, TIGER-AI-Lab/MMLU-Pro)를 직접 열지 못했다. 그 대조는 지휘가 했다.
+- 재확인 뒤 `57_score.py`에 HumanEval 응답 파일 중복 점검 한 줄을 더했다(`q4-verify`가 지적한 누락). 다시 채점해 점수가 같음을 지휘가 확인했고, 이 한 줄은 `q4-verify`의 검토를 받지 않았다.

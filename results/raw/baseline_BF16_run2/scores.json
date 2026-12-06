@@ -2,7 +2,7 @@
  "run_id": "baseline_BF16_run2",
  "scoring_version": "3",
  "scorer_sha256": {
-  "scripts/57_score.py": "5afddf2cccbfdf11bd27f624e8e9caf36853fa677cf2e57220cd1b7d0154b262",
+  "scripts/57_score.py": "32e3030228f7bf254c4efbb5e41422b536c66e82c9368563bb786d27220d7d76",
   "scripts/score_humaneval.py": "5a839c8d9402b0812ed159347049271023fc94ce4e7c356f624fa3a6e8f02e07"
  },
  "benchmarks": {
@@ -7322,7 +7322,7 @@
      "failure": null,
      "correct_last_match": 0,
      "correct_no_strip": 0,
-     "error": "t candidate([]) == []\n           ^^^^^^^^^^^^^\n  File \"/tmp/tmpol92pl2u/prog.py\", line 21, in rolling_max\n    current_max = numbers[0]\n                  ~~~~~~~^^^\nIndexError: list index out of range\n"
+     "error": "t candidate([]) == []\n           ^^^^^^^^^^^^^\n  File \"/tmp/tmpmdke3you/prog.py\", line 21, in rolling_max\n    current_max = numbers[0]\n                  ~~~~~~~^^^\nIndexError: list index out of range\n"
     },
     "10": {
      "correct": 1,
@@ -7978,7 +7978,7 @@
      "failure": null,
      "correct_last_match": 0,
      "correct_no_strip": 0,
-     "error": ">\n    check(is_bored)\n  File \"/tmp/tmpmg_raa4d/prog.py\", line 35, in check\n    assert candidate(\"Is the sky blue?\") == 0, \"Test 2\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 2\n"
+     "error": ">\n    check(is_bored)\n  File \"/tmp/tmpjhmpes0q/prog.py\", line 35, in check\n    assert candidate(\"Is the sky blue?\") == 0, \"Test 2\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Test 2\n"
     },
     "92": {
      "correct": 1,
@@ -8194,7 +8194,7 @@
      "failure": null,
      "correct_last_match": 0,
      "correct_no_strip": 0,
-     "error": "651abpzy/prog.py\", line 36, in get_closest_vowel\n    if word[i - 1] not in vowels and word[i + 1] not in vowels:\n                                     ~~~~^^^^^^^\nIndexError: string index out of range\n"
+     "error": "_254ksmy/prog.py\", line 36, in get_closest_vowel\n    if word[i - 1] not in vowels and word[i + 1] not in vowels:\n                                     ~~~~^^^^^^^\nIndexError: string index out of range\n"
     },
     "119": {
      "correct": 1,
@@ -8210,7 +8210,7 @@
      "failure": null,
      "correct_last_match": 0,
      "correct_no_strip": 0,
-     "error": "<module>\n    check(maximum)\n  File \"/tmp/tmprck60p66/prog.py\", line 58, in check\n    assert candidate([-3, -4, 5], 3) == [-4, -3, 5]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+     "error": "<module>\n    check(maximum)\n  File \"/tmp/tmpsq4oujq0/prog.py\", line 58, in check\n    assert candidate([-3, -4, 5], 3) == [-4, -3, 5]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
     },
     "121": {
      "correct": 1,
@@ -8266,7 +8266,7 @@
      "failure": null,
      "correct_last_match": 0,
      "correct_no_strip": 0,
-     "error": "75, in <module>\n    check(intersection)\n  File \"/tmp/tmp8ta4kd4q/prog.py\", line 64, in check\n    assert candidate((-1, 1), (0, 4)) == \"NO\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+     "error": "75, in <module>\n    check(intersection)\n  File \"/tmp/tmphjl6fc47/prog.py\", line 64, in check\n    assert candidate((-1, 1), (0, 4)) == \"NO\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
     },
     "128": {
      "correct": 1,
@@ -8282,7 +8282,7 @@
      "failure": null,
      "correct_last_match": 0,
      "correct_no_strip": 0,
-     "error": "/tmpnr8ljdl0/prog.py\", line 73, in check\n    assert candidate([[1, 2, 3], [4, 5, 6], [7, 8, 9]], 3) == [1, 2, 1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+     "error": "/tmp_431o2fr/prog.py\", line 73, in check\n    assert candidate([[1, 2, 3], [4, 5, 6], [7, 8, 9]], 3) == [1, 2, 1]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
     },
     "130": {
      "correct": 1,
@@ -8322,7 +8322,7 @@
      "failure": null,
      "correct_last_match": 0,
      "correct_no_strip": 0,
-     "error": " line 57, in <module>\n    check(check_if_last_char_is_a_letter)\n  File \"/tmp/tmpj31dbcgi/prog.py\", line 45, in check\n    assert candidate(\"A\") == True\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+     "error": " line 57, in <module>\n    check(check_if_last_char_is_a_letter)\n  File \"/tmp/tmpmnvlebjw/prog.py\", line 45, in check\n    assert candidate(\"A\") == True\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
     },
     "135": {
      "correct": 1,
@@ -8410,7 +8410,7 @@
      "failure": null,
      "correct_last_match": 0,
      "correct_no_strip": 0,
-     "error": " \"/tmp/tmpnkpmzihm/prog.py\", line 33, in check\n    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+     "error": " \"/tmp/tmpbzmwwuvw/prog.py\", line 33, in check\n    assert candidate([1, 11, -1, -11, -12]) == [-1, -11, 1, -12, 11]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
     },
     "146": {
      "correct": 1,
