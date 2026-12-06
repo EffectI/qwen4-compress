@@ -145,9 +145,22 @@ Qwen4-35B-A3B를 양자화와 전문가 가지치기로 압축하고, 공개 벤
 | `models/pruned/<구성 이름>/` | 가지치기·변형한 모델과 GGUF | 제외 |
 | `calib/items.json` | 보정 데이터의 출처·분할·문항 ID 목록 (데이터 분리 확인의 대조 근거) | 올림 |
 | `calib/data/` | 보정 데이터 원문 | 제외 |
-| `tools/`, `data/eval/` | 외부 도구, 평가 문항 원문 | 제외 |
+| `tools/`, `data/eval/` | 외부 도구, 평가 문항 원문 | 제외 (`tools/obsidian_push.sh`만 올림) |
+| `obsidian_out/` | 옵시디언 볼트로 올릴 노트 (아래 "옵시디언 기록") | 올림 |
 
 - llama.cpp: `tools/llama.cpp/build/bin/llama-server` (커밋은 `results/llama_cpp_commit.txt`). 서버 포트 8090.
 - Python: `.venv/bin/python`, `.venv/bin/lm_eval`. Hugging Face CLI: `~/.venvs/hf/bin/hf`.
 - 진행 요약은 `scripts/status.sh`.
 - 푸시는 저장소 설정(`core.sshCommand`)으로 GitHub 443 포트 SSH를 쓴다. 22번 포트는 이 장비에서 전송이 멈춘다.
+
+## 옵시디언 기록
+- 작업 중 새로 배우거나 실제로 적용한 지식이 생기면 obsidian_out/ 아래에 노트로 남긴다.
+  사용자가 나중에 다시 찾아볼 내용만 적는다. 단순 진행 상황은 프로젝트 로그에만 적는다.
+- 노트는 짧게 쓴다(한 노트 한 주제, 본문 30줄 이내). 실제로 확인한 사실만 적고,
+  측정하지 않은 값이나 추측은 적지 않는다. 출처(논문 링크, 파일 경로, 실행 ID)를 적는다.
+- 이미 쓴 노트는 수정하지 않는다. 추가 내용은 새 노트로 만든다.
+- 파일 이름에는 영문, 숫자, 한글, 공백, - _ ( ) 만 쓴다.
+- 폴더와 형식은 "옵시디언 기록 규칙" 문서의 표와 템플릿을 따른다.
+- 노트를 새로 쓴 세션은 마치기 전에 프로젝트 로그 노트를 1개 쓰고 tools/obsidian_push.sh 를 실행한다.
+  노트를 쓰지 않은 세션에서는 실행하지 않는다.
+- obsidian_out/ 은 Git에 커밋한다.
