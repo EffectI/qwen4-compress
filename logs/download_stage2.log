@@ -1,0 +1,67 @@
+[2026-12-06 12:13:14] 2단계 받기 시작: Q8_0 UD-Q6_K_XL UD-Q5_K_XL UD-Q3_K_XL UD-Q2_K_XL
+/dev/nvme0n1p2  3.7T  484G  3.1T   14% /
+[2026-12-06 12:13:14] === Q8_0 받기 ===
+[2026-12-06 12:13:14] 받기 시작: unsloth/Qwen4-35B-A3B-GGUF Q8_0 -> /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+path=/home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+[2026-12-06 13:40:58] 받기 끝
+합계 58587152
+-rw-rw-r-- 1 data data 38232743776 12월  6 13:40 Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf
+-rw-rw-r-- 1 data data 21760487616 12월  6 13:11 Qwen4-35B-A3B-Q8_0-00002-of-00002.gguf
+[2026-12-06 13:40:58] DOWNLOADED: Q8_0
+[2026-12-06 13:40:58] === UD-Q6_K_XL 받기 ===
+[2026-12-06 13:40:58] 받기 시작: unsloth/Qwen4-35B-A3B-GGUF UD-Q6_K_XL -> /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+path=/home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+[2026-12-06 14:56:58] 받기 끝
+합계 50987796
+-rw-rw-r-- 1 data data 30450999392 12월  6 14:56 Qwen4-35B-A3B-UD-Q6_K_XL-00001-of-00002.gguf
+-rw-rw-r-- 1 data data 21760487616 12월  6 14:43 Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf
+[2026-12-06 14:56:58] DOWNLOADED: UD-Q6_K_XL
+[2026-12-06 14:56:58] === UD-Q5_K_XL 받기 ===
+[2026-12-06 14:56:58] 받기 시작: unsloth/Qwen4-35B-A3B-GGUF UD-Q5_K_XL -> /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+path=/home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+[2026-12-06 15:59:58] 받기 끝
+합계 42186520
+-rw-rw-r-- 1 data data 27838636640 12월  6 15:59 Qwen4-35B-A3B-UD-Q5_K_XL-00001-of-00002.gguf
+-rw-rw-r-- 1 data data 15360344256 12월  6 15:57 Qwen4-35B-A3B-UD-Q5_K_XL-00002-of-00002.gguf
+[2026-12-06 15:59:58] DOWNLOADED: UD-Q5_K_XL
+[2026-12-06 15:59:58] === UD-Q3_K_XL 받기 ===
+[2026-12-06 15:59:58] 받기 시작: unsloth/Qwen4-35B-A3B-GGUF UD-Q3_K_XL -> /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+Hint: A new version of huggingface_hub (2.6.0) is available! You are using version 2.5.0.
+To update, run: hf update
+Hint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.
+path=/home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+[2026-12-06 16:45:15] 받기 끝
+합계 30157244
+-rw-rw-r-- 1 data data 19360743520 12월  6 16:45 Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf
+-rw-rw-r-- 1 data data 11520258240 12월  6 16:44 Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf
+[2026-12-06 16:45:15] DOWNLOADED: UD-Q3_K_XL
+[2026-12-06 16:45:15] === UD-Q2_K_XL 받기 ===
+[2026-12-06 16:45:15] 받기 시작: unsloth/Qwen4-35B-A3B-GGUF UD-Q2_K_XL -> /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+path=/home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+[2026-12-06 17:25:36] 받기 끝
+합계 27033020
+-rw-rw-r-- 1 data data 16161538144 12월  6 17:25 Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf
+-rw-rw-r-- 1 data data 11520258240 12월  6 17:11 Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf
+[2026-12-06 17:25:36] DOWNLOADED: UD-Q2_K_XL
+[2026-12-06 17:25:36] ALL_DOWNLOADED
+[2026-12-06 17:25:36] === Q8_0 해시 계산 ===
+Q8_0/Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf	38232743776	f39d36937454185d1b29cd90efba3a00ab83ff99e21dccd63df153948a8909f8	yes
+Q8_0/Qwen4-35B-A3B-Q8_0-00002-of-00002.gguf	21760487616	537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e	yes
+[2026-12-06 17:26:56] HASH_OK: Q8_0
+[2026-12-06 17:26:56] === UD-Q6_K_XL 해시 계산 ===
+UD-Q6_K_XL/Qwen4-35B-A3B-UD-Q6_K_XL-00001-of-00002.gguf	30450999392	078773c03d4bbedf5461189204de507bb064c3b6e4cfab6b5b3a24a6d53e7b8d	yes
+UD-Q6_K_XL/Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf	21760487616	537fac733dd303202d4d13e517fd27eb0726b4e6452a45ae6540fa5db067ba0e	yes
+[2026-12-06 17:28:07] HASH_OK: UD-Q6_K_XL
+[2026-12-06 17:28:07] === UD-Q5_K_XL 해시 계산 ===
+UD-Q5_K_XL/Qwen4-35B-A3B-UD-Q5_K_XL-00001-of-00002.gguf	27838636640	763bd7a23d043d632ed6b98554fd29d9dfd9d2e89634c6bb805ddf1a3a4c954a	yes
+UD-Q5_K_XL/Qwen4-35B-A3B-UD-Q5_K_XL-00002-of-00002.gguf	15360344256	936673997e4764f046df6db5b59875c26b2b7cd0dfeb4e369458b02bb9c2f25e	yes
+[2026-12-06 17:29:04] HASH_OK: UD-Q5_K_XL
+[2026-12-06 17:29:04] === UD-Q3_K_XL 해시 계산 ===
+UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf	19360743520	3ecae346a732f093669d01389afa4f2c3a2cf5cc0642a4fc58e4cc2733050967	yes
+UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf	11520258240	419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4	yes
+[2026-12-06 17:29:46] HASH_OK: UD-Q3_K_XL
+[2026-12-06 17:29:46] === UD-Q2_K_XL 해시 계산 ===
+UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf	16161538144	3f2281d1735242bfc7d44d28f151e54a3b3d963c2796b320a2621eca7ef0f75a	yes
+UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf	11520258240	419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4	yes
+[2026-12-06 17:30:23] HASH_OK: UD-Q2_K_XL
+[2026-12-06 17:30:23] STAGE2_DONE: 5개 모두 받고 해시가 공개값과 일치

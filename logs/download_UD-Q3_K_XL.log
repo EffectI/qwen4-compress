@@ -1,0 +1,9 @@
+[2026-12-06 15:59:58] 받기 시작: unsloth/Qwen4-35B-A3B-GGUF UD-Q3_K_XL -> /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+Hint: A new version of huggingface_hub (2.6.0) is available! You are using version 2.5.0.
+To update, run: hf update
+Hint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.
+path=/home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF
+[2026-12-06 16:45:15] 받기 끝
+합계 30157244
+-rw-rw-r-- 1 data data 19360743520 12월  6 16:45 Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf
+-rw-rw-r-- 1 data data 11520258240 12월  6 16:44 Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf
