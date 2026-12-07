@@ -1,0 +1,38 @@
+[2026-12-07 10:14:08] small: 저장소 본체 전송 시작
+
+sent 1,617,098,532 bytes  received 672,814 bytes  92,444,076.91 bytes/sec
+total size is 1,614,137,579  speedup is 1.00
+[2026-12-07 10:14:25] small: 끝 (17초)
+origin	git@github.com:EffectI/qwen4-compress.git (fetch)
+origin	DISABLED_on_spark2 (push)
+[2026-12-07 10:14:28] build: 2번기에서 llama-quantize 빌드
+commit=a105b192467c08611c1a00aec4f322bb947275ee
+[  0%] Built target llama-common-base
+[  3%] Built target ggml-base
+[  1%] Built target cpp-httplib
+[  9%] Built target ggml-cpu
+[ 61%] Built target ggml-cuda
+[ 61%] Built target ggml
+[ 76%] Built target llama
+[ 98%] Built target llama-common
+[ 98%] Building CXX object tools/quantize/CMakeFiles/llama-quantize-impl.dir/quantize.cpp.o
+[100%] Linking CXX shared library ../../bin/libllama-quantize-impl.so
+[100%] Built target llama-quantize-impl
+[100%] Building CXX object tools/quantize/CMakeFiles/llama-quantize.dir/main.cpp.o
+[100%] Linking CXX executable ../../bin/llama-quantize
+[100%] Built target llama-quantize
+-rwxrwxr-x 1 data data 72456 12월  7 01:14 /home/data/qwen4-compression/tools/llama.cpp/build/bin/llama-quantize
+[2026-12-07 10:14:30] build: 끝 (2초)
+[2026-12-07 10:14:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:15:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:16:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:17:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:18:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:19:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:20:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:21:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:22:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:23:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:24:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:25:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:26:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인

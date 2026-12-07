@@ -1,0 +1,37 @@
+{
+ "name": "BF16",
+ "mode": "base",
+ "model_first_piece": "models/Qwen4-35B-A3B-GGUF/BF16/Qwen4-35B-A3B-BF16-00001-of-00003.gguf",
+ "command": "tools/llama.cpp/build/bin/llama-perplexity -m models/Qwen4-35B-A3B-GGUF/BF16/Qwen4-35B-A3B-BF16-00001-of-00003.gguf -f data/ppl/wikitext-2-raw/wiki.test.raw -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 512 -b 2048 --seed 1234 --kl-divergence-base data/ppl/base_BF16.kld",
+ "text_file": "data/ppl/wikitext-2-raw/wiki.test.raw",
+ "text_sha256": "173c87a53759e0201f33e0ccf978e510c2042d7f2cb78229d9a50d79b9e7dd08",
+ "code_commit": "1247a1e79718e7d171c83126849e98576a7f82d5",
+ "script_sha256": {
+  "scripts/75_perplexity.sh": "ec2f7d97d4de09d32541f3c742de112606d0986c7896f8137bb2a36e758dd57e",
+  "scripts/76_ppl_parse.py": "ddb3bd056912a2091985e399f81d327e5c800b9d560981630f9c7a145c77ff82"
+ },
+ "elapsed_seconds": 749,
+ "log": "logs/ppl_BF16.log",
+ "llama_cpp_commit": "a105b192467c08611c1a00aec4f322bb947275ee",
+ "chunks": 580,
+ "n_ctx": 512,
+ "batch_size": 2048,
+ "n_seq": 4,
+ "memory_mib": {
+  "system_used_max": 119142,
+  "available_min": 5465,
+  "rss_max": 42017
+ },
+ "gpu_temp_max_c": 68,
+ "ppl": {
+  "value": 7.5234,
+  "uncertainty": 0.05301
+ },
+ "base_logits_file": "data/ppl/base_BF16.kld",
+ "base_logits_bytes": 73455427060,
+ "base_logits_header": {
+  "n_ctx": 512,
+  "n_vocab": 248320,
+  "n_chunk": 580
+ }
+}
