@@ -1,0 +1,128 @@
+{
+ "run_id": "quant_UD-IQ2_M",
+ "code_commit": "d4a9c32d1f183d267b3d3af945b93a021d502c36",
+ "code_uncommitted_changes": [],
+ "started_at": "2026-12-07T14:02:43+0000",
+ "resumed_at": [],
+ "limit": null,
+ "settings": {
+  "reasoning": "off",
+  "np": 4,
+  "seed": 1234,
+  "temperature": "0",
+  "ctx_per_slot_target": 32768,
+  "max_gen_toks": 4096
+ },
+ "server": {
+  "args": "/home/data/qwen4-compression/tools/llama.cpp/build/bin/llama-server -m models/Qwen4-35B-A3B-GGUF/UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf -ngl 999 -fa on --jinja -c 131072 -np 4 -ot per_layer_token_embd=CPU --reasoning off --seed 1234 --temp 0 --host 127.0.0.1 --port 8090 --metrics",
+  "log": "/home/data/qwen4-compression/logs/server_quant_UD-IQ2_M_20261207_140237.log",
+  "n_slots": 4,
+  "n_ctx_slot": 32768,
+  "topology": "1대"
+ },
+ "model_files": [
+  {
+   "file": "models/Qwen4-35B-A3B-GGUF/UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf",
+   "size_bytes": 15092736096,
+   "sha256": "01099c649b59bf60a5560403b198c0b95267fa631393d108e8ad2580b130be38",
+   "matches_published": "yes"
+  },
+  {
+   "file": "models/Qwen4-35B-A3B-GGUF/UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00002-of-00002.gguf",
+   "size_bytes": 11520258240,
+   "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+   "matches_published": "yes"
+  }
+ ],
+ "llama_cpp_commit": "a105b192467c08611c1a00aec4f322bb947275ee",
+ "eval_files_sha256": {
+  "scripts/50_run_eval.sh": "e56a795b6ca8bb80c93edcc26a6802d33ff70c6244c6578ce5b12915b83ea8fd",
+  "scripts/55_run_record.py": "ae5ef5ae76e3d8c7cb42bde4bd297ff90e5bb2e1cd4d8c66978ea379819cc209",
+  "scripts/57_score.py": "32e3030228f7bf254c4efbb5e41422b536c66e82c9368563bb786d27220d7d76",
+  "scripts/score_humaneval.py": "5a839c8d9402b0812ed159347049271023fc94ce4e7c356f624fa3a6e8f02e07",
+  "scripts/56_compare_runs.py": "390d83557e612dd3534b35b1eae1429bcbae28a37e36bc501223e664a7bcb5f1",
+  "scripts/58_retention.py": "4729d51d02a6b9813790266d9a5a6df4e2c52d595cff4a6c1affa38bf788912e",
+  "EVAL_CRITERIA.md": "121934d5c8f26cdd95c851d6d2499d3c4478ae6dfdc535f8c181ec9e16fee104",
+  "scripts/lm_eval_tasks/utils.py": "b337f488aaa6bbc9e3a6f05df6939b5eeaaf8516077e774422e9ddcf69895ba3",
+  "results/eval_items.json": "a7dd79890a2b4c7a2390d3620844f4828eb821f62ef86ae58b8ef47502ecde06",
+  "scripts/lm_eval_tasks/q4_gsm8k.yaml": "72c31af2f5c6f25cf63181416cb508bb3d23f101c8e73031ea6e604217ebbf1e",
+  "scripts/lm_eval_tasks/q4_humaneval.yaml": "781a32db7674030a9e91cbec0097503369081271e877d9912c8b56bb5438c70b",
+  "scripts/lm_eval_tasks/q4_kmmlu.yaml": "597747d9b27cb2ae8ac63ba79ccd3724b134da26e6411125dffecd7412f9d7e3",
+  "scripts/lm_eval_tasks/q4_mmlu_pro.yaml": "1501bc32d08f2ded4a019cbcabb6e79b3a9385b46fac3580ab30e6817d52eb8e",
+  "data/eval/gsm8k.jsonl": "d2be25fba5b2395cdb099f510c25936b9e75769e52c00f981880a83e58b4cf9e",
+  "data/eval/humaneval.jsonl": "54b4da8d87f9e2948627633244d932bd8680874370a520e41a65f5c4e38f231d",
+  "data/eval/kmmlu.jsonl": "e47b10be6ef7a8710de3b411ef616c35e565468ab6519ca6891d6b40635d1c5c",
+  "data/eval/mmlu_pro.jsonl": "f9cd2ea22470fecc9536d18981867ac286d8b37606d2b7e8780b86eb0a03e471"
+ },
+ "log_offsets": {
+  "server": 4240,
+  "mem": 93,
+  "temp": 147
+ },
+ "log_paths": {
+  "server": "/home/data/qwen4-compression/logs/server_quant_UD-IQ2_M_20261207_140237.log",
+  "mem": "/home/data/qwen4-compression/logs/mem_quant_UD-IQ2_M_20261207_140237.csv",
+  "temp": "/home/data/qwen4-compression/logs/temp_quant_UD-IQ2_M_20261207_140237.csv"
+ },
+ "finished_at": "2026-12-07T14:41:37+0000",
+ "scoring_version": "3",
+ "scorer_sha256": {
+  "scripts/57_score.py": "32e3030228f7bf254c4efbb5e41422b536c66e82c9368563bb786d27220d7d76",
+  "scripts/score_humaneval.py": "5a839c8d9402b0812ed159347049271023fc94ce4e7c356f624fa3a6e8f02e07"
+ },
+ "benchmarks": {
+  "mmlu_pro": {
+   "n": 300,
+   "score": 0.76,
+   "score_last_match": 0.76,
+   "empty": 0,
+   "no_match": 3,
+   "samples": "results/raw/quant_UD-IQ2_M/quant_UD-IQ2_M/samples_q4_mmlu_pro_2026-12-07T14-41-35.762889.jsonl"
+  },
+  "gsm8k": {
+   "n": 300,
+   "score": 0.9566666666666667,
+   "score_last_match": 0.9566666666666667,
+   "empty": 0,
+   "no_match": 0,
+   "samples": "results/raw/quant_UD-IQ2_M/quant_UD-IQ2_M/samples_q4_gsm8k_2026-12-07T14-41-35.762889.jsonl"
+  },
+  "kmmlu": {
+   "n": 300,
+   "score": 0.7,
+   "score_last_match": 0.7,
+   "empty": 0,
+   "no_match": 0,
+   "samples": "results/raw/quant_UD-IQ2_M/quant_UD-IQ2_M/samples_q4_kmmlu_2026-12-07T14-41-35.762889.jsonl"
+  },
+  "humaneval": {
+   "n": 164,
+   "score": 0.926829268292683,
+   "score_last_match": 0.926829268292683,
+   "empty": 0,
+   "no_match": 0,
+   "samples": "results/raw/quant_UD-IQ2_M/quant_UD-IQ2_M/samples_q4_humaneval_2026-12-07T14-41-35.762889.jsonl",
+   "timeout_s": 3.0,
+   "sandbox_image_id": "sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d"
+  }
+ },
+ "mean_score": 0.8358739837398375,
+ "speed": {
+  "requests": 1064,
+  "gen_tokens": 332544,
+  "gen_seconds_sum": 8944.1,
+  "tok_per_s_per_slot": 37.18,
+  "hit_max_gen_toks": 0
+ },
+ "memory_mib": {
+  "system_used_max": 46351,
+  "available_min": 78256,
+  "server_rss_max": 21070
+ },
+ "gpu_temp_max_c": 73,
+ "elapsed": [
+  "lm-eval 소요: 2332초"
+ ],
+ "violations": [],
+ "auto_check": "통과"
+}
