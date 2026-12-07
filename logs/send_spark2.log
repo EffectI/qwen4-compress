@@ -36,3 +36,337 @@ commit=a105b192467c08611c1a00aec4f322bb947275ee
 [2026-12-07 10:24:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
 [2026-12-07 10:25:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
 [2026-12-07 10:26:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:27:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:28:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:29:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:30:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:31:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:32:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:33:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:34:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:35:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:36:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:37:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:38:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:39:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:40:35] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:41:36] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:42:36] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:43:36] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:44:36] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:45:36] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:46:36] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:47:36] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:48:36] model: 1번기 측정 중 (q4ppl/q4m_* 또는 llama-server/perplexity). 60초 뒤 다시 확인
+[2026-12-07 10:48:37] q4xfer 대기 세션 종료 (q4ppl 세션 이름으로 대기하던 조건 수정, 지휘 지시)
+[2026-12-07 10:48:39] model: BF16 전송 시작
+         32,768   0%    0.00kB/s    0:00:00      478,511,104   0%  456.31MB/s    0:04:00      891,846,656   0%  425.46MB/s    0:04:16    1,254,916,096   1%  399.18MB/s    0:04:32    1,660,190,720   1%  396.11MB/s    0:04:34    2,124,120,064   1%  392.64MB/s    0:04:35    2,502,000,640   2%  384.18MB/s    0:04:40    2,894,102,528   2%  391.11MB/s    0:04:34    3,300,130,816   2%  391.29MB/s    0:04:33    3,696,918,528   3%  375.27MB/s    0:04:43    4,103,831,552   3%  382.19MB/s    0:04:37    4,521,492,480   4%  388.29MB/s    0:04:32    4,955,340,800   4%  394.93MB/s    0:04:26    5,352,062,976   4%  394.91MB/s    0:04:25    5,738,102,784   5%  389.93MB/s    0:04:28    6,125,682,688   5%  382.76MB/s    0:04:32    6,447,792,128   5%  356.10MB/s    0:04:51    6,867,910,656   6%  361.68MB/s    0:04:46    7,243,595,776   6%  359.21MB/s    0:04:47    7,638,384,640   6%  360.93MB/s    0:04:44    8,064,073,728   7%  385.64MB/s    0:04:25    8,502,149,120   7%  389.93MB/s    0:04:21    8,946,941,952   7%  406.41MB/s    0:04:09    9,429,319,680   8%  427.31MB/s    0:03:56    9,861,758,976   8%  428.92MB/s    0:03:54   10,345,152,512   9%  439.74MB/s    0:03:47   10,777,034,752   9%  436.66MB/s    0:03:48   11,216,650,240   9%  426.45MB/s    0:03:52   11,681,169,408  10%  434.11MB/s    0:03:47   12,109,774,848  10%  421.03MB/s    0:03:53   12,522,258,432  11%  416.41MB/s    0:03:55   12,932,218,880  11%  409.33MB/s    0:03:58   13,343,817,728  11%  396.70MB/s    0:04:04   13,712,162,816  12%  382.33MB/s    0:04:13   14,140,669,952  12%  386.15MB/s    0:04:09   14,572,224,512  12%  391.30MB/s    0:04:05   14,974,484,480  13%  389.07MB/s    0:04:05   15,391,031,296  13%  400.57MB/s    0:03:57   15,733,391,360  13%  380.02MB/s    0:04:09   16,091,316,224  14%  362.45MB/s    0:04:20   16,483,024,896  14%  359.93MB/s    0:04:21   16,924,672,000  15%  365.92MB/s    0:04:15   17,326,145,536  15%  380.03MB/s    0:04:05   17,743,642,624  15%  394.24MB/s    0:03:55   18,079,055,872  16%  380.81MB/s    0:04:02   18,378,424,320  16%  346.86MB/s    0:04:25   18,770,853,888  16%  344.62MB/s    0:04:26   19,187,662,848  17%  344.54MB/s    0:04:25   19,609,681,920  17%  365.20MB/s    0:04:09   19,991,461,888  17%  384.87MB/s    0:03:55   20,364,787,712  18%  380.31MB/s    0:03:57   20,727,496,704  18%  367.40MB/s    0:04:04   21,199,519,744  18%  379.33MB/s    0:03:55   21,598,699,520  19%  383.48MB/s    0:03:52   21,957,672,960  19%  380.06MB/s    0:03:53   22,294,953,984  19%  373.99MB/s    0:03:56   22,715,203,584  20%  361.64MB/s    0:04:03   23,128,473,600  20%  365.00MB/s    0:03:59   23,544,397,824  20%  378.59MB/s    0:03:50   23,910,678,528  21%  385.51MB/s    0:03:45   24,295,276,544  21%  377.00MB/s    0:03:49   24,608,636,928  21%  353.16MB/s    0:04:03   24,997,986,304  22%  346.82MB/s    0:04:07   25,416,564,736  22%  359.30MB/s    0:03:57   25,758,662,656  22%  349.16MB/s    0:04:03   26,087,391,232  23%  352.83MB/s    0:04:00   26,484,146,176  23%  354.59MB/s    0:03:57   26,841,219,072  23%  339.92MB/s    0:04:06   27,229,421,568  24%  350.92MB/s    0:03:58   27,586,134,016  24%  357.60MB/s    0:03:52   27,919,286,272  24%  342.42MB/s    0:04:02   28,300,836,864  25%  348.26MB/s    0:03:56   28,689,891,328  25%  348.46MB/s    0:03:55   29,083,860,992  25%  357.35MB/s    0:03:48   29,461,086,208  26%  367.87MB/s    0:03:41   29,836,017,664  26%  366.29MB/s    0:03:41   30,207,639,552  26%  362.13MB/s    0:03:42   30,566,809,600  27%  353.83MB/s    0:03:46   30,981,783,552  27%  362.83MB/s    0:03:40   31,374,934,016  27%  367.18MB/s    0:03:36   31,770,050,560  28%  372.79MB/s    0:03:32   32,166,936,576  28%  381.79MB/s    0:03:26   32,526,958,592  28%  368.67MB/s    0:03:32   32,897,466,368  29%  363.27MB/s    0:03:34   33,254,178,816  29%  354.11MB/s    0:03:39   33,661,616,128  29%  356.63MB/s    0:03:36   34,036,350,976  30%  360.14MB/s    0:03:33   34,350,858,240  30%  346.78MB/s    0:03:40   34,736,209,920  30%  353.61MB/s    0:03:35   35,111,272,448  31%  345.88MB/s    0:03:39   35,461,300,224  31%  339.99MB/s    0:03:42   35,820,601,344  31%  350.68MB/s    0:03:34   36,113,704,416  32%  376.05MB/s    0:01:31 (xfr#1, to-chk=2/4) 36,230,948,320  32%  356.64MB/s    0:03:29   36,552,041,952  32%  343.76MB/s    0:03:36   36,900,693,472  32%  343.44MB/s    0:03:35   37,273,560,544  33%  346.59MB/s    0:03:32   37,653,931,488  33%  339.35MB/s    0:03:36   38,068,086,240  33%  361.54MB/s    0:03:21   38,435,513,824  34%  365.93MB/s    0:03:18   38,759,622,112  34%  354.30MB/s    0:03:24   39,120,266,720  34%  349.60MB/s    0:03:25   39,486,350,816  35%  338.14MB/s    0:03:31   39,810,393,568  35%  327.80MB/s    0:03:37   40,168,154,592  35%  335.82MB/s    0:03:31   40,552,031,712  35%  341.36MB/s    0:03:26   40,923,260,384  36%  342.59MB/s    0:03:24   41,304,188,384  36%  356.15MB/s    0:03:16   41,709,463,008  36%  367.48MB/s    0:03:08   42,072,630,752  37%  362.54MB/s    0:03:10   42,430,784,992  37%  359.42MB/s    0:03:11   42,828,064,224  37%  363.32MB/s    0:03:08   43,201,947,104  38%  355.84MB/s    0:03:11   43,560,986,080  38%  354.85MB/s    0:03:10   43,936,900,576  38%  359.09MB/s    0:03:07   44,257,502,688  39%  340.80MB/s    0:03:16   44,622,472,672  39%  338.68MB/s    0:03:16   44,998,682,080  39%  342.77MB/s    0:03:13   45,325,051,360  40%  330.96MB/s    0:03:19   45,652,895,200  40%  332.69MB/s    0:03:17   45,998,925,280  40%  328.17MB/s    0:03:18   46,337,943,008  41%  319.30MB/s    0:03:23   46,754,620,896  41%  340.84MB/s    0:03:09   47,161,533,920  41%  359.69MB/s    0:02:58   47,519,360,480  42%  362.50MB/s    0:02:55   47,924,340,192  42%  378.23MB/s    0:02:47   48,272,500,192  42%  361.89MB/s    0:02:54   48,657,294,816  43%  356.62MB/s    0:02:55   49,111,885,280  43%  379.69MB/s    0:02:43   49,512,375,776  43%  378.62MB/s    0:02:43   49,923,286,496  44%  393.58MB/s    0:02:36   50,345,797,088  44%  402.57MB/s    0:02:31   50,689,730,016  44%  376.19MB/s    0:02:41   51,020,162,528  45%  359.48MB/s    0:02:47   51,419,112,928  45%  356.63MB/s    0:02:48   51,770,385,888  45%  339.65MB/s    0:02:55   52,154,263,008  46%  349.17MB/s    0:02:49   52,486,694,368  46%  349.65MB/s    0:02:48   52,828,825,056  46%  336.10MB/s    0:02:54   53,314,577,888  47%  368.16MB/s    0:02:37   53,715,264,992  47%  372.17MB/s    0:02:35   54,079,481,312  47%  379.75MB/s    0:02:31   54,491,276,768  48%  396.36MB/s    0:02:23   54,845,302,240  48%  364.95MB/s    0:02:35   55,177,635,296  48%  348.66MB/s    0:02:41   55,508,100,576  49%  340.61MB/s    0:02:44   55,818,544,608  49%  316.45MB/s    0:02:55   56,200,521,184  49%  323.11MB/s    0:02:51   56,590,591,456  50%  336.88MB/s    0:02:42   56,965,457,376  50%  347.46MB/s    0:02:36   57,382,364,640  50%  372.84MB/s    0:02:25   57,767,552,480  51%  373.61MB/s    0:02:23   58,113,517,024  51%  363.09MB/s    0:02:27   58,549,298,656  51%  377.62MB/s    0:02:20   58,960,864,736  52%  376.34MB/s    0:02:19   59,346,249,184  52%  376.39MB/s    0:02:18   59,703,256,544  52%  379.02MB/s    0:02:16   60,109,350,368  53%  371.95MB/s    0:02:18   60,536,088,032  53%  375.56MB/s    0:02:15   61,022,135,776  54%  399.56MB/s    0:02:06   61,400,835,552  54%  404.73MB/s    0:02:04   61,750,339,040  54%  391.24MB/s    0:02:07   62,212,629,984  55%  399.32MB/s    0:02:03   62,689,109,472  55%  397.04MB/s    0:02:03   63,105,295,840  55%  406.07MB/s    0:01:59   63,532,164,576  56%  424.61MB/s    0:01:53   63,915,910,624  56%  406.40MB/s    0:01:57   64,288,974,304  56%  381.72MB/s    0:02:04   64,733,242,848  57%  388.42MB/s    0:02:00   65,237,935,584  57%  406.89MB/s    0:01:54   65,602,577,888  58%  402.23MB/s    0:01:54   65,969,841,632  58%  400.75MB/s    0:01:54   66,347,853,280  58%  384.95MB/s    0:01:57   66,718,787,040  59%  353.06MB/s    0:02:07   67,073,467,872  59%  350.69MB/s    0:02:07   67,472,844,256  59%  358.34MB/s    0:02:03   67,849,938,400  60%  358.12MB/s    0:02:02   68,230,768,096  60%  360.48MB/s    0:02:00   68,633,847,264  60%  372.02MB/s    0:01:55   69,036,336,608  61%  372.77MB/s    0:01:54   69,419,394,528  61%  374.19MB/s    0:01:53   69,786,658,272  61%  370.95MB/s    0:01:53   70,158,968,288  62%  363.62MB/s    0:01:54   70,604,908,000  62%  373.98MB/s    0:01:50   70,983,869,920  62%  373.00MB/s    0:01:49   71,337,403,872  63%  369.73MB/s    0:01:49   71,672,522,208  63%  360.86MB/s    0:01:51   71,850,070,304  63%  369.64MB/s    0:03:05 (xfr#2, to-chk=1/4) 72,029,999,392  63%  339.77MB/s    0:01:57   72,469,352,736  64%  354.17MB/s    0:01:51   72,920,699,168  64%  377.49MB/s    0:01:43   73,328,333,088  65%  394.78MB/s    0:01:37   73,714,962,720  65%  401.73MB/s    0:01:35   74,076,098,848  65%  383.08MB/s    0:01:38   74,464,629,024  66%  368.10MB/s    0:01:41   74,891,661,600  66%  372.73MB/s    0:01:39   75,303,555,360  66%  378.75MB/s    0:01:36   75,707,683,104  67%  389.00MB/s    0:01:33   76,065,509,664  67%  381.68MB/s    0:01:34   76,384,047,392  67%  355.81MB/s    0:01:39   76,770,808,096  68%  349.82MB/s    0:01:40   77,137,350,944  68%  340.86MB/s    0:01:42   77,505,073,440  68%  343.22MB/s    0:01:40   77,870,633,248  69%  354.43MB/s    0:01:36   78,265,291,040  69%  356.31MB/s    0:01:34   78,608,666,912  69%  350.79MB/s    0:01:35   79,012,663,584  70%  359.44MB/s    0:01:31   79,342,244,128  70%  350.86MB/s    0:01:33   79,722,025,248  70%  347.31MB/s    0:01:33   80,118,190,368  71%  359.90MB/s    0:01:28   80,500,330,784  71%  354.69MB/s    0:01:28   80,897,741,088  71%  370.86MB/s    0:01:24   81,213,624,608  71%  355.62MB/s    0:01:26   81,519,907,104  72%  334.03MB/s    0:01:31   81,847,488,800  72%  321.11MB/s    0:01:34   82,185,261,344  72%  306.97MB/s    0:01:37   82,517,397,792  73%  310.84MB/s    0:01:35   82,844,291,360  73%  315.92MB/s    0:01:32   83,167,121,696  73%  314.70MB/s    0:01:31   83,492,770,080  74%  311.73MB/s    0:01:31   83,793,744,160  74%  304.30MB/s    0:01:33   84,229,591,328  74%  330.28MB/s    0:01:24   84,545,179,936  74%  328.55MB/s    0:01:24   84,850,774,304  75%  323.77MB/s    0:01:24   85,193,888,032  75%  333.82MB/s    0:01:20   85,511,737,632  75%  305.69MB/s    0:01:27   85,815,300,384  76%  302.82MB/s    0:01:27   86,185,447,712  76%  318.21MB/s    0:01:21   86,516,928,800  76%  315.44MB/s    0:01:21   86,876,098,848  77%  325.29MB/s    0:01:17   87,218,524,448  77%  334.55MB/s    0:01:14   87,599,911,200  77%  337.23MB/s    0:01:13   87,972,548,896  77%  347.05MB/s    0:01:09   88,294,494,496  78%  338.17MB/s    0:01:10   88,703,668,512  78%  354.09MB/s    0:01:06   89,075,716,384  78%  351.86MB/s    0:01:05   89,467,818,272  79%  356.50MB/s    0:01:03   89,852,907,808  79%  371.55MB/s    0:01:00   90,215,911,712  79%  360.55MB/s    0:01:01   90,593,595,680  80%  361.89MB/s    0:00:59   90,987,499,808  80%  362.32MB/s    0:00:58   91,366,625,568  80%  360.90MB/s    0:00:58   91,737,854,240  81%  362.86MB/s    0:00:56   92,136,247,584  81%  367.80MB/s    0:00:54   92,494,598,432  81%  359.32MB/s    0:00:55   92,880,965,920  82%  361.05MB/s    0:00:53   93,253,701,920  82%  361.41MB/s    0:00:52   93,600,321,824  82%  349.06MB/s    0:00:53   94,005,727,520  83%  360.28MB/s    0:00:50   94,441,312,544  83%  372.02MB/s    0:00:48   94,790,652,192  84%  366.44MB/s    0:00:48   95,133,208,864  84%  365.47MB/s    0:00:47   95,461,871,904  84%  347.17MB/s    0:00:48   95,789,748,512  84%  321.49MB/s    0:00:51   96,113,430,816  85%  315.38MB/s    0:00:51   96,508,154,144  85%  327.81MB/s    0:00:48   96,903,205,152  85%  343.64MB/s    0:00:45   97,395,773,728  86%  382.91MB/s    0:00:39   97,744,621,856  86%  388.91MB/s    0:00:37   98,131,939,616  86%  387.14MB/s    0:00:37   98,480,066,848  87%  375.95MB/s    0:00:37   98,878,722,336  87%  353.56MB/s    0:00:38   99,232,747,808  87%  354.80MB/s    0:00:37   99,637,891,360  88%  359.05MB/s    0:00:35  100,003,713,312  88%  363.27MB/s    0:00:34  100,330,967,328  88%  346.24MB/s    0:00:35  100,783,984,928  89%  369.84MB/s    0:00:31  101,266,854,176  89%  388.38MB/s    0:00:29  101,786,915,104  90%  425.15MB/s    0:00:25  102,166,532,384  90%  437.63MB/s    0:00:23  102,534,844,704  90%  417.44MB/s    0:00:24  102,926,487,840  91%  395.69MB/s    0:00:24  103,269,863,712  91%  353.56MB/s    0:00:26  103,654,297,888  91%  354.71MB/s    0:00:25  104,042,893,600  92%  358.38MB/s    0:00:23  104,442,663,200  92%  360.40MB/s    0:00:22  104,840,401,184  92%  373.42MB/s    0:00:20  105,165,459,744  93%  359.39MB/s    0:00:20  105,661,960,480  93%  386.31MB/s    0:00:18  106,037,874,976  93%  380.61MB/s    0:00:17  106,399,895,840  94%  372.09MB/s    0:00:16  106,789,179,680  94%  387.42MB/s    0:00:15  107,113,877,792  94%  346.42MB/s    0:00:16  107,504,570,656  95%  349.95MB/s    0:00:14  107,927,933,216  95%  364.59MB/s    0:00:13  108,274,749,728  95%  354.45MB/s    0:00:12  108,637,163,808  96%  363.45MB/s    0:00:11  109,016,584,480  96%  360.76MB/s    0:00:10  109,418,746,144  96%  355.70MB/s    0:00:09  109,831,098,656  97%  371.25MB/s    0:00:07  110,258,098,464  97%  386.65MB/s    0:00:06  110,698,991,904  98%  401.12MB/s    0:00:05  111,067,762,976  98%  393.16MB/s    0:00:04  111,459,143,968  98%  388.16MB/s    0:00:03  111,827,849,504  99%  374.26MB/s    0:00:02  112,203,960,608  99%  358.81MB/s    0:00:01  112,534,065,440  99%  349.59MB/s    0:00:00  112,810,988,000 100%  365.16MB/s    0:04:54 (xfr#3, to-chk=0/4)112,810,988,000 100%  365.16MB/s    0:04:54 (xfr#3, to-chk=0/4)112,810,988,000 100%  365.14MB/s    0:04:54 (xfr#3, to-chk=0/4)112,810,988,000 100%  365.14MB/s    0:04:54 (xfr#3, to-chk=0/4)
+[2026-12-07 10:53:34] model: 끝 (295초)
+[2026-12-07 10:53:35] image: spark-llm-sandbox:latest 전송 (sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d)
+Loaded image: spark-llm-sandbox:latest
+sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d
+[2026-12-07 10:53:51] image: 끝 (16초)
+[2026-12-07 10:53:51] check: 2번기 읽기 전용 점검
++ tools/llama.cpp/build/bin/llama-quantize --help
++ head -120
+usage: tools/llama.cpp/build/bin/llama-quantize [--help] [--allow-requantize] [--leave-output-tensor] [--pure] [--imatrix] [--include-weights]
+       [--exclude-weights] [--output-tensor-type] [--token-embedding-type] [--tensor-type] [--tensor-type-file] [--prune-layers]
+       [--keep-split] [--override-kv] [--dry-run] [--max-buffer-size] [--target-bpw] [--target-size] [--target-exclude] [--state-file]
+       model-f32.gguf [model-quant.gguf] type [nthreads]
+
+  --allow-requantize
+                                      allow requantizing tensors that have already been quantized
+                                      WARNING: this can severely reduce quality compared to quantizing
+                                               from 16bit or 32bit!
+  --leave-output-tensor
+                                      leave output.weight un(re)quantized
+                                      increases model size but may also increase quality, especially when requantizing
+  --pure
+                                      disable k-quant mixtures and quantize all tensors to the same type
+  --imatrix file_name
+                                      use data in file_name as importance matrix for quant optimizations
+  --include-weights tensor_name
+                                      use importance matrix for this/these tensor(s)
+  --exclude-weights tensor_name
+                                      do not use importance matrix for this/these tensor(s)
+  --output-tensor-type ggml_type
+                                      use this ggml_type for the output.weight tensor
+  --token-embedding-type ggml_type
+                                      use this ggml_type for the token embeddings tensor
+  --tensor-type tensor_name=ggml_type
+                                      quantize this tensor to this ggml_type
+                                      this is an advanced option to selectively quantize tensors; may be specified multiple times.
+                                      example: --tensor-type attn_q=q8_0
+  --tensor-type-file tensor_types.txt
+                                      list of tensors to quantize to a specific ggml_type
+                                      this is an advanced option to selectively quantize a long list of tensors.
+                                      the file should use the same format as above, separated by spaces or newlines.
+  --prune-layers L0,L1,L2...
+                                      comma-separated list of layer numbers to prune from the model
+                                      WARNING: this is an advanced option, use with care.
+  --keep-split
+                                      generate quantized model in the same shards as input
+  --override-kv KEY=TYPE:VALUE
+                                      override model metadata by key in the quantized model; may be specified multiple times.
+                                      WARNING: this is an advanced option, use with care.
+  --dry-run
+                                      calculate and show the final quantization size without performing quantization
+                                      example: llama-quantize --dry-run model-f32.gguf Q4_K
+  --max-buffer-size MiB
+                                      max amount of tensor rows kept in memory while quantizing one tensor (default: 8192)
+                                      lower it to quantize models with very large tensors on a machine with little RAM
+
+  --target-bpw n
+                                      target a bits per weight (bpw); must be a number between 0.0 and 16.0, 0 means the smallest possible model
+                                      advanced option to automatically select quantization types to achieve a total bits per weight (bpw) target
+
+  --target-size n
+                                      target a file size; must be 0 or more, 0 means the smallest possible model
+                                      advanced option to automatically select quantization types to achieve a total file size
+                                      allowed units: b, k|kib, m|mib, g|gib, t|tib; defaults to b (bytes) if none is provided
+
+  --state-file [filename]
+                                      file name to use/save; if none is provided, the default name will be used
+
+  --target-exclude type[,type...]
+                                      comma-separated ggml_type (names or ordinals) that automatic quant type selection must ignore
+                                      advanced option for --target-bpw/--target-size; may be specified multiple times
+
+note: --include-weights and --exclude-weights cannot be used together
+      --target-bpw and --target-size cannot be used together
+      --exclude-weights excludes tensor NAMES, while --target-exclude excludes quant TYPES
+
+-----------------------------------------------------------------------------
+ allowed quantization types
+-----------------------------------------------------------------------------
+
+  40  or  Q1_0    :  1.125 bpw quantization
+  41  or  Q2_0    :  2.25 bpw quantization (group 64)
+   2  or  Q4_0    :  4.34G, +0.4685 ppl @ Llama-3-8B
+   3  or  Q4_1    :  4.78G, +0.4511 ppl @ Llama-3-8B
+  38  or  MXFP4_MOE :  MXFP4 MoE
+   8  or  Q5_0    :  5.21G, +0.1316 ppl @ Llama-3-8B
+   9  or  Q5_1    :  5.65G, +0.1062 ppl @ Llama-3-8B
+  19  or  IQ2_XXS :  2.06 bpw quantization
+  20  or  IQ2_XS  :  2.31 bpw quantization
+  28  or  IQ2_S   :  2.5  bpw quantization
+  29  or  IQ2_M   :  2.7  bpw quantization
+  24  or  IQ1_S   :  1.56 bpw quantization
+  31  or  IQ1_M   :  1.75 bpw quantization
+  36  or  TQ1_0   :  1.69 bpw ternarization
+  37  or  TQ2_0   :  2.06 bpw ternarization
+  10  or  Q2_K    :  2.96G, +3.5199 ppl @ Llama-3-8B
+  21  or  Q2_K_S  :  2.96G, +3.1836 ppl @ Llama-3-8B
+  23  or  IQ3_XXS :  3.06 bpw quantization
+  26  or  IQ3_S   :  3.44 bpw quantization
+  27  or  IQ3_M   :  3.66 bpw quantization mix
+  12  or  Q3_K    : alias for Q3_K_M
+  22  or  IQ3_XS  :  3.3 bpw quantization
+  11  or  Q3_K_S  :  3.41G, +1.6321 ppl @ Llama-3-8B
+  12  or  Q3_K_M  :  3.74G, +0.6569 ppl @ Llama-3-8B
+  13  or  Q3_K_L  :  4.03G, +0.5562 ppl @ Llama-3-8B
+  25  or  IQ4_NL  :  4.50 bpw non-linear quantization
+  30  or  IQ4_XS  :  4.25 bpw non-linear quantization
+  15  or  Q4_K    : alias for Q4_K_M
+  14  or  Q4_K_S  :  4.37G, +0.2689 ppl @ Llama-3-8B
+  15  or  Q4_K_M  :  4.58G, +0.1754 ppl @ Llama-3-8B
+  17  or  Q5_K    : alias for Q5_K_M
+  16  or  Q5_K_S  :  5.21G, +0.1049 ppl @ Llama-3-8B
+  17  or  Q5_K_M  :  5.33G, +0.0569 ppl @ Llama-3-8B
+  18  or  Q6_K    :  6.14G, +0.0217 ppl @ Llama-3-8B
+   7  or  Q8_0    :  7.96G, +0.0026 ppl @ Llama-3-8B
+   1  or  F16     : 14.00G, +0.0020 ppl @ Mistral-7B
+  32  or  BF16    : 14.00G, -0.0050 ppl @ Mistral-7B
+   0  or  F32     : 26.00G              @ 7B
+          COPY    : only copy tensors, no quantizing
++ tools/llama.cpp/build/bin/llama-server --version
+version: 1.1.1-dev (build 13004, commit a105b1924)
+built with GNU 13.3.0 for Linux aarch64
++ .venv/bin/lm_eval --help
+lm_eval_help_exit=0
++ echo lm_eval_help_exit=0
++ .venv/bin/python -c 'import lm_eval, datasets, numpy; print(lm_eval.__version__)'
+0.4.13
++ docker run --rm --network none spark-llm-sandbox:latest python3 -c 'print('\''ok'\'')'
+Traceback (most recent call last):
+  File "/sandbox/run.py", line 131, in <module>
+    main()
+  File "/sandbox/run.py", line 122, in main
+    req = json.load(sys.stdin)
+          ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 293, in load
+    return loads(fp.read(),
+           ^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/decoder.py", line 338, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/json/decoder.py", line 356, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
++ git status -sb
++ head
+## main...origin/main
+ D obsidian_out/20_Projects/Qwen4_compression/00_Management/2026-12-06_1530_Project_Log.md
+ D "obsidian_out/20_Projects/Qwen4_compression/90_Troubleshooting/Issue_GitHub 22\353\262\210 \355\217\254\355\212\270 \355\221\270\354\213\234 \353\251\210\354\266\244.md"
+ D "obsidian_out/20_Projects/Qwen4_compression/90_Troubleshooting/Issue_HumanEval \353\263\264\354\241\260 \355\225\250\354\210\230 \353\210\204\353\235\275 \354\261\204\354\240\220 \354\230\244\353\245\230.md"
+ D "obsidian_out/20_Projects/Qwen4_compression/90_Troubleshooting/Issue_MMLU-Pro \352\265\265\354\235\200 \352\270\200\354\224\250 \354\240\225\353\213\265 \354\266\224\354\266\234 \354\213\244\355\214\250.md"
+ D "obsidian_out/20_Projects/Qwen4_compression/90_Troubleshooting/Issue_\352\260\231\354\235\200 \354\204\234\353\262\204 \354\236\254\354\270\241\354\240\225 \354\213\234 \354\235\221\353\213\265 \353\213\254\353\235\274\354\247\220.md"
+ D obsidian_out/20_Projects/Qwen4_compression/Qwen4_compression.md
+ D "obsidian_out/30_Knowledge/Environment/DGX Spark \354\236\245\353\271\204 \355\231\230\352\262\275.md"
+ D "obsidian_out/30_Knowledge/Environment/Qwen4 \354\225\225\354\266\225 \354\213\244\355\227\230 \352\270\260\354\210\240 \354\212\244\355\203\235.md"
+ D "obsidian_out/30_Knowledge/Environment/_Environment MOC.md"
++ git log --oneline -1
+1247a1e 퍼플렉시티 스크립트: q4-verify 검토 반영 (해석 못한 줄·도구 오류·기준 로짓 크기 검사), 상태 화면에 진행률
++ git remote -v
+origin	git@github.com:EffectI/qwen4-compress.git (fetch)
+origin	DISABLED_on_spark2 (push)
+[2026-12-07 10:53:54] check: BF16 sha256 (2번기에서 계산) 대조
+BF16/Qwen4-35B-A3B-BF16-00001-of-00003.gguf	36113704416	395c2816afa6350a6ad980d892c562912962d59c3057bde68c186536ead23bf1	일치
+[2026-12-07 10:54:13] q4xfer 종료 코드 0
+[2026-12-07 10:54:47] check: 2번기 읽기 전용 점검
++ head -120
++ tools/llama.cpp/build/bin/llama-quantize --help
+usage: tools/llama.cpp/build/bin/llama-quantize [--help] [--allow-requantize] [--leave-output-tensor] [--pure] [--imatrix] [--include-weights]
+       [--exclude-weights] [--output-tensor-type] [--token-embedding-type] [--tensor-type] [--tensor-type-file] [--prune-layers]
+       [--keep-split] [--override-kv] [--dry-run] [--max-buffer-size] [--target-bpw] [--target-size] [--target-exclude] [--state-file]
+       model-f32.gguf [model-quant.gguf] type [nthreads]
+
+  --allow-requantize
+                                      allow requantizing tensors that have already been quantized
+                                      WARNING: this can severely reduce quality compared to quantizing
+                                               from 16bit or 32bit!
+  --leave-output-tensor
+                                      leave output.weight un(re)quantized
+                                      increases model size but may also increase quality, especially when requantizing
+  --pure
+                                      disable k-quant mixtures and quantize all tensors to the same type
+  --imatrix file_name
+                                      use data in file_name as importance matrix for quant optimizations
+  --include-weights tensor_name
+                                      use importance matrix for this/these tensor(s)
+  --exclude-weights tensor_name
+                                      do not use importance matrix for this/these tensor(s)
+  --output-tensor-type ggml_type
+                                      use this ggml_type for the output.weight tensor
+  --token-embedding-type ggml_type
+                                      use this ggml_type for the token embeddings tensor
+  --tensor-type tensor_name=ggml_type
+                                      quantize this tensor to this ggml_type
+                                      this is an advanced option to selectively quantize tensors; may be specified multiple times.
+                                      example: --tensor-type attn_q=q8_0
+  --tensor-type-file tensor_types.txt
+                                      list of tensors to quantize to a specific ggml_type
+                                      this is an advanced option to selectively quantize a long list of tensors.
+                                      the file should use the same format as above, separated by spaces or newlines.
+  --prune-layers L0,L1,L2...
+                                      comma-separated list of layer numbers to prune from the model
+                                      WARNING: this is an advanced option, use with care.
+  --keep-split
+                                      generate quantized model in the same shards as input
+  --override-kv KEY=TYPE:VALUE
+                                      override model metadata by key in the quantized model; may be specified multiple times.
+                                      WARNING: this is an advanced option, use with care.
+  --dry-run
+                                      calculate and show the final quantization size without performing quantization
+                                      example: llama-quantize --dry-run model-f32.gguf Q4_K
+  --max-buffer-size MiB
+                                      max amount of tensor rows kept in memory while quantizing one tensor (default: 8192)
+                                      lower it to quantize models with very large tensors on a machine with little RAM
+
+  --target-bpw n
+                                      target a bits per weight (bpw); must be a number between 0.0 and 16.0, 0 means the smallest possible model
+                                      advanced option to automatically select quantization types to achieve a total bits per weight (bpw) target
+
+  --target-size n
+                                      target a file size; must be 0 or more, 0 means the smallest possible model
+                                      advanced option to automatically select quantization types to achieve a total file size
+                                      allowed units: b, k|kib, m|mib, g|gib, t|tib; defaults to b (bytes) if none is provided
+
+  --state-file [filename]
+                                      file name to use/save; if none is provided, the default name will be used
+
+  --target-exclude type[,type...]
+                                      comma-separated ggml_type (names or ordinals) that automatic quant type selection must ignore
+                                      advanced option for --target-bpw/--target-size; may be specified multiple times
+
+note: --include-weights and --exclude-weights cannot be used together
+      --target-bpw and --target-size cannot be used together
+      --exclude-weights excludes tensor NAMES, while --target-exclude excludes quant TYPES
+
+-----------------------------------------------------------------------------
+ allowed quantization types
+-----------------------------------------------------------------------------
+
+  40  or  Q1_0    :  1.125 bpw quantization
+  41  or  Q2_0    :  2.25 bpw quantization (group 64)
+   2  or  Q4_0    :  4.34G, +0.4685 ppl @ Llama-3-8B
+   3  or  Q4_1    :  4.78G, +0.4511 ppl @ Llama-3-8B
+  38  or  MXFP4_MOE :  MXFP4 MoE
+   8  or  Q5_0    :  5.21G, +0.1316 ppl @ Llama-3-8B
+   9  or  Q5_1    :  5.65G, +0.1062 ppl @ Llama-3-8B
+  19  or  IQ2_XXS :  2.06 bpw quantization
+  20  or  IQ2_XS  :  2.31 bpw quantization
+  28  or  IQ2_S   :  2.5  bpw quantization
+  29  or  IQ2_M   :  2.7  bpw quantization
+  24  or  IQ1_S   :  1.56 bpw quantization
+  31  or  IQ1_M   :  1.75 bpw quantization
+  36  or  TQ1_0   :  1.69 bpw ternarization
+  37  or  TQ2_0   :  2.06 bpw ternarization
+  10  or  Q2_K    :  2.96G, +3.5199 ppl @ Llama-3-8B
+  21  or  Q2_K_S  :  2.96G, +3.1836 ppl @ Llama-3-8B
+  23  or  IQ3_XXS :  3.06 bpw quantization
+  26  or  IQ3_S   :  3.44 bpw quantization
+  27  or  IQ3_M   :  3.66 bpw quantization mix
+  12  or  Q3_K    : alias for Q3_K_M
+  22  or  IQ3_XS  :  3.3 bpw quantization
+  11  or  Q3_K_S  :  3.41G, +1.6321 ppl @ Llama-3-8B
+  12  or  Q3_K_M  :  3.74G, +0.6569 ppl @ Llama-3-8B
+  13  or  Q3_K_L  :  4.03G, +0.5562 ppl @ Llama-3-8B
+  25  or  IQ4_NL  :  4.50 bpw non-linear quantization
+  30  or  IQ4_XS  :  4.25 bpw non-linear quantization
+  15  or  Q4_K    : alias for Q4_K_M
+  14  or  Q4_K_S  :  4.37G, +0.2689 ppl @ Llama-3-8B
+  15  or  Q4_K_M  :  4.58G, +0.1754 ppl @ Llama-3-8B
+  17  or  Q5_K    : alias for Q5_K_M
+  16  or  Q5_K_S  :  5.21G, +0.1049 ppl @ Llama-3-8B
+  17  or  Q5_K_M  :  5.33G, +0.0569 ppl @ Llama-3-8B
+  18  or  Q6_K    :  6.14G, +0.0217 ppl @ Llama-3-8B
+   7  or  Q8_0    :  7.96G, +0.0026 ppl @ Llama-3-8B
+   1  or  F16     : 14.00G, +0.0020 ppl @ Mistral-7B
+  32  or  BF16    : 14.00G, -0.0050 ppl @ Mistral-7B
+   0  or  F32     : 26.00G              @ 7B
+          COPY    : only copy tensors, no quantizing
++ tools/llama.cpp/build/bin/llama-server --version
+version: 1.1.1-dev (build 13004, commit a105b1924)
+built with GNU 13.3.0 for Linux aarch64
++ .venv/bin/lm_eval --help
+lm_eval_help_exit=0
++ echo lm_eval_help_exit=0
++ .venv/bin/python -c 'import lm_eval, datasets, numpy; print(lm_eval.__version__)'
+0.4.13
++ docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --user 65534:65534 --entrypoint python3 spark-llm-sandbox:latest -c 'print('\''ok'\'')'
+ok
++ git status -sb
++ head
+## main...origin/main
+ D obsidian_out/20_Projects/Qwen4_compression/00_Management/2026-12-06_1530_Project_Log.md
+ D "obsidian_out/20_Projects/Qwen4_compression/90_Troubleshooting/Issue_GitHub 22\353\262\210 \355\217\254\355\212\270 \355\221\270\354\213\234 \353\251\210\354\266\244.md"
+ D "obsidian_out/20_Projects/Qwen4_compression/90_Troubleshooting/Issue_HumanEval \353\263\264\354\241\260 \355\225\250\354\210\230 \353\210\204\353\235\275 \354\261\204\354\240\220 \354\230\244\353\245\230.md"
+ D "obsidian_out/20_Projects/Qwen4_compression/90_Troubleshooting/Issue_MMLU-Pro \352\265\265\354\235\200 \352\270\200\354\224\250 \354\240\225\353\213\265 \354\266\224\354\266\234 \354\213\244\355\214\250.md"
+ D "obsidian_out/20_Projects/Qwen4_compression/90_Troubleshooting/Issue_\352\260\231\354\235\200 \354\204\234\353\262\204 \354\236\254\354\270\241\354\240\225 \354\213\234 \354\235\221\353\213\265 \353\213\254\353\235\274\354\247\220.md"
+ D obsidian_out/20_Projects/Qwen4_compression/Qwen4_compression.md
+ D "obsidian_out/30_Knowledge/Environment/DGX Spark \354\236\245\353\271\204 \355\231\230\352\262\275.md"
+ D "obsidian_out/30_Knowledge/Environment/Qwen4 \354\225\225\354\266\225 \354\213\244\355\227\230 \352\270\260\354\210\240 \354\212\244\355\203\235.md"
+ D "obsidian_out/30_Knowledge/Environment/_Environment MOC.md"
++ git log --oneline -1
+1247a1e 퍼플렉시티 스크립트: q4-verify 검토 반영 (해석 못한 줄·도구 오류·기준 로짓 크기 검사), 상태 화면에 진행률
+origin	git@github.com:EffectI/qwen4-compress.git (fetch)
+origin	DISABLED_on_spark2 (push)
++ git remote -v
+[2026-12-07 10:54:49] check: BF16 sha256 (2번기에서 계산) 대조
+BF16/Qwen4-35B-A3B-BF16-00001-of-00003.gguf	36113704416	395c2816afa6350a6ad980d892c562912962d59c3057bde68c186536ead23bf1	일치
+BF16/Qwen4-35B-A3B-BF16-00002-of-00003.gguf	35736365888	9a246475f213489e57de82cea4838838f71d82c18dd084ac237107172d21d61f	일치
+BF16/Qwen4-35B-A3B-BF16-00003-of-00003.gguf	40960917696	44bd68cdb9d018921156a0f8616163ca89876c37f61152f8ecb88f6496d11dc9	일치

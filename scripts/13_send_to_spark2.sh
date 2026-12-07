@@ -67,9 +67,13 @@ step_image() {
   log "image: 끝 ($((SECONDS - t0))초)"
 }
 
+# 측정 중 판단: tmux 세션 이름(q4ppl, q4m_* 등)은 작업이 끝나도 빈 셸로 남을 수 있으므로 보지 않고,
+# 실제 측정 프로세스(llama-server, llama-perplexity, lm_eval)가 있는지로 판단한다.
 measuring() {
-  tmux ls -F '#S' 2>/dev/null | grep -Eq '^(q4ppl|q4m_)' && return 0
-  pgrep -f 'build/bin/llama-(server|perplexity)' >/dev/null && return 0
+  # 명령줄 맨 앞(실행 파일 자리, 또는 python 다음 자리)만 본다. 패턴 문자열을 품은 셸이 자기 자신에 걸리지 않게 한다.
+  pgrep -f '^[^ ]*(llama-server|llama-perplexity|lm_eval)( |$)' >/dev/null && return 0
+  pgrep -f '^[^ ]*python[0-9.]* [^ ]*lm_eval( |$)' >/dev/null && return 0
+  pgrep -f '^[^ ]*python[0-9.]* -m lm_eval( |$)' >/dev/null && return 0
   return 1
 }
 
@@ -93,21 +97,23 @@ step_check() {
     tools/llama.cpp/build/bin/llama-server --version 2>&1
     .venv/bin/lm_eval --help >/dev/null 2>&1; echo lm_eval_help_exit=\$?
     .venv/bin/python -c 'import lm_eval, datasets, numpy; print(lm_eval.__version__)'
-    docker run --rm --network none '$IMAGE' python3 -c \"print('ok')\"
+    docker run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --user 65534:65534 --entrypoint python3 '$IMAGE' -c \"print('ok')\"
     git status -sb | head
     git log --oneline -1
     git remote -v"
   log "check: BF16 sha256 (2번기에서 계산) 대조"
-  local bad=0
+  local bad=0 checked=0
   while IFS=$'\t' read -r rel size sha _; do
     case "$rel" in BF16/*) ;; *) continue ;; esac
     local f="models/Qwen4-35B-A3B-GGUF/$rel"
     local rs rh
-    rs=$(ssh "$HOST" "stat -c %s '$DEST/$f'")
-    rh=$(ssh "$HOST" "sha256sum '$DEST/$f'" | cut -d' ' -f1)
+    rs=$(ssh -n "$HOST" "stat -c %s '$DEST/$f'")
+    rh=$(ssh -n "$HOST" "sha256sum '$DEST/$f'" | cut -d' ' -f1)
     if [ "$rs" = "$size" ] && [ "$rh" = "$sha" ]; then r=일치; else r=불일치; bad=1; fi
-    printf '%s\t%s\t%s\t%s\n' "$rel" "$rs" "$rh" "$r"
+    printf '%s\t%s\t%s\t%s\n' "$rel" "$rs" "$rh" "$r"; checked=$((checked + 1))
   done < results/model_hashes.tsv
+  local n; n=$(grep -c $'^BF16/' results/model_hashes.tsv)
+  [ "$checked" -eq "$n" ] || { log "check: 대조한 파일 수 $checked / $n"; exit 6; }
   [ $bad -eq 0 ] || { log "check: 해시 불일치 있음"; exit 5; }
 }
 
