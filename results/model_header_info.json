@@ -1,0 +1,80 @@
+{
+ "078773c03d4bbedf5461189204de507bb064c3b6e4cfab6b5b3a24a6d53e7b8d": {
+  "bpw_all_shards": 7.4074,
+  "bpw_first_shard": 6.784,
+  "expert_count": 256,
+  "expert_used_count": 8,
+  "files": [
+   "models/Qwen4-35B-A3B-GGUF/UD-Q6_K_XL/Qwen4-35B-A3B-UD-Q6_K_XL-00001-of-00002.gguf",
+   "models/Qwen4-35B-A3B-GGUF/UD-Q6_K_XL/Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf"
+  ],
+  "n_weights_all_shards": 56376690560
+ },
+ "395c2816afa6350a6ad980d892c562912962d59c3057bde68c186536ead23bf1": {
+  "bpw_all_shards": 16.0066,
+  "bpw_first_shard": 16.0101,
+  "expert_count": 256,
+  "expert_used_count": 8,
+  "files": [
+   "models/Qwen4-35B-A3B-GGUF/BF16/Qwen4-35B-A3B-BF16-00001-of-00003.gguf",
+   "models/Qwen4-35B-A3B-GGUF/BF16/Qwen4-35B-A3B-BF16-00002-of-00003.gguf",
+   "models/Qwen4-35B-A3B-GGUF/BF16/Qwen4-35B-A3B-BF16-00003-of-00003.gguf"
+  ],
+  "n_weights_all_shards": 56376690560
+ },
+ "3ecae346a732f093669d01389afa4f2c3a2cf5cc0642a4fc58e4cc2733050967": {
+  "bpw_all_shards": 4.3805,
+  "bpw_first_shard": 4.3124,
+  "expert_count": 256,
+  "expert_used_count": 8,
+  "files": [
+   "models/Qwen4-35B-A3B-GGUF/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+   "models/Qwen4-35B-A3B-GGUF/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00002-of-00002.gguf"
+  ],
+  "n_weights_all_shards": 56376690560
+ },
+ "3f2281d1735242bfc7d44d28f151e54a3b3d963c2796b320a2621eca7ef0f75a": {
+  "bpw_all_shards": 3.9266,
+  "bpw_first_shard": 3.5994,
+  "expert_count": 256,
+  "expert_used_count": 8,
+  "files": [
+   "models/Qwen4-35B-A3B-GGUF/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf",
+   "models/Qwen4-35B-A3B-GGUF/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf"
+  ],
+  "n_weights_all_shards": 56376690560
+ },
+ "763bd7a23d043d632ed6b98554fd29d9dfd9d2e89634c6bb805ddf1a3a4c954a": {
+  "bpw_all_shards": 6.1285,
+  "bpw_first_shard": 6.2018,
+  "expert_count": 256,
+  "expert_used_count": 8,
+  "files": [
+   "models/Qwen4-35B-A3B-GGUF/UD-Q5_K_XL/Qwen4-35B-A3B-UD-Q5_K_XL-00001-of-00002.gguf",
+   "models/Qwen4-35B-A3B-GGUF/UD-Q5_K_XL/Qwen4-35B-A3B-UD-Q5_K_XL-00002-of-00002.gguf"
+  ],
+  "n_weights_all_shards": 56376690560
+ },
+ "c70ce391c1a6bb464837e52c5c5648292cb48b7ab38fb01b2238ed0676b97cb8": {
+  "bpw_all_shards": 5.1409,
+  "bpw_first_shard": 5.5066,
+  "expert_count": 256,
+  "expert_used_count": 8,
+  "files": [
+   "models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+   "models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf"
+  ],
+  "n_weights_all_shards": 56376690560
+ },
+ "f39d36937454185d1b29cd90efba3a00ab83ff99e21dccd63df153948a8909f8": {
+  "bpw_all_shards": 8.5116,
+  "bpw_first_shard": 8.5183,
+  "expert_count": 256,
+  "expert_used_count": 8,
+  "files": [
+   "models/Qwen4-35B-A3B-GGUF/Q8_0/Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf",
+   "models/Qwen4-35B-A3B-GGUF/Q8_0/Qwen4-35B-A3B-Q8_0-00002-of-00002.gguf"
+  ],
+  "n_weights_all_shards": 56376690560
+ }
+}

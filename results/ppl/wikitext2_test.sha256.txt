@@ -1,0 +1,6 @@
+file=data/ppl/wikitext-2-raw/wiki.test.raw
+source=https://huggingface.co/datasets/ggml-org/ci/resolve/main/wikitext-2-raw-v1.zip
+recorded_at=2026-12-07T09:40:08Z
+bytes=1290590
+lines=4358
+sha256=173c87a53759e0201f33e0ccf978e510c2042d7f2cb78229d9a50d79b9e7dd08
