@@ -21,7 +21,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 N_STATS = 34                # perplexity.cpp 의 통계 출력 줄 수: 퍼플렉시티 6, KL 발산 12, 토큰 확률 16
-TOOL_ERRORS = ("inconsistent vocabulary", "has been computed with", "failed to read", "Unexpected negative standard deviation")
+TOOL_ERRORS = ("inconsistent vocabulary", "has been computed with", "failed to read", "failed reading", "Unexpected negative standard deviation")
 REQUIRED = ("Mean PPL(Q)", "Mean PPL(base)", "Mean PPL(Q)/PPL(base)", "Mean KLD", "Same top p")
 LINE = re.compile(r"^(?P<name>[^:]+?)\s*:\s+(?P<val>-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)\s*(?P<pct>%?)\s*(?:±\s*(?P<err>\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)\s*(?P<errpct>%?))?\s*$")
 
