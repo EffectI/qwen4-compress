@@ -43,3 +43,15 @@ echo
 echo "[장비]"
 free -h | awk '/^Mem|^메모리/ {print "  메모리 사용 "$3" / "$2"   가용 "$7}'
 nvidia-smi --query-gpu=temperature.gpu,utilization.gpu,power.draw --format=csv,noheader | awk -F', ' '{print "  GPU 온도 "$1"°C   사용률 "$2"   전력 "$3}'
+# 퍼플렉시티·KL 발산 측정 (scripts/75_perplexity.sh)
+P_LOG="$(ls -t logs/ppl_*.log 2>/dev/null | grep -v pipeline | head -1)"
+if [ -n "$P_LOG" ]; then
+  echo "[퍼플렉시티]  $P_LOG  $(pgrep -f 'bin/llama-perplexity' >/dev/null && echo '(실행 중)' || echo '(끝남)')"
+  TOT=$(grep -oE "over [0-9]+ chunks" "$P_LOG" | grep -oE "[0-9]+" | head -1)
+  DONE=$(grep -oE "\[[0-9]+\][0-9.]+," "$P_LOG" | tail -1 | grep -oE "^\[[0-9]+" | tr -d '[')
+  [ -z "$DONE" ] && DONE=$(grep -E "^ +[0-9]+ +[0-9.]+ ±" "$P_LOG" | tail -1 | awk '{print $1}')
+  [ -n "$TOT" ] && echo "  조각 ${DONE:-0} / $TOT"
+  grep -hE "Final estimate|Mean PPL\(Q\)  |Mean    KLD|Same top p" "$P_LOG" | cut -c1-100 | sed 's/^/  /'
+  ls results/ppl/*.json >/dev/null 2>&1 && echo "  끝난 구성: $(ls results/ppl/*.json | xargs -n1 basename | sed 's/.json//' | tr '\n' ' ')"
+  echo
+fi

@@ -6,7 +6,10 @@
 값을 계산하지 않는다. 도구가 찍은 숫자와 불확도(±)를 글자 그대로 옮긴다.
   base : "Final estimate: PPL = 값 +/- 불확도"
   quant: "====== ... statistics ======" 아래의 "이름 : 값 ± 불확도" 줄 전부
-필요한 줄이 없으면 파일을 만들지 않고 종료 코드 3 으로 끝난다 (빈 값으로 넘어가지 않는다).
+다음 경우에는 파일을 만들지 않고 종료 코드 3 으로 끝난다 (빈 값이나 틀린 값으로 넘어가지 않는다):
+  - 필요한 줄이 없음, 통계 절 안에 해석하지 못한 줄이 있음(nan 등), 통계 줄이 34줄이 아님, 같은 이름이 두 번 나옴
+  - 도구가 오류를 찍음 (도구는 어휘·컨텍스트 불일치를 오류로 찍고도 계속 계산하고 0 으로 끝난다)
+  - base: 기준 로짓 파일의 크기가 조각 수와 어휘 크기로 계산한 값과 다름 (도구는 쓰기 실패를 검사하지 않는다)
 """
 import csv
 import hashlib
@@ -17,8 +20,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+N_STATS = 34                # perplexity.cpp 의 통계 출력 줄 수: 퍼플렉시티 6, KL 발산 12, 토큰 확률 16
+TOOL_ERRORS = ("inconsistent vocabulary", "has been computed with", "failed to read", "Unexpected negative standard deviation")
 REQUIRED = ("Mean PPL(Q)", "Mean PPL(base)", "Mean PPL(Q)/PPL(base)", "Mean KLD", "Same top p")
-LINE = re.compile(r"^(?P<name>[^:]+?)\s*:\s+(?P<val>-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)\s*(?P<pct>%?)\s*(?:±\s*(?P<err>\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)\s*%?)?\s*$")
+LINE = re.compile(r"^(?P<name>[^:]+?)\s*:\s+(?P<val>-?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)\s*(?P<pct>%?)\s*(?:±\s*(?P<err>\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)\s*(?P<errpct>%?))?\s*$")
 
 
 def sha_text():
@@ -30,6 +35,10 @@ def main():
     mode, name, model, log, mem, secs, base_file, out = sys.argv[1:9]
     text = Path(log).read_text(errors="replace")
     lines = text.splitlines()
+    errs = [l for l in lines if re.match(r"^[\d.]+ E ", l) or any(e in l for e in TOOL_ERRORS)]
+    if errs:
+        print(f"도구가 오류를 찍음 ({log}): " + " | ".join(e[:160] for e in errs[:5]), file=sys.stderr)
+        sys.exit(3)
     rec = {"name": name, "mode": mode, "model_first_piece": model,
            "command": next((l[2:] for l in lines[1:2] if l.startswith("# ")), ""),
            "text_file": "data/ppl/wikitext-2-raw/wiki.test.raw", "text_sha256": sha_text(),
@@ -55,21 +64,43 @@ def main():
             sys.exit(3)
         rec["ppl"] = {"value": float(f.group(1)), "uncertainty": float(f.group(2))}
         rec["base_logits_file"] = base_file
-        rec["base_logits_bytes"] = Path(base_file).stat().st_size
+        size = Path(base_file).stat().st_size
+        with open(base_file, "rb") as bf:
+            head = bf.read(20)
+        n_ctx_f, n_vocab, n_chunk_f = (int.from_bytes(head[i:i + 4], "little") for i in (8, 12, 16))
+        nv = 2 * ((n_vocab + 1) // 2) + 4
+        expect = 20 + n_chunk_f * n_ctx_f * 4 + n_chunk_f * (n_ctx_f - 1 - n_ctx_f // 2) * nv * 2
+        if size != expect or n_chunk_f != rec["chunks"] or n_ctx_f != rec["n_ctx"]:
+            print(f"기준 로짓 파일이 온전하지 않음: 크기 {size} (기대 {expect}), 조각 {n_chunk_f} (로그 {rec['chunks']}), n_ctx {n_ctx_f}", file=sys.stderr)
+            sys.exit(3)
+        rec["base_logits_bytes"] = size
+        rec["base_logits_header"] = {"n_ctx": n_ctx_f, "n_vocab": n_vocab, "n_chunk": n_chunk_f}
     else:
         stats, section = {}, None
         for l in lines:
-            s = re.match(r"^=+ (.+?) =+$", l.strip())
-            if s:
-                section = s.group(1)
+            t = l.strip()
+            sm = re.match(r"^=+ (.+?) =+$", t)
+            if sm:
+                section = sm.group(1)
                 continue
             if section is None:
                 continue
-            g = LINE.match(l.strip())
-            if g:
-                key = re.sub(r"\s+", " ", g.group("name").strip())
-                stats[key] = {"value": float(g.group("val")), "uncertainty": float(g.group("err")) if g.group("err") else None,
-                              "percent": "%" in l, "section": section, "raw": l.strip()}
+            if not t:                       # 절은 빈 줄에서 끝난다
+                section = None
+                continue
+            g = LINE.match(t)
+            if not g:
+                print(f"통계 절 '{section}' 안에 해석하지 못한 줄: {t!r} ({log})", file=sys.stderr)
+                sys.exit(3)
+            key = re.sub(r"\s+", " ", g.group("name").strip())
+            if key in stats:
+                print(f"같은 통계 이름이 두 번 나옴: {key} ({log})", file=sys.stderr)
+                sys.exit(3)
+            stats[key] = {"value": float(g.group("val")), "uncertainty": float(g.group("err")) if g.group("err") else None,
+                          "percent": bool(g.group("pct") or g.group("errpct")), "section": section, "raw": t}
+        if len(stats) != N_STATS:
+            print(f"통계 줄이 {len(stats)}줄 (기대 {N_STATS}줄): {log}", file=sys.stderr)
+            sys.exit(3)
         missing = [k for k in REQUIRED if k not in stats]
         if missing:
             print(f"통계 줄 없음 {missing}: {log}", file=sys.stderr)

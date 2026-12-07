@@ -41,14 +41,16 @@ run_one() {   # run_one base|quant <이름> <모델>
     [ -e "$BASE_FILE" ] && { say "기준 로짓이 이미 있음: $BASE_FILE → 중단"; return 1; }
   else
     [ -f "$BASE_FILE" ] || { say "기준 로짓 없음: $BASE_FILE (먼저 base 를 실행)"; return 1; }
+    [ -f "$OUT/BF16${TAG}.json" ] || [ -n "$TAG" ] || { say "기준 결과 없음: $OUT/BF16.json (기준 로짓이 검사를 통과하지 못했음)"; return 1; }
   fi
   mkdir -p "$OUT" "$BASE_DIR" logs/run
   local args=(-m "$model" -f "$TEXT" -ngl 999 -fa on -ot per_layer_token_embd=CPU -c "$CTX" -b "$BATCH" --seed "$SEED")
   [ -n "$CHUNKS" ] && args+=(--chunks "$CHUNKS")
   if [ "$mode" = base ]; then args+=(--kl-divergence-base "$BASE_FILE"); else args+=(--kl-divergence-base "$BASE_FILE" --kl-divergence); fi
   say "== 퍼플렉시티 $mode: $name"
+  [ -e "$log" ] && mv "$log" "$log.$(date +%Y%m%d_%H%M%S).prev"      # 앞 실패의 로그를 지우지 않는다
   { echo "# $(date '+%F %T') $name ($mode)"; echo "# $BIN ${args[*]}"; } > "$log"
-  local mem="logs/ppl_mem_${name}.csv" temp="logs/ppl_temp_${name}.csv" t0; t0=$(date +%s)
+  local mem="logs/ppl_mem_${name}.csv" t0; t0=$(date +%s)
   rm -f logs/run/overheat
   "$BIN" "${args[@]}" >> "$log" 2>&1 &
   local pid=$!
@@ -71,13 +73,17 @@ run_one() {   # run_one base|quant <이름> <모델>
     [ "$mode" = base ] && [ -e "$BASE_FILE" ] && mv "$BASE_FILE" "$BASE_FILE.failed"
     return 1
   fi
-  .venv/bin/python scripts/76_ppl_parse.py "$mode" "$name" "$model" "$log" "$mem" "$secs" "$BASE_FILE" "$json" || { say "출력 해석 실패: $log"; return 1; }
+  .venv/bin/python scripts/76_ppl_parse.py "$mode" "$name" "$model" "$log" "$mem" "$secs" "$BASE_FILE" "$json" || {
+    say "출력 해석 실패: $log"
+    [ "$mode" = base ] && [ -e "$BASE_FILE" ] && mv "$BASE_FILE" "$BASE_FILE.failed"
+    return 1; }
   say "끝: $name (${secs}초)"
 }
 
 case "${1:-}" in
   base|quant) run_one "$1" "${2:?이름}" "${3:?모델}" ;;
   all)
+    [ -z "${CHUNKS}" ] && [ "$BASE_DIR" = data/ppl ] && [ "$OUT" = results/ppl ] || { say "all 은 CHUNKS/BASE_DIR/OUT 을 바꾼 채로 돌리지 않는다"; exit 2; }
     scripts/90_monitor.sh >/dev/null 2>&1 || true      # Spark 화면에 진행 상황 창
     D=models/Qwen4-35B-A3B-GGUF
     run_one base BF16 "$D/BF16/Qwen4-35B-A3B-BF16-00001-of-00003.gguf" || { say "기준 로짓 저장 실패 → 전체 중단"; exit 1; }
