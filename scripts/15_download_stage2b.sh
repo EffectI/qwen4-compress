@@ -7,6 +7,7 @@
 #   (다르면 그 구성만 두 번째 조각도 받는다).
 #
 # 속도 제한 (사용자 지시): 한국 시간 평일(월~금) 09:00~18:00 에는 --limit-rate 8M, 그 밖과 주말은 제한 없음.
+#   ALWAYS_LIMIT=1 을 주면 시간대와 관계없이 항상 8M 로 제한한다.
 #   curl 한 번에 속도가 고정되므로 다음 전환 시각까지 --max-time 으로 끊고 그 시간대 설정으로 이어받는다.
 # 측정(llama-server / llama-perplexity / q4m_ tmux 세션)이 돌고 가용 메모리가 20GB 아래면 받기를 멈추고 기다린다.
 # 네트워크 오류: 30초 뒤 이어받기. 같은 파일에서 크기가 늘지 않은 실패가 3번 연속이면 STAGE2B_FAIL 로 멈춘다.
@@ -36,6 +37,7 @@ ts() { date '+%F %T'; }
 # ---- 시간대 판단 (인자: epoch 초) ----
 is_limited() {  # 한국 시간 평일 09:00~18:00 이면 0(참)
   local e=$1 dow hm
+  [ "${ALWAYS_LIMIT:-0}" = 1 ] && return 0      # 시간대와 관계없이 항상 제한 (2026-12-07 사용자 요청)
   dow=$(TZ=Asia/Seoul date -d "@$e" +%u)
   hm=$((10#$(TZ=Asia/Seoul date -d "@$e" +%H%M)))
   [ "$dow" -le 5 ] && [ "$hm" -ge 900 ] && [ "$hm" -lt 1800 ]
