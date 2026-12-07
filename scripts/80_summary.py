@@ -25,8 +25,13 @@
 
 --check  58_retention.py 를 임시 폴더로 다시 돌려 results/retention/*.json 과 같은지 확인한다(표는 바꾸지 않는다).
 
-새 구성(가지치기·조합)을 넣을 때는 CONFIGS 에 한 줄을 더한다. 검증을 통과했는데 CONFIGS 에 없는 실행은
-'미분류(참고)'로 표에 넣고 경고를 낸다.
+새 구성(가지치기·조합)을 넣을 때는 CONFIGS 에 한 줄을 더한다. 7장 순서 밖에서 잰 구성은 판정 순서를 None 으로
+적는다(그 계열의 '참고(확증 아님)'으로 들어가고 확증 판정 칸은 '확증 아님(판정 순서 밖)'). 검증을 통과했는데 CONFIGS 에
+없는 실행은 '미분류(참고)'로 표에 넣고 경고를 낸다.
+
+같은 구성을 여러 번 잰 경우(최종 답 재확인, EVAL_CRITERIA.md 2.4): 구성 행은 results/retention/<ID1>+<ID2>.json(문항별
+평균)의 값이고, 그 아래에 실행별 행(행 종류 '구성 개별 실행(참고)', results/retention/<ID>.json)을 덧붙인다. 확증 판정과
+계열 순서의 이어짐은 2.4에 따라 첫 실행의 판정으로 정한다.
 """
 import argparse
 import csv
@@ -53,7 +58,16 @@ CONFIGS = [
     ("UD-Q5_K_XL", "A 양자화", 3, ["quant_UD-Q5_K_XL"]),
     ("UD-Q4_K_XL", "A 양자화", 4, ["quant_UD-Q4_K_XL"]),
     ("UD-Q3_K_XL", "A 양자화", 5, ["quant_UD-Q3_K_XL"]),
-    ("UD-Q2_K_XL", "A 양자화", 6, ["quant_UD-Q2_K_XL"]),
+    # 최종 답 후보라 두 번 쟀다(EVAL_CRITERIA.md 2.4). 첫 실행이 앞에 온다(확증 판정은 첫 실행의 것을 유지).
+    ("UD-Q2_K_XL", "A 양자화", 6, ["quant_UD-Q2_K_XL", "quant_UD-Q2_K_XL_run2"]),
+    # 7장 순서 밖의 공개 양자화본(7장: "이 밖의 양자화본을 나중에 재면 '참고(확증 아님)'로 적는다").
+    # 판정 순서 None = 순서 밖. 표에는 이 목록 순서(파일 크기가 큰 것부터)대로 넣는다.
+    ("UD-IQ2_M", "A 양자화", None, ["quant_UD-IQ2_M"]),
+    ("UD-IQ2_S", "A 양자화", None, ["quant_UD-IQ2_S"]),
+    ("UD-IQ2_XS", "A 양자화", None, ["quant_UD-IQ2_XS"]),
+    ("UD-IQ2_XXS", "A 양자화", None, ["quant_UD-IQ2_XXS"]),
+    ("UD-IQ1_M", "A 양자화", None, ["quant_UD-IQ1_M"]),
+    ("UD-IQ1_S", "A 양자화", None, ["quant_UD-IQ1_S"]),
 ]
 ORDER_TEXT = {"A 양자화": "Q8_0 → UD-Q6_K_XL → UD-Q5_K_XL → UD-Q4_K_XL → UD-Q3_K_XL → UD-Q2_K_XL"}
 
@@ -180,8 +194,10 @@ def failures(rids):
     return empty, nomatch, ", ".join(f"{k} {v}" for k, v in sorted(per.items())) or "없음"
 
 
-def sens_text(s):
-    return f"{s['retention']:.4f} [{s['ci'][0]:.4f}, {s['ci'][1]:.4f}] {s['verdict']}"
+def sens_text(s, with_verdict=True):
+    """확증 판정을 하지 않는 구성(판정 순서 밖 등)은 58_retention.py 의 verdict 를 옮기지 않는다."""
+    t = f"{s['retention']:.4f} [{s['ci'][0]:.4f}, {s['ci'][1]:.4f}]"
+    return f"{t} {s['verdict']}" if with_verdict else t
 
 
 def resource_cols(rec, notes):
@@ -246,45 +262,28 @@ def main():
     if bcmp["verdict"] != "유의한 차이 없음":
         print("경고: 기준선 두 실행이 유의하게 다름. 어느 쪽을 쓸지 고르지 않고 보고할 것", file=sys.stderr)
 
-    # 3. 구성 (계열 순서대로)
+    # 3. 구성 (계열 순서대로. 판정 순서가 없는 구성은 계열 끝에 CONFIGS 의 순서대로)
     fam_state = {}
     cfg_rows = []
     retention_baselines = []
-    configs = list(CONFIGS)
+    configs = [(n, f, o, r, i) for i, (n, f, o, r) in enumerate(CONFIGS)]
     for r in sorted(passed - known - {x for c in CONFIGS for x in c[3]}):
-        configs.append((r, "미분류", None, [r]))
+        configs.append((r, "미분류", None, [r], len(configs)))
         print(f"경고: {r} 는 검증 통과지만 CONFIGS 에 없음. '참고(확증 아님)'로 넣음", file=sys.stderr)
-    for name, fam, order, runs in sorted(configs, key=lambda c: (c[1], c[2] if c[2] is not None else 999)):
-        known.update(runs)
-        notes = []
-        ok_runs = [r for r in runs if r in passed]
-        if fam != "미분류" and fam_state.get(fam) == "끊김":
-            confirm = "참고(확증 아님)"
-        elif fam == "미분류":
-            confirm = "참고(확증 아님)"
-        else:
-            confirm = "확증"
-        if not ok_runs:
-            if fam in ORDER_TEXT:
-                fam_state[fam] = "끊김"          # 순서 중간이 비면 그 뒤는 확증이 아님
-            continue
-        if len(ok_runs) != len(runs):
-            notes.append("검증 통과가 아닌 실행 제외: " + ",".join(sorted(set(runs) - set(ok_runs))))
-        rf = retention_file(ok_runs)
+
+    def load_retention(runs):
+        rf = retention_file(runs)
         if not rf.exists():
-            sys.exit(f"{rf} 없음. 먼저: {PY} scripts/58_retention.py --config {' '.join(ok_runs)} --out {rf.relative_to(ROOT)}")
+            sys.exit(f"{rf} 없음. 먼저: {PY} scripts/58_retention.py --config {' '.join(runs)} --out {rf.relative_to(ROOT)}")
         ret = load_json(rf)
-        if ret["config_runs"] != ok_runs or ret["baseline_runs"] != BASELINE_RUNS or ret.get("limit"):
+        if ret["config_runs"] != runs or ret["baseline_runs"] != BASELINE_RUNS or ret.get("limit"):
             sys.exit(f"{rf}: 실행 ID·기준선·문항 수가 기대와 다름")
         p = ret["primary"]
         retention_baselines.append({b: p["per_benchmark"][b]["baseline"] for b in BENCH} | {"mean": p["baseline_mean"]})
-        recs = [run_json(r) for r in ok_runs]
-        info = header_info(recs[0], a.read_gguf, cache)
-        row = {"구성": name, "행 종류": "구성" if len(ok_runs) == 1 else f"구성({len(ok_runs)}회 문항별 평균)",
-               "실행 ID": "+".join(ok_runs), "계열": fam, "판정 순서": order if order is not None else "순서 밖",
-               "확증 여부": confirm, "비트(이름)": name_bits(name),
-               "전체 전문가 수(원본)": original_experts if original_experts is not None else "측정 안 함"}
-        row |= header_cols(info)
+        return ret
+
+    def score_cols(row, ret, notes, with_verdict=True):
+        p = ret["primary"]
         for b in BENCH:
             v = p["per_benchmark"][b]
             row[BENCH_KO[b]] = f4(v["config"])
@@ -299,32 +298,107 @@ def main():
             notes.append(f"확증 수준이 {p['level']:.4f} (기대 0.9833)")
         row["98.33% 구간 하한"], row["98.33% 구간 상한"] = f4(p["ci"][0]), f4(p["ci"][1])
         row["지시서 기준(점추정>=0.90)"] = "충족" if p["point_criterion_met"] else "미충족"
-        row["확증 판정(98.33%)"] = p["verdict"] if confirm == "확증" else f"{p['verdict']}(참고)"
-        row["민감도: 마지막 일치"] = sens_text(ret["sensitivity_last_match"])
-        row["민감도: 기준선 실패=정답"] = sens_text(ret["sensitivity_baseline_failures_correct"])
-        row["민감도: 굵은 글씨 미제거"] = sens_text(ret["sensitivity_no_strip"])
+        row["민감도: 마지막 일치"] = sens_text(ret["sensitivity_last_match"], with_verdict)
+        row["민감도: 기준선 실패=정답"] = sens_text(ret["sensitivity_baseline_failures_correct"], with_verdict)
+        row["민감도: 굵은 글씨 미제거"] = sens_text(ret["sensitivity_no_strip"], with_verdict)
+
+    for name, fam, order, runs, _ in sorted(configs, key=lambda c: (c[1], c[2] if c[2] is not None else 999, c[4])):
+        known.update(runs)
+        notes = []
+        ok_runs = [r for r in runs if r in passed]
+        if order is None:
+            confirm = "참고(확증 아님)"
+            not_confirmed = "확증 아님(판정 순서 밖)"
+            notes.append("EVAL_CRITERIA.md 7장의 판정 순서 밖이라 확증 판정을 하지 않음. 98.33% 구간은 참고값이고, "
+                         "58_retention.py 출력의 verdict 는 판정 순서를 모르고 낸 값이라 옮기지 않음")
+        elif fam_state.get(fam) == "끊김":
+            confirm = "참고(확증 아님)"
+            not_confirmed = "확증 아님(순서가 끊긴 뒤)"
+            notes.append("계열의 판정 순서가 앞에서 끊겨 확증 판정을 하지 않음. 98.33% 구간은 참고값")
+        else:
+            confirm = "확증"
+            not_confirmed = None
+        if not ok_runs:
+            if fam in ORDER_TEXT and order is not None:
+                fam_state[fam] = "끊김"          # 순서 중간이 비면 그 뒤는 확증이 아님
+            continue
+        if len(ok_runs) != len(runs):
+            notes.append("검증 통과가 아닌 실행 제외: " + ",".join(sorted(set(runs) - set(ok_runs))))
+        ret = load_retention(ok_runs)
+        p = ret["primary"]
+        # 확증 판정: EVAL_CRITERIA.md 2.4 "확증 판정 자체는 순서(2.5) 안에서 처음 잰 실행으로 내린 것을 유지"
+        first_ret = load_retention(ok_runs[:1]) if len(ok_runs) > 1 else ret
+        first_verdict = first_ret["primary"]["verdict"]
+        recs = [run_json(r) for r in ok_runs]
+        info = header_info(recs[0], a.read_gguf, cache)
+        row = {"구성": name, "행 종류": "구성" if len(ok_runs) == 1 else f"구성({len(ok_runs)}회 문항별 평균)",
+               "실행 ID": "+".join(ok_runs), "계열": fam, "판정 순서": order if order is not None else "순서 밖",
+               "확증 여부": confirm, "비트(이름)": name_bits(name),
+               "전체 전문가 수(원본)": original_experts if original_experts is not None else "측정 안 함"}
+        row |= header_cols(info)
+        score_cols(row, ret, notes, not not_confirmed)
+        if not_confirmed:
+            row["확증 판정(98.33%)"] = not_confirmed
+        elif len(ok_runs) == 1:
+            row["확증 판정(98.33%)"] = p["verdict"]
+        else:
+            row["확증 판정(98.33%)"] = (p["verdict"] if p["verdict"] == first_verdict else
+                                       f"{first_verdict}(첫 실행, 확증) / 두 실행 평균 {p['verdict']}")
+            notes.append(f"점수·유지율·구간은 {len(ok_runs)}회의 문항별 평균. 확증 판정은 EVAL_CRITERIA.md 2.4에 따라 "
+                         f"첫 실행 {ok_runs[0]}의 판정({first_verdict})을 유지하고, 두 실행 평균의 판정({p['verdict']})을 함께 적음")
         e, nm, per = failures(ok_runs)
         row["빈 응답 수"], row["추출 실패 수"], row["실패 문항(벤치마크별)"] = e, nm, per
         res = [resource_cols(rc, notes) for rc in recs]
         if len(res) == 1:
             row |= res[0]
         else:
+            row["실패 문항(벤치마크별)"] = per + f" ({len(ok_runs)}회 합)"
             row |= {k: max(x[k] for x in res) for k in ("최대 시스템 사용 메모리(MiB)", "서버 프로세스 RSS 최대(MiB)",
-                                                         "최고 GPU 온도(°C)", "출력 상한 도달 수", "기동 전 시스템 사용(MiB)")}
+                                                         "최고 GPU 온도(°C)")}
+            row["출력 상한 도달 수"] = sum(x["출력 상한 도달 수"] for x in res)
             row["최소 가용 메모리(MiB)"] = min(x["최소 가용 메모리(MiB)"] for x in res)
             row["파일 크기(바이트)"] = res[0]["파일 크기(바이트)"]
             row["장비 구성"] = "/".join(sorted({x["장비 구성"] for x in res}))
             row["모델 해시 공개값 일치"] = "/".join(x["모델 해시 공개값 일치"] for x in res)
-            row["tok/s(슬롯당)"] = " / ".join(str(x["tok/s(슬롯당)"]) for x in res)
-            row["lm-eval 소요(초)"] = " / ".join(str(x["lm-eval 소요(초)"]) for x in res)
+            for k in ("기동 전 시스템 사용(MiB)", "tok/s(슬롯당)", "lm-eval 소요(초)"):
+                row[k] = " / ".join(str(x[k]) for x in res)
             row["두 실행 대조"] = compare_text(compare_runs(ok_runs[0], ok_runs[1])) if len(ok_runs) == 2 else ""
-            notes.append("메모리·온도는 실행들의 최댓값, tok/s·소요는 실행별 값")
+            notes.append("메모리·온도는 실행들의 최댓값, tok/s·소요·기동 전 사용은 실행별 값, "
+                         "빈 응답·추출 실패·출력 상한 도달은 실행들의 합")
         if len(ok_runs) == 1:
             row["두 실행 대조"] = "1회 측정"
         row["검증 기록"] = "; ".join(status[r][1] for r in ok_runs)
         row["비고"] = "; ".join(notes)
         cfg_rows.append(row)
-        if fam in ORDER_TEXT and confirm == "확증" and p["verdict"] != "합격":
+        # 여러 번 잰 구성: 기준선처럼 개별 실행 행을 참고로 덧붙인다
+        if len(ok_runs) > 1:
+            for i, (rid, rc, rs) in enumerate(zip(ok_runs, recs, res)):
+                rret = first_ret if i == 0 else load_retention([rid])
+                inotes = []
+                irow = {"구성": name, "행 종류": "구성 개별 실행(참고)", "실행 ID": rid, "계열": fam,
+                        "판정 순서": order if order is not None else "순서 밖",
+                        "확증 여부": confirm if i == 0 else "참고(확증 아님)", "비트(이름)": name_bits(name),
+                        "전체 전문가 수(원본)": original_experts if original_experts is not None else "측정 안 함"}
+                irow |= header_cols(info)
+                score_cols(irow, rret, inotes, not not_confirmed)
+                rv = rret["primary"]["verdict"]
+                if not_confirmed:
+                    irow["확증 판정(98.33%)"] = not_confirmed
+                elif i == 0:
+                    irow["확증 판정(98.33%)"] = rv
+                    inotes.append("판정 순서 안에서 처음 잰 실행. 이 구성의 확증 판정은 이 실행의 것(EVAL_CRITERIA.md 2.4)")
+                else:
+                    irow["확증 판정(98.33%)"] = f"{rv}(재측정, 참고)"
+                    inotes.append("최종 답 재확인용 재측정(EVAL_CRITERIA.md 2.4). 판정은 첫 실행의 것을 유지하고, "
+                                  "재측정에서 하한이 0.90 아래로 내려가면 그 사실을 적는다")
+                e1, nm1, per1 = failures([rid])
+                irow["빈 응답 수"], irow["추출 실패 수"], irow["실패 문항(벤치마크별)"] = e1, nm1, per1
+                irow |= rs
+                irow["두 실행 대조"] = "구성 평균 행 참고"
+                irow["검증 기록"] = status[rid][1]
+                irow["비고"] = "; ".join(inotes)
+                cfg_rows.append(irow)
+        if fam in ORDER_TEXT and confirm == "확증" and first_verdict != "합격":
             fam_state[fam] = "끊김"
 
     # 4. 기준선 행 (두 실행 평균 + 개별 실행). 평균 점수는 58_retention.py 출력의 기준선 값
@@ -406,7 +480,7 @@ def main():
     print("\n표에 넣지 않은 실행:")
     for r, v in excluded:
         print(f"  {r}: {v}" + ("  (예비 시험, 표 대상 아님)" if r.startswith("pilot_") else ""))
-    cands = [r for r in cfg_rows]
+    cands = [r for r in cfg_rows if "개별 실행" not in r["행 종류"]]   # 최종 답은 구성 행(여러 번 잰 구성은 평균 행)으로 고른다
     met = [r for r in cands if r["지시서 기준(점추정>=0.90)"] == "충족"]
     conf = [r for r in cands if r["확증 여부"] == "확증" and r["확증 판정(98.33%)"] == "합격"]
     key = lambda r: int(r["최대 시스템 사용 메모리(MiB)"])
@@ -425,7 +499,7 @@ def main():
     # 7. 재현 확인
     if a.check:
         with tempfile.TemporaryDirectory() as td:
-            for row in cands:
+            for row in cfg_rows:
                 runs = row["실행 ID"].split("+")
                 out = Path(td) / "r.json"
                 subprocess.run([PY, str(ROOT / "scripts" / "58_retention.py"), "--config", *runs, "--out", str(out)],
