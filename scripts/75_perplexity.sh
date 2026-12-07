@@ -24,12 +24,13 @@ OUT="${OUT:-results/ppl}"
 CHUNKS="${CHUNKS:-}"                             # 비우면 전체
 TAG="${CHUNKS:+_chunks$CHUNKS}"
 BASE_FILE="$BASE_DIR/base_BF16${TAG}.kld"
-CTX=512; BATCH=2048; SEED=1234
+CTX=512; BATCH="${BATCH:-2048}"; SEED=1234       # BATCH 를 바꾸는 것은 대조 측정용 (계산 경로만 바꿔 원본끼리 비교)
+NAME_TAG="${TAG}$([ "$BATCH" = 2048 ] || echo "_b$BATCH")"
 TEMP_LIMIT=90; TEMP_SAMPLES=12
 say() { echo "[$(date '+%F %T')] $*"; }
 
 run_one() {   # run_one base|quant <이름> <모델>
-  local mode="$1" name="$2${TAG}" model="$3"
+  local mode="$1" name="$2${NAME_TAG}" model="$3"
   local log="logs/ppl_${name}.log" json="$OUT/${name}.json"
   [ -x "$BIN" ] || { say "도구 없음: $BIN"; return 1; }
   [ -f "$TEXT" ] || { say "글 없음: $TEXT"; return 1; }
@@ -37,6 +38,7 @@ run_one() {   # run_one base|quant <이름> <모델>
   [ -e "$json" ] && { say "이미 있는 결과: $json → 중단"; return 1; }
   pgrep -f "llama.cpp/build/bin/llama-(server|perplexity)" >/dev/null && { say "서버나 다른 퍼플렉시티 측정이 돌고 있음 → 중단"; return 1; }
   tmux ls -F '#S' 2>/dev/null | grep -q '^q4m_' && { say "측정 세션(q4m_)이 있음 → 중단"; return 1; }
+  [ "$mode" = base ] && [ "$BATCH" != 2048 ] && { say "기준 로짓은 기본 배치(2048)로만 만든다"; return 1; }
   if [ "$mode" = base ]; then
     [ -e "$BASE_FILE" ] && { say "기준 로짓이 이미 있음: $BASE_FILE → 중단"; return 1; }
   else
@@ -83,7 +85,7 @@ run_one() {   # run_one base|quant <이름> <모델>
 case "${1:-}" in
   base|quant) run_one "$1" "${2:?이름}" "${3:?모델}" ;;
   all)
-    [ -z "${CHUNKS}" ] && [ "$BASE_DIR" = data/ppl ] && [ "$OUT" = results/ppl ] || { say "all 은 CHUNKS/BASE_DIR/OUT 을 바꾼 채로 돌리지 않는다"; exit 2; }
+    [ -z "${CHUNKS}" ] && [ "$BATCH" = 2048 ] && [ "$BASE_DIR" = data/ppl ] && [ "$OUT" = results/ppl ] || { say "all 은 CHUNKS/BASE_DIR/OUT 을 바꾼 채로 돌리지 않는다"; exit 2; }
     scripts/90_monitor.sh >/dev/null 2>&1 || true      # Spark 화면에 진행 상황 창
     D=models/Qwen4-35B-A3B-GGUF
     run_one base BF16 "$D/BF16/Qwen4-35B-A3B-BF16-00001-of-00003.gguf" || { say "기준 로짓 저장 실패 → 전체 중단"; exit 1; }
