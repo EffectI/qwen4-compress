@@ -5,6 +5,7 @@
 #
 #   횟수 1 (기본)  실행 ID = <구성 이름>
 #   횟수 2 이상    실행 ID = <구성 이름>_run1, _run2 …  끝나면 scripts/56_compare_runs.py 로 대조
+#   PLE=<N-gram 테이블 파일> 을 주면 40_serve.sh 에 넘겨 --ple 로 지정한다 (조각 파일이 아닌 단일 본체 GGUF 용, 2026-12-16). 그 밖의 서버 인자는 같다.
 #   LIMIT=50 을 주면 벤치마크당 앞 50문항만 (작은 시험). 실행 ID 에 _trial50 처럼 표시해서 쓴다.
 #
 # 고정 설정: 추론 off, 동시 4, 그 밖은 40_serve.sh / 50_run_eval.sh 기본값. 여기서 바꾸지 않는다.
@@ -30,7 +31,7 @@ Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>" && git push -q && say 
 LEDGER=results/ledger.csv
 [ -f "$LEDGER" ] || echo "run_id,started,hypothesis,command,items,mean_score,failed_items,outcome,evidence,decision,decision_reason" > "$LEDGER"
 ledger() {   # ledger <실행 ID> <결과>
-  .venv/bin/python - "$1" "$2" "${NOTE:-}" "scripts/71_measure.sh $CONFIG $MODEL $RUNS${LIMIT:+ (LIMIT=$LIMIT)}" <<'PY' >> "$LEDGER"
+  .venv/bin/python - "$1" "$2" "${NOTE:-}" "scripts/71_measure.sh $CONFIG $MODEL $RUNS${LIMIT:+ (LIMIT=$LIMIT)}${PLE:+ (PLE=$PLE)}" <<'PY' >> "$LEDGER"
 import csv, json, sys, os
 rid, outcome, note, cmd = sys.argv[1:5]
 p = f"results/raw/{rid}/run.json"
@@ -45,6 +46,7 @@ GUARD=""
 cleanup() { scripts/40_serve.sh stop >/dev/null 2>&1; [ -n "$GUARD" ] && kill "$GUARD" 2>/dev/null; GUARD=""; }
 
 [ -f "$MODEL" ] || { say "모델 없음: $MODEL → 중단"; exit 1; }
+[ -z "${PLE:-}" ] || [ -f "$PLE" ] || { say "테이블 없음: $PLE → 중단"; exit 1; }
 say "== 측정 $CONFIG (추론 $THINK, 동시 $NP, 횟수 $RUNS${LIMIT:+, 문항 제한 $LIMIT})"
 IDS=()
 FAIL=0
@@ -53,7 +55,7 @@ for i in $(seq "$RUNS"); do
   [ -e "results/raw/$id" ] && { say "이미 있는 실행 ID: $id → 중단 (새 ID 로 다시 지정)"; FAIL=1; break; }
   say "서버 구동 ($id)"
   scripts/40_serve.sh stop >/dev/null 2>&1
-  if ! THINK="$THINK" NP="$NP" scripts/40_serve.sh start "$id" "$MODEL"; then
+  if ! THINK="$THINK" NP="$NP" scripts/40_serve.sh start "$id" "$MODEL" ${PLE:+"$PLE"}; then
     say "서버 구동 실패 → 중단 (다시 시도하지 않음)"; free -m
     FAIL=1; break
   fi
