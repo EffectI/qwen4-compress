@@ -92,6 +92,14 @@
 - **시험하려면**: 지시서 기본 계획 그대로. 가장 빠른 대리 시험은 이미 공개된 `anik-jha/Qwen4-35B-A3B-16GB-GGUF`(REAP 128개 유지, 12.5GB + IQ4_NL 테이블)를 50문항으로 재는 것이다.
 - **읽은 범위**: 본문 읽음(방법·실험·부록 E, A8), 저장소 README와 `model_util.py` 봄
 - **상태**: 기존 계획
+- **2026-12-16 추가 (q4-research)**: 3단계 1번 가능성 확인은 `research/reap_qwen4_feasibility.md`에 있다(소스 읽기만 함, 실행 안 함). 바뀌거나 새로 확인한 사실:
+  - [확인] REAP main은 2026-04-17 이후 커밋이 없고 `transformers==4.55.0`으로 고정돼 있다. Qwen3.5 MoE 지원 PR #25와 디스크 스트리밍 PR #26은 열린 채 병합되지 않았다.
+  - [확인] 공개 포크 `tmiland/reap`의 브랜치 `qwen4-moe-support`(2026-12-12~14)가 Qwen4 지원을 넣었다. 6개 파일 +247/−65줄이고, `Qwen4MoeForCausalLM`, 묶인 전문가 경로, `--skip_ple`를 담았다. 이 포크로 만든 공개본은 `tmiland/Qwen4-35B-A3B-REAP-GGUF`이며 벤치마크 점수는 없다. 수정 범위 등급은 (b)로 판단했다(추정).
+  - [확인] Qwen4의 전문가는 `nn.ModuleList`가 아니라 묶인 3차원 텐서(`gate_up_proj`, `down_proj`)다. MoE 블록은 router logits 없이 텐서 하나만 돌려준다. MTP 층도 자체 전문가 256개를 갖는다.
+  - [확인] PLE는 0부터 세어 층 1(`model.language_model.layers.1.ple`)에 있다. `ple_layer_ids: [2]`는 1부터 센 번호다. 이 문서 9절 15행의 "3번째 층"은 "2번째 층"이 맞다.
+  - [확인] llama.cpp 변환기는 전문가 수를 `text_config.num_experts`에서 읽고 256을 하드코딩하지 않는다. 모델 전체에 전문가 수 하나만 쓰며 MTP 블록도 같은 수를 쓴다. `--no-mtp`, `--no-ple` 옵션이 있다.
+  - [확인] `anik-jha` 카드(현재 `...-16GB-DFlash-GGUF`)에 코딩 점수가 새로 올라왔다. LiveCodeBench 108/130 vs 114/130, HumanEval+ 146/164 vs 150/164, MBPP+ 278/378 vs 271/378(가지치기 안 한 UD-Q4_K_XL 대비). 스크립트는 여전히 비공개다. 남긴 목록을 다른 비트 양자화본에 쓰는 것에 대한 서술은 카드, provenance, "Half the Experts" 어디에도 없다.
+  - [추정] 메모리: 층 단위 보정도 처음에 모델 전체를 CPU 쪽에 올리는데, 통합 메모리 장비에서는 이것이 메모리를 아끼지 않는다. 층 사이 은닉 상태 캐시도 잔차 스트림 4개 때문에 폭이 8,192다. REAP 논문 설정(1,024표본 × 2,048토큰) 그대로는 121GiB에 들어가지 않을 가능성이 높다.
 
 ---
 
