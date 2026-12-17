@@ -1,0 +1,20 @@
+# 2026-12-17 08:44:52 smoke_REAP128
+# /home/data/qwen4-compression/tools/llama.cpp/build/bin/llama-server -m /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf -ngl 999 -fa on --jinja -c 131072 -np 4 -ot per_layer_token_embd=CPU --reasoning off --seed 1234 --temp 0 --host 127.0.0.1 --port 8090 --metrics --ple /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf
+0.00.352.477 I srv  llama_server: initializing ...
+0.00.352.489 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.354.633 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.357.350 I srv    load_model: loading model '/home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf'
+0.05.092.810 I cmn          init: llama threadpool init, n_threads = 20
+0.05.279.234 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 32768, kv_unified = 'false'
+0.05.287.129 W srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+0.05.287.171 I srv  server_run_i: model loaded
+0.05.287.857 I srv  server_on_li: listening on http://127.0.0.1:8090
+0.45.734.912 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.45.734.975 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.46.289.503 I slot print_timing: id  0 | task 0 | prompt eval time =     423.66 ms /    28 tokens (   15.13 ms per token,    66.09 tokens per second)
+0.46.289.506 I slot print_timing: id  0 | task 0 |        eval time =     130.84 ms /     8 tokens (   18.69 ms per token,    53.50 tokens per second)
+0.46.289.506 I slot print_timing: id  0 | task 0 |       total time =     554.50 ms /    36 tokens
+0.46.289.510 I slot print_timing: id  0 | task 0 |    graphs reused =          7
+0.46.289.510 I slot print_timing: id  0 | task 0 |   graph reallocs =          0    /     0        (same size) / (changed size)
+0.46.289.532 I slot      release: id  0 | task 0 | stop processing: n_tokens = 35, truncated = 0
+0.48.723.591 I srv    operator(): operator(): cleaning up before exit...

@@ -1,0 +1,235 @@
+{
+  "upstream_model": {
+    "repo": "Qwen/Qwen4-35B-A3B",
+    "revision": "849378c8db0d4537b7c6731738147378729d8920",
+    "config": {
+      "num_hidden_layers": 40,
+      "num_experts": 256,
+      "num_experts_per_tok": 8,
+      "hidden_size": 2048,
+      "moe_intermediate_size": 512,
+      "mtp_num_hidden_layers": 1
+    }
+  },
+  "source_ggufs": {
+    "repo": "unsloth/Qwen4-35B-A3B-GGUF",
+    "revision": "85a51187d937d87d799be9a10fa30732ee31432c",
+    "quant": "UD-Q4_K_XL",
+    "files": {
+      "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf": {
+        "bytes": 24719106144,
+        "sha256": "c70ce391c1a6bb464837e52c5c5648292cb48b7ab38fb01b2238ed0676b97cb8",
+        "sha256_matched_hub_lfs_at_download": true
+      },
+      "UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf": {
+        "bytes": 11520258240,
+        "sha256": "419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4",
+        "sha256_matched_hub_lfs_at_download": true
+      },
+      "engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file": {
+        "bytes": 11520258240,
+        "sha256": "da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b",
+        "sha256_matched_hub_lfs_at_download": true
+      }
+    },
+    "model_file_tensor_bytes": {
+      "other": 2763501056,
+      "routed_experts": 21944598528
+    },
+    "architecture": "qwen4exp",
+    "block_count": 41,
+    "expert_count": 256,
+    "expert_used_count": 8
+  },
+  "runtime": {
+    "llama_cpp": "ggml-org/llama.cpp a274a3948fa5c917d54a3f28fe8af74bca513688",
+    "local_patch": null
+  },
+  "calibration": {
+    "conversations": 2047,
+    "sources": {
+      "evol-codealpaca": 717,
+      "tulu-3-general": 614,
+      "swe-smith-trajectories": 358,
+      "hermes-function-calling": 358
+    },
+    "tokens": 3096263,
+    "sequences": 2047,
+    "rendering": "the model's own chat template via llama-server /apply-template",
+    "profiled_on": "unsloth/Qwen4-35B-A3B-GGUF UD-Q4_K_XL"
+  },
+  "selection": {
+    "criterion": "REAP: mean over routed tokens of renormalized router weight x expert-output L2 norm",
+    "keep_ratio": 0.5,
+    "experts_kept": 5120,
+    "experts_total": 10240,
+    "split_half_spearman": {
+      "median": 0.9873068780041196,
+      "min": 0.9629677843900204
+    }
+  },
+  "build": {
+    "file": "Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf",
+    "bytes": 13387799680,
+    "sha256": "5a4bdb64e62db088b5063a0ce897b7fba02bf1f6d414748d02b2215deff25a91",
+    "tensor_bytes": {
+      "other": 2681319936,
+      "routed_experts": 10695475200
+    },
+    "dropped_blocks": [
+      40
+    ],
+    "tensor_verification": {
+      "tensors_checked": 881,
+      "identical": true
+    }
+  },
+  "ngram_table": {
+    "file": "Qwen4-35B-A3B-ngram-table-IQ4_NL.gguf_file",
+    "bytes": 11520258240,
+    "sha256": "da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b",
+    "same_bytes_as": "unsloth/Qwen4-35B-A3B-GGUF@85a51187d937d87d799be9a10fa30732ee31432c:engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file"
+  },
+  "memory": {
+    "this_build": {
+      "q8": {
+        "gguf": "models/gguf/qwen4-35b-a3b/pruned/Qwen4-35B-A3B-REAP50-UD-Q4_K_XL.gguf",
+        "server": "tools/llama.cpp-qwen4/build/bin/llama-server",
+        "mmproj": null,
+        "kv_type": "q8_0",
+        "server_args": [
+          "-lm",
+          "mmap",
+          "-lzm",
+          "on",
+          "--ple",
+          "models/gguf/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file"
+        ],
+        "by_ctx": [
+          {
+            "ctx": 32768,
+            "gpu_self_mib": 13169,
+            "gpu_model_mib": 12484,
+            "gpu_context_mib": 493,
+            "gpu_compute_mib": 191,
+            "host_mib": 11287,
+            "nvidia_smi_process_mib": 13367,
+            "nvidia_smi_process_gib": 13.05
+          },
+          {
+            "ctx": 131072,
+            "gpu_self_mib": 14823,
+            "gpu_model_mib": 12484,
+            "gpu_context_mib": 1768,
+            "gpu_compute_mib": 571,
+            "host_mib": 11313,
+            "nvidia_smi_process_mib": 15021,
+            "nvidia_smi_process_gib": 14.67
+          }
+        ]
+      },
+      "f16": {
+        "gguf": "models/gguf/qwen4-35b-a3b/pruned/Qwen4-35B-A3B-REAP50-UD-Q4_K_XL.gguf",
+        "server": "tools/llama.cpp-qwen4/build/bin/llama-server",
+        "mmproj": null,
+        "kv_type": "f16",
+        "server_args": [
+          "-lm",
+          "mmap",
+          "-lzm",
+          "on",
+          "--ple",
+          "models/gguf/qwen4-35b-a3b/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file"
+        ],
+        "by_ctx": [
+          {
+            "ctx": 32768,
+            "gpu_self_mib": 13511,
+            "gpu_model_mib": 12484,
+            "gpu_context_mib": 863,
+            "gpu_compute_mib": 164,
+            "host_mib": 11287,
+            "nvidia_smi_process_mib": 13709,
+            "nvidia_smi_process_gib": 13.39
+          }
+        ]
+      }
+    },
+    "unpruned_UD-Q4_K_XL": {
+      "q8": {
+        "gguf": "models/gguf/qwen4-35b-a3b/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+        "server": "tools/llama.cpp-qwen4/build/bin/llama-server",
+        "mmproj": null,
+        "kv_type": "q8_0",
+        "server_args": [
+          "-lm",
+          "mmap",
+          "-lzm",
+          "on"
+        ],
+        "by_ctx": [
+          {
+            "ctx": 32768,
+            "gpu_self_mib": 23409,
+            "gpu_model_mib": 22724,
+            "gpu_context_mib": 493,
+            "gpu_compute_mib": 191,
+            "host_mib": 11287,
+            "nvidia_smi_process_mib": 23607,
+            "nvidia_smi_process_gib": 23.05
+          },
+          {
+            "ctx": 131072,
+            "gpu_self_mib": 25063,
+            "gpu_model_mib": 22724,
+            "gpu_context_mib": 1768,
+            "gpu_compute_mib": 571,
+            "host_mib": 11313,
+            "nvidia_smi_process_mib": 25261,
+            "nvidia_smi_process_gib": 24.67
+          }
+        ]
+      },
+      "f16": {
+        "gguf": "models/gguf/qwen4-35b-a3b/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+        "server": "tools/llama.cpp-qwen4/build/bin/llama-server",
+        "mmproj": null,
+        "kv_type": "f16",
+        "server_args": [
+          "-lm",
+          "mmap",
+          "-lzm",
+          "on"
+        ],
+        "by_ctx": [
+          {
+            "ctx": 32768,
+            "gpu_self_mib": 23751,
+            "gpu_model_mib": 22724,
+            "gpu_context_mib": 863,
+            "gpu_compute_mib": 164,
+            "host_mib": 11287,
+            "nvidia_smi_process_mib": 23949,
+            "nvidia_smi_process_gib": 23.39
+          }
+        ]
+      }
+    }
+  },
+  "load_check": {
+    "u": {
+      "rows": 4,
+      "passed": 3,
+      "closed": 4,
+      "peak_used_gib": 54.1,
+      "pass": true
+    },
+    "r50": {
+      "rows": 4,
+      "passed": 4,
+      "closed": 4,
+      "peak_used_gib": 56.2,
+      "pass": true
+    }
+  }
+}

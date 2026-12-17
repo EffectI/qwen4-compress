@@ -88,6 +88,17 @@
   ],
   "n_weights_all_shards": 56376690560
  },
+ "5a4bdb64e62db088b5063a0ce897b7fba02bf1f6d414748d02b2215deff25a91": {
+  "bpw_all_shards": 5.0551,
+  "bpw_first_shard": 5.6559,
+  "expert_count": 128,
+  "expert_used_count": 8,
+  "files": [
+   "models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf",
+   "models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf"
+  ],
+  "n_weights_all_shards": 39401452672
+ },
  "763bd7a23d043d632ed6b98554fd29d9dfd9d2e89634c6bb805ddf1a3a4c954a": {
   "bpw_all_shards": 6.1285,
   "bpw_first_shard": 6.2018,

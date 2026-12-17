@@ -1,0 +1,221 @@
+[2026-12-16 17:26:27] 3단계 대안 받기 시작 (출처 anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF@6a2056d3cc1dee2f8c9c43be7d8b9d5fb217b9f2, unsloth/Qwen4-35B-A3B-GGUF@85a51187d937d87d799be9a10fa30732ee31432c)
+/dev/nvme0n1p2  3.7T  825G  2.7T   24% /
+[2026-12-16 17:26:27] 받을 파일 10개, 남은 바이트 24908160275, 디스크 여유 2942213033984
+[2026-12-16 17:26:27] === anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF/README.md 받기 (10613 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/source/anik-jha_Qwen4-35B-A3B-16GB-DFlash-GGUF/README.md ===
+[2026-12-16 17:26:27] curl 시작: 제한 없음, 이어받기 위치 0
+[2026-12-16 17:26:32] README.md: 크기 일치 (10613), 이름 바꿈. 걸린 시간 5초, 평균 0 MiB/s
+[2026-12-16 17:26:32] DOWNLOADED: README.md
+[2026-12-16 17:26:32] === anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF/MANIFEST.sha256 받기 (844 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/source/anik-jha_Qwen4-35B-A3B-16GB-DFlash-GGUF/MANIFEST.sha256 ===
+[2026-12-16 17:26:32] curl 시작: 제한 없음, 이어받기 위치 0
+[2026-12-16 17:26:37] MANIFEST.sha256: 크기 일치 (844), 이름 바꿈. 걸린 시간 5초, 평균 0 MiB/s
+[2026-12-16 17:26:37] DOWNLOADED: MANIFEST.sha256
+[2026-12-16 17:26:37] === anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF/LICENSE 받기 (11343 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/source/anik-jha_Qwen4-35B-A3B-16GB-DFlash-GGUF/LICENSE ===
+[2026-12-16 17:26:37] curl 시작: 제한 없음, 이어받기 위치 0
+[2026-12-16 17:26:42] LICENSE: 크기 일치 (11343), 이름 바꿈. 걸린 시간 5초, 평균 0 MiB/s
+[2026-12-16 17:26:42] DOWNLOADED: LICENSE
+[2026-12-16 17:26:42] === anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF/eval/provenance.json 받기 (6901 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/source/anik-jha_Qwen4-35B-A3B-16GB-DFlash-GGUF/eval/provenance.json ===
+[2026-12-16 17:26:42] curl 시작: 제한 없음, 이어받기 위치 0
+[2026-12-16 17:26:48] eval/provenance.json: 크기 일치 (6901), 이름 바꿈. 걸린 시간 6초, 평균 0 MiB/s
+[2026-12-16 17:26:48] DOWNLOADED: eval/provenance.json
+[2026-12-16 17:26:48] === anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF/eval/dflash.json 받기 (6380 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/source/anik-jha_Qwen4-35B-A3B-16GB-DFlash-GGUF/eval/dflash.json ===
+[2026-12-16 17:26:48] curl 시작: 제한 없음, 이어받기 위치 0
+[2026-12-16 17:26:53] eval/dflash.json: 크기 일치 (6380), 이름 바꿈. 걸린 시간 5초, 평균 0 MiB/s
+[2026-12-16 17:26:53] DOWNLOADED: eval/dflash.json
+[2026-12-16 17:26:53] === anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF/selections/qwen4-reap50.json 받기 (60904 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/source/anik-jha_Qwen4-35B-A3B-16GB-DFlash-GGUF/selections/qwen4-reap50.json ===
+[2026-12-16 17:26:53] curl 시작: 제한 없음, 이어받기 위치 0
+[2026-12-16 17:26:58] selections/qwen4-reap50.json: 크기 일치 (60904), 이름 바꿈. 걸린 시간 5초, 평균 0 MiB/s
+[2026-12-16 17:26:58] DOWNLOADED: selections/qwen4-reap50.json
+[2026-12-16 17:26:58] === unsloth/Qwen4-35B-A3B-GGUF/engram/README.md 받기 (5020 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/source/unsloth_Qwen4-35B-A3B-GGUF/engram/README.md ===
+[2026-12-16 17:26:58] curl 시작: 제한 없음, 이어받기 위치 0
+[2026-12-16 17:27:03] engram/README.md: 크기 일치 (5020), 이름 바꿈. 걸린 시간 5초, 평균 0 MiB/s
+[2026-12-16 17:27:03] DOWNLOADED: engram/README.md
+[2026-12-16 17:27:03] === unsloth/Qwen4-35B-A3B-GGUF/engram/set_split.py 받기 (350 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/source/unsloth_Qwen4-35B-A3B-GGUF/engram/set_split.py ===
+[2026-12-16 17:27:03] curl 시작: 제한 없음, 이어받기 위치 0
+[2026-12-16 17:27:08] engram/set_split.py: 크기 일치 (350), 이름 바꿈. 걸린 시간 5초, 평균 0 MiB/s
+[2026-12-16 17:27:08] DOWNLOADED: engram/set_split.py
+[2026-12-16 17:27:08] === anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF/Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf 받기 (13387799680 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf ===
+[2026-12-16 17:27:08] curl 시작: 제한 없음, 이어받기 위치 0
+[2026-12-16 17:28:08] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 210055168 / 13387799680 바이트 (1%), 3 MiB/s
+[2026-12-16 17:29:09] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 416624640 / 13387799680 바이트 (3%), 3 MiB/s
+[2026-12-16 17:30:09] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 618250240 / 13387799680 바이트 (4%), 3 MiB/s
+[2026-12-16 17:31:10] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 857223168 / 13387799680 바이트 (6%), 3 MiB/s
+[2026-12-16 17:32:10] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 1068101632 / 13387799680 바이트 (7%), 3 MiB/s
+[2026-12-16 17:33:11] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 1243418624 / 13387799680 바이트 (9%), 2 MiB/s
+[2026-12-16 17:34:11] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 1464012800 / 13387799680 바이트 (10%), 3 MiB/s
+[2026-12-16 17:35:12] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 1601474560 / 13387799680 바이트 (11%), 2 MiB/s
+[2026-12-16 17:36:12] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 1607999488 / 13387799680 바이트 (12%), 0 MiB/s
+[2026-12-16 17:37:13] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 1618575360 / 13387799680 바이트 (12%), 0 MiB/s
+[2026-12-16 17:38:13] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 1721634816 / 13387799680 바이트 (12%), 1 MiB/s
+[2026-12-16 17:39:13] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 1899642880 / 13387799680 바이트 (14%), 2 MiB/s
+[2026-12-16 17:40:14] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 2067415040 / 13387799680 바이트 (15%), 2 MiB/s
+[2026-12-16 17:41:14] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 2243133440 / 13387799680 바이트 (16%), 2 MiB/s
+[2026-12-16 17:42:15] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 2400714752 / 13387799680 바이트 (17%), 2 MiB/s
+[2026-12-16 17:43:15] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 2602516480 / 13387799680 바이트 (19%), 3 MiB/s
+[2026-12-16 17:44:16] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 2835685376 / 13387799680 바이트 (21%), 3 MiB/s
+[2026-12-16 17:45:16] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 3033841664 / 13387799680 바이트 (22%), 3 MiB/s
+[2026-12-16 17:46:17] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 3198976000 / 13387799680 바이트 (23%), 2 MiB/s
+[2026-12-16 17:47:17] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 3395465216 / 13387799680 바이트 (25%), 3 MiB/s
+[2026-12-16 17:48:17] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 3588870144 / 13387799680 바이트 (26%), 3 MiB/s
+[2026-12-16 17:49:18] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 3773546496 / 13387799680 바이트 (28%), 2 MiB/s
+[2026-12-16 17:50:18] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 3969007616 / 13387799680 바이트 (29%), 3 MiB/s
+[2026-12-16 17:51:19] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 4163686400 / 13387799680 바이트 (31%), 3 MiB/s
+[2026-12-16 17:52:19] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 4381806592 / 13387799680 바이트 (32%), 3 MiB/s
+[2026-12-16 17:53:19] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 4592513024 / 13387799680 바이트 (34%), 3 MiB/s
+[2026-12-16 17:54:20] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 4800983040 / 13387799680 바이트 (35%), 3 MiB/s
+[2026-12-16 17:55:20] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 4994273280 / 13387799680 바이트 (37%), 3 MiB/s
+[2026-12-16 17:56:21] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 5190230016 / 13387799680 바이트 (38%), 3 MiB/s
+[2026-12-16 17:57:21] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 5375569920 / 13387799680 바이트 (40%), 2 MiB/s
+[2026-12-16 17:58:22] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 5711470592 / 13387799680 바이트 (42%), 5 MiB/s
+[2026-12-16 17:59:22] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 6310764544 / 13387799680 바이트 (47%), 9 MiB/s
+[2026-12-16 18:00:23] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 6928404480 / 13387799680 바이트 (51%), 9 MiB/s
+[2026-12-16 18:01:23] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 7560364032 / 13387799680 바이트 (56%), 10 MiB/s
+[2026-12-16 18:02:24] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 8190894080 / 13387799680 바이트 (61%), 10 MiB/s
+[2026-12-16 18:03:24] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 8827183104 / 13387799680 바이트 (65%), 10 MiB/s
+[2026-12-16 18:04:25] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 9470648320 / 13387799680 바이트 (70%), 10 MiB/s
+[2026-12-16 18:05:25] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 10151567360 / 13387799680 바이트 (75%), 10 MiB/s
+[2026-12-16 18:06:26] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 10406526976 / 13387799680 바이트 (77%), 4 MiB/s
+[2026-12-16 18:07:26] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 10586648576 / 13387799680 바이트 (79%), 2 MiB/s
+[2026-12-16 18:08:26] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 10770227200 / 13387799680 바이트 (80%), 2 MiB/s
+[2026-12-16 18:09:27] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 10893049856 / 13387799680 바이트 (81%), 1 MiB/s
+[2026-12-16 18:10:27] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 10931896320 / 13387799680 바이트 (81%), 0 MiB/s
+[2026-12-16 18:11:28] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 11141443584 / 13387799680 바이트 (83%), 3 MiB/s
+[2026-12-16 18:12:28] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 11324022784 / 13387799680 바이트 (84%), 2 MiB/s
+[2026-12-16 18:13:29] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 11515207680 / 13387799680 바이트 (86%), 3 MiB/s
+[2026-12-16 18:14:29] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 11732959232 / 13387799680 바이트 (87%), 3 MiB/s
+[2026-12-16 18:15:30] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 12012158976 / 13387799680 바이트 (89%), 4 MiB/s
+[2026-12-16 18:16:30] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 12220592128 / 13387799680 바이트 (91%), 3 MiB/s
+[2026-12-16 18:17:31] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 12407767040 / 13387799680 바이트 (92%), 2 MiB/s
+[2026-12-16 18:18:31] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 12624510976 / 13387799680 바이트 (94%), 3 MiB/s
+[2026-12-16 18:19:32] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 12880097280 / 13387799680 바이트 (96%), 4 MiB/s
+[2026-12-16 18:20:32] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 13174345728 / 13387799680 바이트 (98%), 4 MiB/s
+[2026-12-16 18:21:32] 진행 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 13374230528 / 13387799680 바이트 (99%), 3 MiB/s
+[2026-12-16 18:21:37] Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 크기 일치 (13387799680), 이름 바꿈. 걸린 시간 3269초, 평균 3 MiB/s
+[2026-12-16 18:21:37] DOWNLOADED: Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf
+[2026-12-16 18:21:37] === unsloth/Qwen4-35B-A3B-GGUF/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file 받기 (11520258240 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf ===
+[2026-12-16 18:21:37] curl 시작: 제한 없음, 이어받기 위치 0
+[2026-12-16 18:22:38] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 249630720 / 11520258240 바이트 (2%), 3 MiB/s
+[2026-12-16 18:23:38] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 495980544 / 11520258240 바이트 (4%), 3 MiB/s
+[2026-12-16 18:24:39] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 898899968 / 11520258240 바이트 (7%), 6 MiB/s
+[2026-12-16 18:25:39] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 1384259584 / 11520258240 바이트 (12%), 7 MiB/s
+[2026-12-16 18:26:40] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 1592016896 / 11520258240 바이트 (13%), 3 MiB/s
+[2026-12-16 18:27:40] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 1780133888 / 11520258240 바이트 (15%), 2 MiB/s
+[2026-12-16 18:28:40] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 1975672832 / 11520258240 바이트 (17%), 3 MiB/s
+[2026-12-16 18:29:41] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 2166165504 / 11520258240 바이트 (18%), 3 MiB/s
+[2026-12-16 18:30:41] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 2327027712 / 11520258240 바이트 (20%), 2 MiB/s
+[2026-12-16 18:31:42] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 2439208960 / 11520258240 바이트 (21%), 1 MiB/s
+[2026-12-16 18:32:42] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 2534232064 / 11520258240 바이트 (21%), 1 MiB/s
+[2026-12-16 18:33:43] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 2694758400 / 11520258240 바이트 (23%), 2 MiB/s
+[2026-12-16 18:34:43] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 2878709760 / 11520258240 바이트 (24%), 2 MiB/s
+[2026-12-16 18:35:43] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 3075305472 / 11520258240 바이트 (26%), 3 MiB/s
+[2026-12-16 18:36:44] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 3243491328 / 11520258240 바이트 (28%), 2 MiB/s
+[2026-12-16 18:37:44] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 3409543168 / 11520258240 바이트 (29%), 2 MiB/s
+[2026-12-16 18:38:45] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 3597660160 / 11520258240 바이트 (31%), 2 MiB/s
+[2026-12-16 18:39:45] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 3776962560 / 11520258240 바이트 (32%), 2 MiB/s
+[2026-12-16 18:40:46] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 3951222784 / 11520258240 바이트 (34%), 2 MiB/s
+[2026-12-16 18:41:46] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 4115456000 / 11520258240 바이트 (35%), 2 MiB/s
+[2026-12-16 18:42:46] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 4278722560 / 11520258240 바이트 (37%), 2 MiB/s
+[2026-12-16 18:43:47] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 4471312384 / 11520258240 바이트 (38%), 3 MiB/s
+[2026-12-16 18:44:47] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 4693581824 / 11520258240 바이트 (40%), 3 MiB/s
+[2026-12-16 18:45:48] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 4878635008 / 11520258240 바이트 (42%), 2 MiB/s
+[2026-12-16 18:46:48] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 5058920448 / 11520258240 바이트 (43%), 2 MiB/s
+[2026-12-16 18:47:48] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 5236744192 / 11520258240 바이트 (45%), 2 MiB/s
+[2026-12-16 18:48:49] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 5430140928 / 11520258240 바이트 (47%), 3 MiB/s
+[2026-12-16 18:49:49] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 5651935232 / 11520258240 바이트 (49%), 3 MiB/s
+[2026-12-16 18:50:50] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 5827993600 / 11520258240 바이트 (50%), 2 MiB/s
+[2026-12-16 18:51:50] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 5894631424 / 11520258240 바이트 (51%), 1 MiB/s
+[2026-12-16 18:52:51] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 5899792384 / 11520258240 바이트 (51%), 0 MiB/s
+[2026-12-16 18:53:51] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 5905797120 / 11520258240 바이트 (51%), 0 MiB/s
+[2026-12-16 18:54:51] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 5917556736 / 11520258240 바이트 (51%), 0 MiB/s
+[2026-12-16 18:55:52] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 5991002112 / 11520258240 바이트 (52%), 1 MiB/s
+[2026-12-16 18:56:52] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 6236246016 / 11520258240 바이트 (54%), 3 MiB/s
+[2026-12-16 18:57:53] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 6424354816 / 11520258240 바이트 (55%), 2 MiB/s
+[2026-12-16 18:58:53] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 6610718720 / 11520258240 바이트 (57%), 2 MiB/s
+[2026-12-16 18:59:54] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 6809276416 / 11520258240 바이트 (59%), 3 MiB/s
+[2026-12-16 19:00:54] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 7018016768 / 11520258240 바이트 (60%), 3 MiB/s
+[2026-12-16 19:01:54] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 7195418624 / 11520258240 바이트 (62%), 2 MiB/s
+[2026-12-16 19:02:55] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 7372550144 / 11520258240 바이트 (63%), 2 MiB/s
+[2026-12-16 19:03:55] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 7534395392 / 11520258240 바이트 (65%), 2 MiB/s
+[2026-12-16 19:04:56] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 7682162688 / 11520258240 바이트 (66%), 2 MiB/s
+[2026-12-16 19:05:56] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 7873122304 / 11520258240 바이트 (68%), 3 MiB/s
+[2026-12-16 19:06:56] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 8044220416 / 11520258240 바이트 (69%), 2 MiB/s
+[2026-12-16 19:07:57] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 8171528192 / 11520258240 바이트 (70%), 2 MiB/s
+[2026-12-16 19:08:57] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 8299040768 / 11520258240 바이트 (72%), 2 MiB/s
+[2026-12-16 19:09:58] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 8424632320 / 11520258240 바이트 (73%), 1 MiB/s
+[2026-12-16 19:10:58] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 8595972096 / 11520258240 바이트 (74%), 2 MiB/s
+[2026-12-16 19:11:59] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 8759918592 / 11520258240 바이트 (76%), 2 MiB/s
+[2026-12-16 19:12:59] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 8919859200 / 11520258240 바이트 (77%), 2 MiB/s
+[2026-12-16 19:14:00] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9092435968 / 11520258240 바이트 (78%), 2 MiB/s
+[2026-12-16 19:15:00] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9239797760 / 11520258240 바이트 (80%), 2 MiB/s
+[2026-12-16 19:16:00] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9435611136 / 11520258240 바이트 (81%), 3 MiB/s
+[2026-12-16 19:17:01] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9622491136 / 11520258240 바이트 (83%), 2 MiB/s
+[2026-12-16 19:18:01] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9757908992 / 11520258240 바이트 (84%), 2 MiB/s
+[2026-12-16 19:19:02] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9806049280 / 11520258240 바이트 (85%), 0 MiB/s
+[2026-12-16 19:20:02] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9814425600 / 11520258240 바이트 (85%), 0 MiB/s
+[2026-12-16 19:21:02] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9826365440 / 11520258240 바이트 (85%), 0 MiB/s
+[2026-12-16 19:22:03] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9853079552 / 11520258240 바이트 (85%), 0 MiB/s
+[2026-12-16 19:23:03] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9862045696 / 11520258240 바이트 (85%), 0 MiB/s
+[2026-12-16 19:24:04] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9871269888 / 11520258240 바이트 (85%), 0 MiB/s
+[2026-12-16 19:25:04] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9880039424 / 11520258240 바이트 (85%), 0 MiB/s
+[2026-12-16 19:26:05] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9888837632 / 11520258240 바이트 (85%), 0 MiB/s
+[2026-12-16 19:27:05] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9900453888 / 11520258240 바이트 (85%), 0 MiB/s
+[2026-12-16 19:28:05] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9907412992 / 11520258240 바이트 (85%), 0 MiB/s
+[2026-12-16 19:29:06] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9914949632 / 11520258240 바이트 (86%), 0 MiB/s
+[2026-12-16 19:30:06] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9931522048 / 11520258240 바이트 (86%), 0 MiB/s
+[2026-12-16 19:31:07] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9940516864 / 11520258240 바이트 (86%), 0 MiB/s
+[2026-12-16 19:32:07] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9960980480 / 11520258240 바이트 (86%), 0 MiB/s
+[2026-12-16 19:33:07] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 9979092992 / 11520258240 바이트 (86%), 0 MiB/s
+[2026-12-16 19:34:08] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 10055303168 / 11520258240 바이트 (87%), 1 MiB/s
+[2026-12-16 19:35:08] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 10211135488 / 11520258240 바이트 (88%), 2 MiB/s
+[2026-12-16 19:36:09] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 10286202880 / 11520258240 바이트 (89%), 1 MiB/s
+[2026-12-16 19:37:09] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 10298032128 / 11520258240 바이트 (89%), 0 MiB/s
+[2026-12-16 19:38:09] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 10308182016 / 11520258240 바이트 (89%), 0 MiB/s
+[2026-12-16 19:39:10] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 10355089408 / 11520258240 바이트 (89%), 0 MiB/s
+[2026-12-16 19:40:10] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 10447659008 / 11520258240 바이트 (90%), 1 MiB/s
+[2026-12-16 19:41:11] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 10486173696 / 11520258240 바이트 (91%), 0 MiB/s
+[2026-12-16 19:42:11] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 10510376960 / 11520258240 바이트 (91%), 0 MiB/s
+[2026-12-16 19:43:12] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 10579329024 / 11520258240 바이트 (91%), 1 MiB/s
+curl: (92) HTTP/2 stream 1 was not closed cleanly: CANCEL (err 8)
+[2026-12-16 19:44:07] curl 실패 rc=92 (10728610364 바이트, 진전 없는 연속 실패 0/3)
+[2026-12-16 19:44:37] curl 시작: 제한 없음, 이어받기 위치 10728610364
+curl: (22) The requested URL returned error: 502
+[2026-12-16 19:44:47] curl 실패 rc=22 (10728610364 바이트, 진전 없는 연속 실패 1/3)
+[2026-12-16 19:45:17] curl 시작: 제한 없음, 이어받기 위치 10728610364
+curl: (22) The requested URL returned error: 502
+[2026-12-16 19:45:22] curl 실패 rc=22 (10728610364 바이트, 진전 없는 연속 실패 2/3)
+[2026-12-16 19:45:52] curl 시작: 제한 없음, 이어받기 위치 10728610364
+curl: (22) The requested URL returned error: 502
+[2026-12-16 19:45:57] curl 실패 rc=22 (10728610364 바이트, 진전 없는 연속 실패 3/3)
+[2026-12-16 19:45:57] STAGE3_FAIL: engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file 받기 실패 (위 curl 오류 줄)
+[2026-12-17 08:42:06] 3단계 대안 받기 시작 (출처 anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF@6a2056d3cc1dee2f8c9c43be7d8b9d5fb217b9f2, unsloth/Qwen4-35B-A3B-GGUF@85a51187d937d87d799be9a10fa30732ee31432c)
+/dev/nvme0n1p2  3.7T  847G  2.7T   24% /
+[2026-12-17 08:42:06] 받을 파일 10개, 남은 바이트 791647876, 디스크 여유 2918062956544
+[2026-12-17 08:42:06] README.md: 이미 받음
+[2026-12-17 08:42:06] DOWNLOADED: README.md
+[2026-12-17 08:42:06] MANIFEST.sha256: 이미 받음
+[2026-12-17 08:42:06] DOWNLOADED: MANIFEST.sha256
+[2026-12-17 08:42:06] LICENSE: 이미 받음
+[2026-12-17 08:42:06] DOWNLOADED: LICENSE
+[2026-12-17 08:42:06] eval/provenance.json: 이미 받음
+[2026-12-17 08:42:06] DOWNLOADED: eval/provenance.json
+[2026-12-17 08:42:06] eval/dflash.json: 이미 받음
+[2026-12-17 08:42:06] DOWNLOADED: eval/dflash.json
+[2026-12-17 08:42:06] selections/qwen4-reap50.json: 이미 받음
+[2026-12-17 08:42:06] DOWNLOADED: selections/qwen4-reap50.json
+[2026-12-17 08:42:06] engram/README.md: 이미 받음
+[2026-12-17 08:42:06] DOWNLOADED: engram/README.md
+[2026-12-17 08:42:06] engram/set_split.py: 이미 받음
+[2026-12-17 08:42:06] DOWNLOADED: engram/set_split.py
+[2026-12-17 08:42:06] Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf: 이미 받음
+[2026-12-17 08:42:06] DOWNLOADED: Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf
+[2026-12-17 08:42:06] === unsloth/Qwen4-35B-A3B-GGUF/engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file 받기 (11520258240 바이트) → /home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf ===
+[2026-12-17 08:42:06] curl 시작: 제한 없음, 이어받기 위치 10728610364
+[2026-12-17 08:43:06] 진행 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 11395385916 / 11520258240 바이트 (98%), 10 MiB/s
+[2026-12-17 08:43:21] engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file: 크기 일치 (11520258240), 이름 바꿈. 걸린 시간 75초, 평균 10 MiB/s
+[2026-12-17 08:43:21] DOWNLOADED: engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file
+[2026-12-17 08:43:21] ALL_DOWNLOADED
+[2026-12-17 08:43:21] 작은 파일 복사: /home/data/qwen4-compression/research/sources/anik-jha_REAP128
+[2026-12-17 08:43:51] === 해시 계산 ===
+pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf	13387799680	5a4bdb64e62db088b5063a0ce897b7fba02bf1f6d414748d02b2215deff25a91	yes	(공개 목록의 Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf 와 대조)
+pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf	11520258240	da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b	yes	(공개 목록의 engram/Qwen4-35B-A3B-engram-IQ4_NL.gguf_file 와 대조)
+[2026-12-17 08:44:04] HASH_OK: REAP128_UD-Q4_K_XL
+[2026-12-17 08:44:04] STAGE3_DONE: 받기와 해시 대조 모두 끝남 (공개값과 일치)

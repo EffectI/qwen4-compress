@@ -1,0 +1,13 @@
+# repo=anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF commit=6a2056d3cc1dee2f8c9c43be7d8b9d5fb217b9f2 lastModified=2026-12-13T23:50:21.000Z
+size_GB	size_bytes	sha256	file
+0.00	1751		.gitattributes
+0.00	11343		LICENSE
+0.00	11539		LICENSE-DFlash2-helper
+0.00	844		MANIFEST.sha256
+13.39	13387799680	5a4bdb64e62db088b5063a0ce897b7fba02bf1f6d414748d02b2215deff25a91	Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf
+0.80	801484960	25dd9aaee54d4120e9d1e78792ad9c93ff10325068c48fe3b593f49646bb5b9f	Qwen4-35B-A3B-DFlash2-helper-BF16.gguf
+11.52	11520258240	da740466adc6ca45106b7bb1612a6f47be3c0079364be382c299aa001287ba2b	Qwen4-35B-A3B-ngram-table-IQ4_NL.gguf_file
+0.00	10613		README.md
+0.00	6380		eval/dflash.json
+0.00	6901		eval/provenance.json
+0.00	60904		selections/qwen4-reap50.json

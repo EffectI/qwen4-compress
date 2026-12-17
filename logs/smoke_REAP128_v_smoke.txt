@@ -1,0 +1,22 @@
+# 2026-12-17 08:46:06 smoke_REAP128_v LOG_VERBOSITY=5
+## 기동 전 free -m
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608        5814       72342           2       47577      118794
+로딩 대기.. 준비됨
+로그: /home/data/qwen4-compression/logs/server_smoke_REAP128_v_20261217_084606.log
+## 기동 뒤 free -m
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608       34229       43901         377       47979       90378
+## 서버 RSS
+VmHWM:	12139188 kB
+VmRSS:	12139188 kB
+## GPU 프로세스 메모리
+3139838, 16335 MiB
+## /props
+{'model_path': '/home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf', 'total_slots': 4, 'build_info': 'b13004-a105b1924'}
+## 요청
+{"choices":[{"finish_reason":"stop","index":0,"message":{"role":"assistant","content":"2 + 3 = 5"}}],"created":1797497182,"model":"/home/data/qwen4-compression/models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf","system_fingerprint":"b13004-a105b1924","object":"chat.completion","usage":{"completion_tokens":8,"prompt_tokens":28,"total_tokens":36,"prompt_tokens_details":{"cached_tokens":0}},"id":"chatcmpl-Loqupc0QBTUWeoDrZ8mjHUbTtJ4szTD2","timings":{"cache_n":0,"prompt_n":28,"prompt_ms":297.773,"prompt_per_token_ms":10.63475,"prompt_per_second":94.03135945837936,"predicted_n":8,"predicted_ms":128.376,"predicted_per_token_ms":18.339428571428574,"predicted_per_second":54.52732597993394}}
+## 요청 뒤 free -m
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608       34650       43480         377       47979       89957
+VmRSS:	12548784 kB
