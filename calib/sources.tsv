@@ -1,0 +1,2 @@
+repo	revision	path	local_path	bytes	sha256	sha256_published	match	license	downloaded_at
+HuggingFaceFW/fineweb-2	af9c13333eb981300149d5ca60a8e9d659b276b9	data/kor_Hang/test/000_00000.parquet	calib/data/fineweb2_kor_Hang_test/000_00000.parquet	54028075	65097577414fce64b8aa722d1e223bd80961ad16f8c9f1a1941ce7d47af548a2	65097577414fce64b8aa722d1e223bd80961ad16f8c9f1a1941ce7d47af548a2	yes	odc-by	2026-12-17T16:26:28Z

@@ -1,0 +1,23 @@
+{
+ "drop": {
+  "overlap": 0,
+  "short": 774,
+  "low_hangul": 97
+ },
+ "stats": {
+  "calib": {
+   "path": "calib/data/ko_web_calib.txt",
+   "docs": 26250,
+   "chars": 44235234,
+   "bytes": 101719673,
+   "sha256": "19d3abc4582c2c3d1fa453ed325a04b94c2e2df784f94570a218619958768be2"
+  },
+  "heldout": {
+   "path": "calib/data/ko_web_heldout.txt",
+   "docs": 2953,
+   "chars": 4831088,
+   "bytes": 11086166,
+   "sha256": "ae0516316100ff4cd839b3e1efbe933c6c500a794c99c36ef043f2b8a1716826"
+  }
+ }
+}
