@@ -1,0 +1,89 @@
+# 2026-12-17 13:40:17 wikitext2_train
+# model /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
+# /home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input wikitext2_train:txt:data/ppl/wikitext-2-raw/wiki.train.raw --ms-max-tokens 1048576 --ms-chunk 2048
+0.00.663.417 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.663.423 W model has unused tensor blk.40.hc_attn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.663.433 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.663.460 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.663.462 W model has unused tensor blk.40.hc_ffn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.663.471 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.663.509 W model has unused tensor blk.40.attn_q.weight (size = 11534336 bytes) -- ignoring
+0.00.663.518 W model has unused tensor blk.40.attn_k.weight (size = 720896 bytes) -- ignoring
+0.00.663.527 W model has unused tensor blk.40.attn_v.weight (size = 720896 bytes) -- ignoring
+0.00.663.540 W model has unused tensor blk.40.attn_output.weight (size = 5767168 bytes) -- ignoring
+0.00.663.549 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.663.551 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.663.554 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.00.663.564 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.00.663.574 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.00.663.576 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.00.663.578 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.00.663.587 W model has unused tensor blk.40.ffn_down_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.663.605 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.663.614 W model has unused tensor blk.40.ffn_up_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.663.624 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.00.663.633 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.663.642 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.663.652 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.663.661 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 5767168 bytes) -- ignoring
+0.00.663.671 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.663.673 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.00.663.676 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.00.663.678 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 1441792 bytes) -- ignoring
+0.00.663.688 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 1441792 bytes) -- ignoring
+0.04.916.633 I cmn          init: llama threadpool init, n_threads = 20
+0.04.916.671 I moe-stats: arch=qwen4exp block_count=41 nextn=1 -> n_layer=40 n_expert=256 n_used=8 add_bos=0
+0.05.709.236 I moe-stats: group wikitext2_train (data/ppl/wikitext-2-raw/wiki.train.raw) 512 sequences
+0.46.357.545 I moe-stats: wikitext2_train 20/512 seq, 40960 tok, 40.6 s, 1008 tok/s
+1.26.079.105 I moe-stats: wikitext2_train 40/512 seq, 81920 tok, 80.4 s, 1019 tok/s
+2.06.017.169 I moe-stats: wikitext2_train 60/512 seq, 122880 tok, 120.3 s, 1021 tok/s
+2.45.664.220 I moe-stats: wikitext2_train 80/512 seq, 163840 tok, 160.0 s, 1024 tok/s
+3.25.513.228 I moe-stats: wikitext2_train 100/512 seq, 204800 tok, 199.8 s, 1025 tok/s
+4.06.393.912 I moe-stats: wikitext2_train 120/512 seq, 245760 tok, 240.7 s, 1021 tok/s
+4.46.208.959 I moe-stats: wikitext2_train 140/512 seq, 286720 tok, 280.5 s, 1022 tok/s
+5.26.190.090 I moe-stats: wikitext2_train 160/512 seq, 327680 tok, 320.5 s, 1022 tok/s
+6.06.002.426 I moe-stats: wikitext2_train 180/512 seq, 368640 tok, 360.3 s, 1023 tok/s
+6.45.992.910 I moe-stats: wikitext2_train 200/512 seq, 409600 tok, 400.3 s, 1023 tok/s
+7.25.475.876 I moe-stats: wikitext2_train 220/512 seq, 450560 tok, 439.8 s, 1025 tok/s
+8.05.182.972 I moe-stats: wikitext2_train 240/512 seq, 491520 tok, 479.5 s, 1025 tok/s
+8.44.774.244 I moe-stats: wikitext2_train 260/512 seq, 532480 tok, 519.1 s, 1026 tok/s
+9.24.484.534 I moe-stats: wikitext2_train 280/512 seq, 573440 tok, 558.8 s, 1026 tok/s
+10.04.785.677 I moe-stats: wikitext2_train 300/512 seq, 614400 tok, 599.1 s, 1026 tok/s
+10.45.186.253 I moe-stats: wikitext2_train 320/512 seq, 655360 tok, 639.5 s, 1025 tok/s
+11.25.441.005 I moe-stats: wikitext2_train 340/512 seq, 696320 tok, 679.7 s, 1024 tok/s
+12.06.082.320 I moe-stats: wikitext2_train 360/512 seq, 737280 tok, 720.4 s, 1023 tok/s
+12.46.644.478 I moe-stats: wikitext2_train 380/512 seq, 778240 tok, 760.9 s, 1023 tok/s
+13.27.424.341 I moe-stats: wikitext2_train 400/512 seq, 819200 tok, 801.7 s, 1022 tok/s
+14.07.704.270 I moe-stats: wikitext2_train 420/512 seq, 860160 tok, 842.0 s, 1022 tok/s
+14.47.531.288 I moe-stats: wikitext2_train 440/512 seq, 901120 tok, 881.8 s, 1022 tok/s
+15.27.339.762 I moe-stats: wikitext2_train 460/512 seq, 942080 tok, 921.6 s, 1022 tok/s
+16.07.067.945 I moe-stats: wikitext2_train 480/512 seq, 983040 tok, 961.4 s, 1023 tok/s
+16.46.681.582 I moe-stats: wikitext2_train 500/512 seq, 1024000 tok, 1001.0 s, 1023 tok/s
+17.10.442.402 I moe-stats: wikitext2_train 512/512 seq, 1048576 tok, 1024.7 s, 1023 tok/s
+17.10.456.093 I moe-stats: group wikitext2_train done: 1048576 tokens in 1024.7 s
+17.10.462.106 I moe-stats: wrote results/expert_usage/wikitext2_train_UD-Q4_K_XL.json (bad_ids=0 max|wsum-1|=2.91e-07 mismatched=0)
+	Command being timed: "/home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input wikitext2_train:txt:data/ppl/wikitext-2-raw/wiki.train.raw --ms-out results/expert_usage/wikitext2_train_UD-Q4_K_XL.json --ms-max-tokens 1048576 --ms-chunk 2048 -m /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 2048 -b 2048 -ub 512"
+	User time (seconds): 1052.22
+	System time (seconds): 8.75
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 17:11.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14442332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 3952237
+	Voluntary context switches: 205710
+	Involuntary context switches: 8123
+	Swaps: 0
+	File system inputs: 23736
+	File system outputs: 2712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+끝: 2026-12-17 13:57:29 rc=0
+17378185ac471e3e3b985c528afcbd8dbfbf9ab2dfd437f3ed00a0f4ccbbfc45  results/expert_usage/wikitext2_train_UD-Q4_K_XL.json

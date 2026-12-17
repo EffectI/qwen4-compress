@@ -1,0 +1,23 @@
+# 2026-12-17 13:57:45 prune selftest
+조각 2: 테이블만 있음 (['per_layer_token_embd.weight']) → 출력에 넣지 않음, 서버에서 --ple 로 지정
+arch=qwen4exp block_count=41 nextn=1 MoE층=40 expert_count 256->128 drop_mtp=True alignment=32
+KV qwen4exp.block_count: 41 -> 40
+KV qwen4exp.expert_count: 256 -> 128
+KV qwen4exp.nextn_predict_layers: 1 -> 0
+KV qwen4exp.attention.recurrent_layers: 길이 41 -> 40
+KV qwen4exp.attention.compress_ratios: 길이 41 -> 40
+KV split.no: 뺌
+KV split.tensors.count: 뺌
+KV split.count: 뺌
+텐서 881개 (전문가 텐서 160개, 원본 911개), KV 67개, 헤더 11004544 B, 예상 파일 크기 13387799680 B
+썼다: models/pruned/_selftest/selftest_REAP50_UD-Q4_K_XL.gguf 13387799680 B sha256 5a4bdb64e62db088b5063a0ce897b7fba02bf1f6d414748d02b2215deff25a91 (15 s)
+남긴 전문가 목록: models/pruned/_selftest/kept_experts.json
+[비교] KV 수 67 / 67, 순서 같음: True
+[비교] KV 한쪽에만: []
+[비교] 텐서 수 881 / 881, 이름·순서 같음: True
+[비교] 데이터 시작 오프셋 11004544 / 11004544; 텐서 차이 0개
+## 파일 전체 sha256
+5a4bdb64e62db088b5063a0ce897b7fba02bf1f6d414748d02b2215deff25a91  models/pruned/_selftest/selftest_REAP50_UD-Q4_K_XL.gguf
+pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-16GB-REAP50-UD-Q4_K_XL.gguf	13387799680	5a4bdb64e62db088b5063a0ce897b7fba02bf1f6d414748d02b2215deff25a91	yes
+cmp: 파일 전체 바이트 일치
+# 끝 2026-12-17 13:58:30

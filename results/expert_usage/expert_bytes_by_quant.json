@@ -1,0 +1,302 @@
+{
+ "BF16": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/BF16/Qwen4-35B-A3B-BF16-00001-of-00003.gguf",
+  "first_shard_bytes": 36113704416,
+  "all_shards_bytes": 112810988000,
+  "model_tensor_bytes_excl_table": 71839063552,
+  "table_bytes": 40960917504,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-BF16-00001-of-00003.gguf",
+   "Qwen4-35B-A3B-BF16-00002-of-00003.gguf"
+  ],
+  "expert_bytes_layers_0_39": 64508395520,
+  "expert_bytes_mtp": 1612709888,
+  "mtp_other_bytes": 105663488,
+  "other_bytes": 5612294656,
+  "expert_share_of_model_tensor_bytes": 0.8979570769781294,
+  "expert_share_incl_mtp": 0.9204060039025828,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 70131694784,
+   "224": 62068145344,
+   "192": 54004595904,
+   "160": 45941046464,
+   "128": 37877497024
+  }
+ },
+ "Q8_0": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/Q8_0/Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf",
+  "first_shard_bytes": 38232743776,
+  "all_shards_bytes": 59993231392,
+  "model_tensor_bytes_excl_table": 38221737472,
+  "table_bytes": 21760487424,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-Q8_0-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 34309406720,
+  "expert_bytes_mtp": 857735168,
+  "mtp_other_bytes": 57433088,
+  "other_bytes": 2997162496,
+  "expert_share_of_model_tensor_bytes": 0.897641211238342,
+  "expert_share_incl_mtp": 0.9200822415193004,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 37317573504,
+   "224": 33028897664,
+   "192": 28740221824,
+   "160": 24451545984,
+   "128": 20162870144
+  }
+ },
+ "UD-IQ1_M": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-IQ1_M/Qwen4-35B-A3B-UD-IQ1_M-00001-of-00002.gguf",
+  "first_shard_bytes": 10825818208,
+  "all_shards_bytes": 22346076448,
+  "model_tensor_bytes_excl_table": 10814811648,
+  "table_bytes": 11520258048,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-IQ1_M-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 8556380160,
+  "expert_bytes_mtp": 455081984,
+  "mtp_other_bytes": 31710208,
+  "other_bytes": 1771639296,
+  "expert_share_of_model_tensor_bytes": 0.7911723697548024,
+  "expert_share_incl_mtp": 0.8332518805971534,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 10339024000,
+   "224": 9269476480,
+   "192": 8199928960,
+   "160": 7130381440,
+   "128": 6060833920
+  }
+ },
+ "UD-IQ1_S": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-IQ1_S/Qwen4-35B-A3B-UD-IQ1_S-00001-of-00002.gguf",
+  "first_shard_bytes": 9752076384,
+  "all_shards_bytes": 21272334624,
+  "model_tensor_bytes_excl_table": 9741069824,
+  "table_bytes": 11520258048,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-IQ1_S-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 7482638336,
+  "expert_bytes_mtp": 455081984,
+  "mtp_other_bytes": 31710208,
+  "other_bytes": 1771639296,
+  "expert_share_of_model_tensor_bytes": 0.7681536495677623,
+  "expert_share_incl_mtp": 0.8148715144658016,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 9265282176,
+   "224": 8329952384,
+   "192": 7394622592,
+   "160": 6459292800,
+   "128": 5523963008
+  }
+ },
+ "UD-IQ2_M": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-IQ2_M/Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf",
+  "first_shard_bytes": 15092736096,
+  "all_shards_bytes": 26612994336,
+  "model_tensor_bytes_excl_table": 15081729536,
+  "table_bytes": 11520258048,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 12549357568,
+  "expert_bytes_mtp": 455081984,
+  "mtp_other_bytes": 31710208,
+  "other_bytes": 2045579776,
+  "expert_share_of_model_tensor_bytes": 0.8320900821119194,
+  "expert_share_incl_mtp": 0.8622644717874351,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 14605941888,
+   "224": 13037272192,
+   "192": 11468602496,
+   "160": 9899932800,
+   "128": 8331263104
+  }
+ },
+ "UD-IQ2_S": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-IQ2_S/Qwen4-35B-A3B-UD-IQ2_S-00001-of-00002.gguf",
+  "first_shard_bytes": 14020075616,
+  "all_shards_bytes": 25540333856,
+  "model_tensor_bytes_excl_table": 14009069056,
+  "table_bytes": 11520258048,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-IQ2_S-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 11542724608,
+  "expert_bytes_mtp": 455081984,
+  "mtp_other_bytes": 31710208,
+  "other_bytes": 1979552256,
+  "expert_share_of_model_tensor_bytes": 0.8239465850199603,
+  "expert_share_incl_mtp": 0.8564313976924406,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 13533281408,
+   "224": 12090440832,
+   "192": 10647600256,
+   "160": 9204759680,
+   "128": 7761919104
+  }
+ },
+ "UD-IQ2_XS": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-IQ2_XS/Qwen4-35B-A3B-UD-IQ2_XS-00001-of-00002.gguf",
+  "first_shard_bytes": 12954108000,
+  "all_shards_bytes": 24474366240,
+  "model_tensor_bytes_excl_table": 12943101440,
+  "table_bytes": 11520258048,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-IQ2_XS-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 10267656192,
+  "expert_bytes_mtp": 455081984,
+  "mtp_other_bytes": 31710208,
+  "other_bytes": 2188653056,
+  "expert_share_of_model_tensor_bytes": 0.793291796374888,
+  "expert_share_incl_mtp": 0.8284519924151966,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 12467313792,
+   "224": 11183856768,
+   "192": 9900399744,
+   "160": 8616942720,
+   "128": 7333485696
+  }
+ },
+ "UD-IQ2_XXS": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf",
+  "first_shard_bytes": 11876524128,
+  "all_shards_bytes": 23396782368,
+  "model_tensor_bytes_excl_table": 11865517568,
+  "table_bytes": 11520258048,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-IQ2_XXS-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 9395240960,
+  "expert_bytes_mtp": 455081984,
+  "mtp_other_bytes": 31710208,
+  "other_bytes": 1983484416,
+  "expert_share_of_model_tensor_bytes": 0.7918104630629796,
+  "expert_share_incl_mtp": 0.8301637823675927,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 11389729920,
+   "224": 10215324800,
+   "192": 9040919680,
+   "160": 7866514560,
+   "128": 6692109440
+  }
+ },
+ "UD-Q2_K_XL": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf",
+  "first_shard_bytes": 16161538144,
+  "all_shards_bytes": 27681796384,
+  "model_tensor_bytes_excl_table": 16150531584,
+  "table_bytes": 11520258048,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 13354663936,
+  "expert_bytes_mtp": 455081984,
+  "mtp_other_bytes": 31710208,
+  "other_bytes": 2309075456,
+  "expert_share_of_model_tensor_bytes": 0.8268869582738807,
+  "expert_share_incl_mtp": 0.855064481820588,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 15674743936,
+   "224": 14005410944,
+   "192": 12336077952,
+   "160": 10666744960,
+   "128": 8997411968
+  }
+ },
+ "UD-Q3_K_XL": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-Q3_K_XL/Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf",
+  "first_shard_bytes": 19360743520,
+  "all_shards_bytes": 30881001760,
+  "model_tensor_bytes_excl_table": 19349736960,
+  "table_bytes": 11520258048,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-Q3_K_XL-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 16223567872,
+  "expert_bytes_mtp": 455081984,
+  "mtp_other_bytes": 31710208,
+  "other_bytes": 2639376896,
+  "expert_share_of_model_tensor_bytes": 0.8384386777731163,
+  "expert_share_incl_mtp": 0.8619574462680448,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 18873949312,
+   "224": 16846003328,
+   "192": 14818057344,
+   "160": 12790111360,
+   "128": 10762165376
+  }
+ },
+ "UD-Q4_K_XL": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+  "first_shard_bytes": 24719106144,
+  "all_shards_bytes": 36239364384,
+  "model_tensor_bytes_excl_table": 24708099584,
+  "table_bytes": 11520258048,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 21474836480,
+  "expert_bytes_mtp": 555745280,
+  "mtp_other_bytes": 38140928,
+  "other_bytes": 2639376896,
+  "expert_share_of_model_tensor_bytes": 0.8691415706413238,
+  "expert_share_incl_mtp": 0.8916340038659284,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 24125217920,
+   "224": 21440863360,
+   "192": 18756508800,
+   "160": 16072154240,
+   "128": 13387799680
+  }
+ },
+ "UD-Q5_K_XL": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-Q5_K_XL/Qwen4-35B-A3B-UD-Q5_K_XL-00001-of-00002.gguf",
+  "first_shard_bytes": 27838636640,
+  "all_shards_bytes": 43198980896,
+  "model_tensor_bytes_excl_table": 27827630080,
+  "table_bytes": 15360344064,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-Q5_K_XL-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 24226299904,
+  "expert_bytes_mtp": 662700032,
+  "mtp_other_bytes": 44973568,
+  "other_bytes": 2893656576,
+  "expert_share_of_model_tensor_bytes": 0.8705843736729736,
+  "expert_share_incl_mtp": 0.8943988354181831,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 27130961024,
+   "224": 24102673536,
+   "192": 21074386048,
+   "160": 18046098560,
+   "128": 15017811072
+  }
+ },
+ "UD-Q6_K_XL": {
+  "first_shard": "models/Qwen4-35B-A3B-GGUF/UD-Q6_K_XL/Qwen4-35B-A3B-UD-Q6_K_XL-00001-of-00002.gguf",
+  "first_shard_bytes": 30450999392,
+  "all_shards_bytes": 52211487008,
+  "model_tensor_bytes_excl_table": 30439992832,
+  "table_bytes": 21760487424,
+  "model_tensor_shards": [
+   "Qwen4-35B-A3B-UD-Q6_K_XL-00001-of-00002.gguf"
+  ],
+  "expert_bytes_layers_0_39": 26508001280,
+  "expert_bytes_mtp": 857735168,
+  "mtp_other_bytes": 57433088,
+  "other_bytes": 3016823296,
+  "expert_share_of_model_tensor_bytes": 0.8708281051936878,
+  "expert_share_incl_mtp": 0.8990060082810469,
+  "pred_pruned_file_bytes_drop_mtp": {
+   "256": 29535829120,
+   "224": 26222328960,
+   "192": 22908828800,
+   "160": 19595328640,
+   "128": 16281828480
+  }
+ }
+}
