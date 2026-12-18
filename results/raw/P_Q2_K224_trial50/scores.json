@@ -1,0 +1,1653 @@
+{
+ "run_id": "P_Q2_K224_trial50",
+ "scoring_version": "3",
+ "scorer_sha256": {
+  "scripts/57_score.py": "32e3030228f7bf254c4efbb5e41422b536c66e82c9368563bb786d27220d7d76",
+  "scripts/score_humaneval.py": "5a839c8d9402b0812ed159347049271023fc94ce4e7c356f624fa3a6e8f02e07"
+ },
+ "benchmarks": {
+  "mmlu_pro": {
+   "n": 50,
+   "score": 0.66,
+   "score_last_match": 0.66,
+   "empty": 0,
+   "no_match": 2,
+   "samples": "results/raw/P_Q2_K224_trial50/P_Q2_K224_trial50/samples_q4_mmlu_pro_2026-12-18T15-03-54.004060.jsonl",
+   "items": {
+    "0": {
+     "correct": 0,
+     "pred": "J",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "1": {
+     "correct": 1,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "2": {
+     "correct": 1,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "3": {
+     "correct": 0,
+     "pred": null,
+     "failure": "no_match",
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "4": {
+     "correct": 1,
+     "pred": "E",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "5": {
+     "correct": 1,
+     "pred": "I",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "6": {
+     "correct": 1,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "7": {
+     "correct": 1,
+     "pred": "I",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "8": {
+     "correct": 1,
+     "pred": "I",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "9": {
+     "correct": 1,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "10": {
+     "correct": 0,
+     "pred": null,
+     "failure": "no_match",
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "11": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "12": {
+     "correct": 1,
+     "pred": "F",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "13": {
+     "correct": 1,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "14": {
+     "correct": 0,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "15": {
+     "correct": 1,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "16": {
+     "correct": 1,
+     "pred": "F",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "17": {
+     "correct": 1,
+     "pred": "G",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "18": {
+     "correct": 1,
+     "pred": "I",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "19": {
+     "correct": 0,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "20": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "21": {
+     "correct": 1,
+     "pred": "G",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "22": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "23": {
+     "correct": 1,
+     "pred": "F",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "24": {
+     "correct": 1,
+     "pred": "F",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "25": {
+     "correct": 1,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "26": {
+     "correct": 1,
+     "pred": "J",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "27": {
+     "correct": 0,
+     "pred": "J",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "28": {
+     "correct": 1,
+     "pred": "H",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "29": {
+     "correct": 0,
+     "pred": "H",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "30": {
+     "correct": 0,
+     "pred": "H",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "31": {
+     "correct": 0,
+     "pred": "I",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "32": {
+     "correct": 1,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "33": {
+     "correct": 1,
+     "pred": "G",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "34": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "35": {
+     "correct": 1,
+     "pred": "I",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "36": {
+     "correct": 0,
+     "pred": "I",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "37": {
+     "correct": 0,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "38": {
+     "correct": 0,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "39": {
+     "correct": 1,
+     "pred": "E",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "40": {
+     "correct": 1,
+     "pred": "E",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "41": {
+     "correct": 0,
+     "pred": "E",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "42": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "43": {
+     "correct": 0,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "44": {
+     "correct": 0,
+     "pred": "F",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "45": {
+     "correct": 1,
+     "pred": "E",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "46": {
+     "correct": 0,
+     "pred": "H",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "47": {
+     "correct": 0,
+     "pred": "G",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "48": {
+     "correct": 1,
+     "pred": "J",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "49": {
+     "correct": 1,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    }
+   }
+  },
+  "gsm8k": {
+   "n": 50,
+   "score": 0.98,
+   "score_last_match": 0.98,
+   "empty": 0,
+   "no_match": 0,
+   "samples": "results/raw/P_Q2_K224_trial50/P_Q2_K224_trial50/samples_q4_gsm8k_2026-12-18T15-03-54.004060.jsonl",
+   "items": {
+    "0": {
+     "correct": 1,
+     "pred": "3",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "1": {
+     "correct": 1,
+     "pred": "20",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "2": {
+     "correct": 1,
+     "pred": "460",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "3": {
+     "correct": 1,
+     "pred": "694",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "4": {
+     "correct": 1,
+     "pred": "60",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "5": {
+     "correct": 1,
+     "pred": "57500",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "6": {
+     "correct": 1,
+     "pred": "15",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "7": {
+     "correct": 1,
+     "pred": "243",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "8": {
+     "correct": 1,
+     "pred": "104",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "9": {
+     "correct": 1,
+     "pred": "80",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "10": {
+     "correct": 1,
+     "pred": "23",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "11": {
+     "correct": 1,
+     "pred": "10",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "12": {
+     "correct": 1,
+     "pred": "18",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "13": {
+     "correct": 1,
+     "pred": "163",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "14": {
+     "correct": 1,
+     "pred": "800",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "15": {
+     "correct": 1,
+     "pred": "40",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "16": {
+     "correct": 1,
+     "pred": "83",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "17": {
+     "correct": 1,
+     "pred": "1596",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "18": {
+     "correct": 1,
+     "pred": "300",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "19": {
+     "correct": 1,
+     "pred": "36.",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "20": {
+     "correct": 1,
+     "pred": "60.",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "21": {
+     "correct": 1,
+     "pred": "5",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "22": {
+     "correct": 1,
+     "pred": "6",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "23": {
+     "correct": 1,
+     "pred": "600",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "24": {
+     "correct": 1,
+     "pred": "15",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "25": {
+     "correct": 1,
+     "pred": "22",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "26": {
+     "correct": 1,
+     "pred": "24",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "27": {
+     "correct": 1,
+     "pred": "40",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "28": {
+     "correct": 1,
+     "pred": "140",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "29": {
+     "correct": 1,
+     "pred": "20",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "30": {
+     "correct": 1,
+     "pred": "42",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "31": {
+     "correct": 1,
+     "pred": "4",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "32": {
+     "correct": 0,
+     "pred": "96000",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "33": {
+     "correct": 1,
+     "pred": "10000",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "34": {
+     "correct": 1,
+     "pred": "720",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "35": {
+     "correct": 1,
+     "pred": "140",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "36": {
+     "correct": 1,
+     "pred": "16",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "37": {
+     "correct": 1,
+     "pred": "280",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "38": {
+     "correct": 1,
+     "pred": "18000",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "39": {
+     "correct": 1,
+     "pred": "350",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "40": {
+     "correct": 1,
+     "pred": "130",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "41": {
+     "correct": 1,
+     "pred": "160",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "42": {
+     "correct": 1,
+     "pred": "23",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "43": {
+     "correct": 1,
+     "pred": "2",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "44": {
+     "correct": 1,
+     "pred": "30",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "45": {
+     "correct": 1,
+     "pred": "5",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "46": {
+     "correct": 1,
+     "pred": "91",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "47": {
+     "correct": 1,
+     "pred": "6277",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "48": {
+     "correct": 1,
+     "pred": "7500",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "49": {
+     "correct": 1,
+     "pred": "100",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    }
+   }
+  },
+  "kmmlu": {
+   "n": 50,
+   "score": 0.62,
+   "score_last_match": 0.62,
+   "empty": 0,
+   "no_match": 0,
+   "samples": "results/raw/P_Q2_K224_trial50/P_Q2_K224_trial50/samples_q4_kmmlu_2026-12-18T15-03-54.004060.jsonl",
+   "items": {
+    "0": {
+     "correct": 1,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "1": {
+     "correct": 0,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "2": {
+     "correct": 1,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "3": {
+     "correct": 0,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "4": {
+     "correct": 0,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "5": {
+     "correct": 0,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "6": {
+     "correct": 0,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "7": {
+     "correct": 1,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "8": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "9": {
+     "correct": 0,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "10": {
+     "correct": 1,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "11": {
+     "correct": 0,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "12": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "13": {
+     "correct": 0,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "14": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "15": {
+     "correct": 0,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "16": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "17": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "18": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "19": {
+     "correct": 0,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "20": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "21": {
+     "correct": 0,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "22": {
+     "correct": 0,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "23": {
+     "correct": 0,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "24": {
+     "correct": 1,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "25": {
+     "correct": 1,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "26": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "27": {
+     "correct": 1,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "28": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "29": {
+     "correct": 1,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "30": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "31": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "32": {
+     "correct": 0,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "33": {
+     "correct": 1,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "34": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "35": {
+     "correct": 1,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "36": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "37": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "38": {
+     "correct": 0,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "39": {
+     "correct": 0,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "40": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "41": {
+     "correct": 0,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "42": {
+     "correct": 0,
+     "pred": "A",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "43": {
+     "correct": 0,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "v1_exact_match": 0
+    },
+    "44": {
+     "correct": 1,
+     "pred": "C",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "45": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "46": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "47": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "48": {
+     "correct": 1,
+     "pred": "D",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    },
+    "49": {
+     "correct": 1,
+     "pred": "B",
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "v1_exact_match": 1
+    }
+   }
+  },
+  "humaneval": {
+   "n": 50,
+   "score": 0.04,
+   "score_last_match": 0.04,
+   "empty": 0,
+   "no_match": 0,
+   "samples": "results/raw/P_Q2_K224_trial50/P_Q2_K224_trial50/samples_q4_humaneval_2026-12-18T15-03-54.004060.jsonl",
+   "items": {
+    "0": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmpfe2wdqjg/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+    },
+    "1": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmpp55jdfdh/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+    },
+    "2": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "b_lt_kq/prog.py\", line 37, in <module>\n    check(truncate_number)\n  File \"/tmp/tmpmb_lt_kq/prog.py\", line 33, in check\n    assert candidate(3.5) == 0.5\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "3": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "48, in <module>\n    check(below_zero)\n  File \"/tmp/tmpkjlqmssi/prog.py\", line 43, in check\n    assert candidate([1, 2, -4, 5, 6]) == True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "4": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmpksuru5i4/prog.py\", line 27\n    for each number, compute |x - mean|\n             ^^^^^^\nSyntaxError: invalid syntax\n"
+    },
+    "5": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "tive elements of input list `numbers'\n                                                                                                 ^\nSyntaxError: unterminated string literal (detected at line 27)\n"
+    },
+    "6": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "le \"/tmp/tmpxe40vmbj/prog.py\", line 46, in check\n    assert candidate('(()()) ((())) () ((())()())') == [2, 3, 1, 3]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "7": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmp8i4qkd30/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+    },
+    "8": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "^^^^^^^^^\n  File \"/tmp/tmppb2ugt6a/prog.py\", line 24, in sum_product\n    sum = sum(numbers)\n          ^^^\nUnboundLocalError: cannot access local variable 'sum' where it is not associated with a value\n"
+    },
+    "9": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "tmp/tmplalxz325/prog.py\", line 37, in <module>\n    check(rolling_max)\n  File \"/tmp/tmplalxz325/prog.py\", line 32, in check\n    assert candidate([]) == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "10": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmpxp6acy94/prog.py\", line 21\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+    },
+    "11": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmp88y0ow5x/prog.py\", line 24\n    for i in range(0, len(a):\n                            ^\nSyntaxError: invalid syntax\n"
+    },
+    "12": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": " == 'x'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpfq8niog1/prog.py\", line 31, in longest\n    return strings[i]\n                   ^\nNameError: name 'i' is not defined. Did you mean: 'id'?\n"
+    },
+    "13": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "f/prog.py\", line 42, in <module>\n    check(greatest_common_divisor)\n  File \"/tmp/tmp3ddfsolf/prog.py\", line 37, in check\n    assert candidate(3, 7) == 1\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "14": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmpf1k8cr10/prog.py\", line 10\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+    },
+    "15": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "tmp/tmpd_c47h5j/prog.py\", line 19, in string_sequence\n    string_sequence = str(n, ' ', sep=True)\n                      ^^^^^^^^^^^^^^^^^^^^^\nTypeError: 'sep' is an invalid keyword argument for str()\n"
+    },
+    "16": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "ile \"/tmp/tmpv2z3a3lp/prog.py\", line 19\n    string.lower.split() = string.lower.split()\n    ^^^^^^^^^^^^^^^^^^^^\nSyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?\n"
+    },
+    "17": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "^^^^^^^^^^^^^\n  File \"/tmp/tmpqux571fv/prog.py\", line 47, in parse_music\n    return note\n           ^^^^\nUnboundLocalError: cannot access local variable 'note' where it is not associated with a value\n"
+    },
+    "18": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "aosl/prog.py\", line 42, in <module>\n    check(how_many_times)\n  File \"/tmp/tmpqy2paosl/prog.py\", line 37, in check\n    assert candidate('', 'x') == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "19": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmpnucwfcrn/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+    },
+    "20": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmptyoyy6_w/prog.py\", line 24\n    import from collections import Tuple\n           ^^^^\nSyntaxError: invalid syntax\n"
+    },
+    "21": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "^^^^^\n  File \"/tmp/tmp087r31f0/prog.py\", line 20, in rescale_to_unit\n    min = min(numbers)\n          ^^^\nUnboundLocalError: cannot access local variable 'min' where it is not associated with a value\n"
+    },
+    "22": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "tegers)\n  File \"/tmp/tmplt95j6m9/prog.py\", line 35, in check\n    assert candidate([4, {}, [], 23.2, 9, 'adasd']) == [4, 9]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "23": {
+     "correct": 1,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "error": ""
+    },
+    "24": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmp1yffrjq7/prog.py\", line 29\n    METADATA = {\nSyntaxError: expected 'except' or 'finally' block\n"
+    },
+    "25": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmpph5utn7k/prog.py\", line 16\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+    },
+    "26": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "/tmp/tmp76wzj4pr/prog.py\", line 374\n    \"\"\" From a list of integers, remove all elements that occur more than once.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 391)\n"
+    },
+    "27": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "\"/tmp/tmpxewtbjq2/prog.py\", line 30, in <module>\n    check(flip_case)\n  File \"/tmp/tmpxewtbjq2/prog.py\", line 26, in check\n    assert candidate('') == ''\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "28": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmplp0dmmig/prog.py\", line 22\n    +    = strings + strings\n         ^\nSyntaxError: invalid syntax\n"
+    },
+    "29": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpr4tvu2c3/prog.py\", line 22, in filter_by_prefix\n    strings = strings + prefix\n              ~~~~~~~~^~~~~~~~\nTypeError: can only concatenate list (not \"str\") to list\n"
+    },
+    "30": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "^\n  File \"/tmp/tmpoyn_t1fp/prog.py\", line 20, in get_positive\n    return operator.greater_than(0, l)\n           ^^^^^^^^^^^^^^^^^^^^^\nAttributeError: module 'operator' has no attribute 'greater_than'\n"
+    },
+    "31": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmpz9nrn_qt/prog.py\", line 41\n    if n % 2 == False\n                     ^\nSyntaxError: expected ':'\n"
+    },
+    "32": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "n sum(xs * math.pow(x, i) for i, coeff in enumerate(xs)])\n                                                                ^\nSyntaxError: closing parenthesis ']' does not match opening parenthesis '('\n"
+    },
+    "33": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmpnzu66ubk/prog.py\", line 19\n    - Indices divisible by 3: 0, 3, 6 → values are 5, 4, 2\n                                      ^\nSyntaxError: invalid character '→' (U+2192)\n"
+    },
+    "34": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "m10h/prog.py\", line 23, in check\n    assert candidate([5, 3, 5, 2, 3, 3, 9, 0, 123]) == [0, 2, 3, 5, 9, 123]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "35": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "^^^\n  File \"/tmp/tmpsfgxzsag/prog.py\", line 19, in max_element\n    l = max_element(l)\n        ^^^^^^^^^^^^^^\n  [Previous line repeated 995 more times]\nRecursionError: maximum recursion depth exceeded\n"
+    },
+    "36": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "e \"/tmp/tmp05vzpod1/prog.py\", line 42, in <module>\n    check(fizz_buzz)\n  File \"/tmp/tmp05vzpod1/prog.py\", line 32, in check\n    assert candidate(50) == 0\n           ^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "37": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmppe15gnia/prog.py\", line 25\n    l' = l with even_values replaced by even_values_sorted\n     ^\nSyntaxError: unterminated string literal (detected at line 25)\n"
+    },
+    "38": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "y\", line 56, in <module>\n    check(decode_cyclic)\n  File \"/tmp/tmp0_a_mbe3/prog.py\", line 53, in check\n    assert candidate(encoded_str) == str\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "39": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "mp5pbx5zex/prog.py\", line 18\n    Looking at this problem, I need to find Fibonacci numbers that are also prime numbers. Let me analyze the expected outputs:\n            ^^\nSyntaxError: invalid syntax\n"
+    },
+    "40": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmpf_aptx1b/prog.py\", line 39\n    return l = list\n             ^\nSyntaxError: invalid syntax\n"
+    },
+    "41": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "/tmptfyr8yrp/prog.py\", line 46, in <module>\n    check(car_race_collision)\n  File \"/tmp/tmptfyr8yrp/prog.py\", line 39, in check\n    assert candidate(2) == 4\n           ^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "42": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "assert candidate([]) == []\n           ^^^^^^^^^^^^^\n  File \"/tmp/tmpn2jh9sa9/prog.py\", line 19, in incr_list\n    incr = l + 1\n           ~~^~~\nTypeError: can only concatenate list (not \"int\") to list\n"
+    },
+    "43": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmp53ei745e/prog.py\", line 39\n    a + b = 0\n    ^^^^^\nSyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?\n"
+    },
+    "44": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmps6z96ud7/prog.py\", line 37\n    method = change_base(x: int, base: int)\n                          ^\nSyntaxError: invalid syntax\n"
+    },
+    "45": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "xfp_h86/prog.py\", line 27, in <module>\n    check(triangle_area)\n  File \"/tmp/tmpaxfp_h86/prog.py\", line 22, in check\n    assert candidate(5, 3) == 7.5\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "46": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "  File \"/tmp/tmphm7xlhkp/prog.py\", line 19\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+    },
+    "47": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "g.py\", line 34, in <module>\n    check(median)\n  File \"/tmp/tmpy1mwwphq/prog.py\", line 27, in check\n    assert candidate([3, 1, 2, 4, 5]) == 3\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "48": {
+     "correct": 0,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 0,
+     "correct_no_strip": 0,
+     "error": "p7x_010qe/prog.py\", line 46, in <module>\n    check(is_palindrome)\n  File \"/tmp/tmp7x_010qe/prog.py\", line 37, in check\n    assert candidate('') == True\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    "49": {
+     "correct": 1,
+     "pred": null,
+     "failure": null,
+     "correct_last_match": 1,
+     "correct_no_strip": 1,
+     "error": ""
+    }
+   },
+   "timeout_s": 3.0,
+   "sandbox_image_id": "sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d"
+  }
+ },
+ "mean_score": 0.575
+}
