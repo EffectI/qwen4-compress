@@ -1,0 +1,13 @@
+조각 2: 테이블만 있음 (['per_layer_token_embd.weight']) → 출력에 넣지 않음, 서버에서 --ple 로 지정
+arch=qwen4exp block_count=41 nextn=1 MoE층=40 expert_count 256->224 drop_mtp=True alignment=32
+KV qwen4exp.block_count: 41 -> 40
+KV qwen4exp.expert_count: 256 -> 224
+KV qwen4exp.nextn_predict_layers: 1 -> 0
+KV qwen4exp.attention.recurrent_layers: 길이 41 -> 40
+KV qwen4exp.attention.compress_ratios: 길이 41 -> 40
+KV split.no: 뺌
+KV split.tensors.count: 뺌
+KV split.count: 뺌
+텐서 881개 (전문가 텐서 160개, 원본 911개), KV 67개, 헤더 11004544 B, 예상 파일 크기 21440863360 B
+썼다: models/pruned/screen/wsum_pool_K224_UD-Q4_K_XL.gguf.part 21440863360 B sha256 7af2f007559a425021a8c9e45e1eb4d89666965a3507e026d0caa4bc008fb751 (21 s)
+남긴 전문가 목록: models/pruned/screen/kept/wsum_pool_K224_UD-Q4_K_XL.json

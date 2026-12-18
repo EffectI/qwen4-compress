@@ -1,0 +1,267 @@
+{
+ "name": "reap_max_K128",
+ "mode": "quant",
+ "lang": "en",
+ "model": "models/pruned/screen/reap_max_K128_UD-Q4_K_XL.gguf",
+ "ple": "models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf",
+ "model_bytes": 13387799680,
+ "command": "tools/llama.cpp/build/bin/llama-perplexity -m models/pruned/screen/reap_max_K128_UD-Q4_K_XL.gguf -f data/ppl/wikitext-2-raw/wiki.test.raw -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 512 -b 2048 --chunks 580 --seed 1234 --ple models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf --kl-divergence-base data/ppl/screen_base_UD-Q4_K_XL_en.kld --kl-divergence",
+ "text_file": "data/ppl/wikitext-2-raw/wiki.test.raw",
+ "text_sha256": "173c87a53759e0201f33e0ccf978e510c2042d7f2cb78229d9a50d79b9e7dd08",
+ "code_commit": "eabcec6dd42e8fb75a5431a9eeeb4416349a4822",
+ "elapsed_seconds": 206,
+ "log": "logs/ppl_screen/en_reap_max_K128.log",
+ "base_logits_file": "data/ppl/screen_base_UD-Q4_K_XL_en.kld",
+ "chunks": 580,
+ "n_ctx": 512,
+ "batch_size": 2048,
+ "n_seq": 4,
+ "n_expert": null,
+ "n_expert_used": null,
+ "memory_mib": {
+  "system_used_max": 31538,
+  "available_min": 93069,
+  "rss_max": 13258
+ },
+ "gpu_temp_max_c": 87,
+ "stats": {
+  "Mean PPL(Q)": {
+   "value": 8.232836,
+   "uncertainty": 0.0588,
+   "percent": false,
+   "section": "Perplexity statistics",
+   "raw": "Mean PPL(Q)                   :   8.232836 ±   0.058800"
+  },
+  "Mean PPL(base)": {
+   "value": 7.519327,
+   "uncertainty": 0.052781,
+   "percent": false,
+   "section": "Perplexity statistics",
+   "raw": "Mean PPL(base)                :   7.519327 ±   0.052781"
+  },
+  "Cor(ln(PPL(Q)), ln(PPL(base)))": {
+   "value": 93.67,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Perplexity statistics",
+   "raw": "Cor(ln(PPL(Q)), ln(PPL(base))):  93.67%"
+  },
+  "Mean ln(PPL(Q)/PPL(base))": {
+   "value": 0.090654,
+   "uncertainty": 0.002522,
+   "percent": false,
+   "section": "Perplexity statistics",
+   "raw": "Mean ln(PPL(Q)/PPL(base))     :   0.090654 ±   0.002522"
+  },
+  "Mean PPL(Q)/PPL(base)": {
+   "value": 1.09489,
+   "uncertainty": 0.002761,
+   "percent": false,
+   "section": "Perplexity statistics",
+   "raw": "Mean PPL(Q)/PPL(base)         :   1.094890 ±   0.002761"
+  },
+  "Mean PPL(Q)-PPL(base)": {
+   "value": 0.713508,
+   "uncertainty": 0.02071,
+   "percent": false,
+   "section": "Perplexity statistics",
+   "raw": "Mean PPL(Q)-PPL(base)         :   0.713508 ±   0.020710"
+  },
+  "Mean KLD": {
+   "value": 0.239802,
+   "uncertainty": 0.002016,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "Mean    KLD:   0.239802 ±   0.002016"
+  },
+  "Maximum KLD": {
+   "value": 19.828918,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "Maximum KLD:  19.828918"
+  },
+  "99.9% KLD": {
+   "value": 9.359568,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "99.9%   KLD:   9.359568"
+  },
+  "99.0% KLD": {
+   "value": 4.05736,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "99.0%   KLD:   4.057360"
+  },
+  "95.0% KLD": {
+   "value": 0.979354,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "95.0%   KLD:   0.979354"
+  },
+  "90.0% KLD": {
+   "value": 0.443127,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "90.0%   KLD:   0.443127"
+  },
+  "Median KLD": {
+   "value": 0.049171,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "Median  KLD:   0.049171"
+  },
+  "10.0% KLD": {
+   "value": 0.000793,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "10.0%   KLD:   0.000793"
+  },
+  "5.0% KLD": {
+   "value": 0.000141,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "5.0%   KLD:   0.000141"
+  },
+  "1.0% KLD": {
+   "value": 1e-05,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "1.0%   KLD:   0.000010"
+  },
+  "0.1% KLD": {
+   "value": -0.0,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "0.1%   KLD:  -0.000000"
+  },
+  "Minimum KLD": {
+   "value": -0.000114,
+   "uncertainty": null,
+   "percent": false,
+   "section": "KL divergence statistics",
+   "raw": "Minimum KLD:  -0.000114"
+  },
+  "Mean Δp": {
+   "value": -1.817,
+   "uncertainty": 0.036,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "Mean    Δp: -1.817 ± 0.036 %"
+  },
+  "Maximum Δp": {
+   "value": 99.584,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "Maximum Δp: 99.584%"
+  },
+  "99.9% Δp": {
+   "value": 74.276,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "99.9%   Δp: 74.276%"
+  },
+  "99.0% Δp": {
+   "value": 30.359,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "99.0%   Δp: 30.359%"
+  },
+  "95.0% Δp": {
+   "value": 10.875,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "95.0%   Δp: 10.875%"
+  },
+  "90.0% Δp": {
+   "value": 5.538,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "90.0%   Δp:  5.538%"
+  },
+  "75.0% Δp": {
+   "value": 0.843,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "75.0%   Δp:  0.843%"
+  },
+  "Median Δp": {
+   "value": -0.015,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "Median  Δp: -0.015%"
+  },
+  "25.0% Δp": {
+   "value": -2.115,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "25.0%   Δp: -2.115%"
+  },
+  "10.0% Δp": {
+   "value": -9.249,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "10.0%   Δp: -9.249%"
+  },
+  "5.0% Δp": {
+   "value": -18.756,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "5.0%   Δp: -18.756%"
+  },
+  "1.0% Δp": {
+   "value": -70.698,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "1.0%   Δp: -70.698%"
+  },
+  "0.1% Δp": {
+   "value": -99.414,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "0.1%   Δp: -99.414%"
+  },
+  "Minimum Δp": {
+   "value": -99.996,
+   "uncertainty": null,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "Minimum Δp: -99.996%"
+  },
+  "RMS Δp": {
+   "value": 13.86,
+   "uncertainty": 0.088,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "RMS Δp    : 13.860 ± 0.088 %"
+  },
+  "Same top p": {
+   "value": 83.776,
+   "uncertainty": 0.096,
+   "percent": true,
+   "section": "Token probability statistics",
+   "raw": "Same top p: 83.776 ± 0.096 %"
+  }
+ }
+}

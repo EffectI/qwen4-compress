@@ -1,0 +1,37 @@
+{
+ "name": "Q4base",
+ "mode": "base",
+ "lang": "ko",
+ "model": "models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf",
+ "ple": null,
+ "model_bytes": 24719106144,
+ "command": "tools/llama.cpp/build/bin/llama-perplexity -m models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf -f calib/data/ko_web_heldout.txt -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 512 -b 2048 --chunks 580 --seed 1234 --kl-divergence-base data/ppl/screen_base_UD-Q4_K_XL_ko.kld",
+ "text_file": "calib/data/ko_web_heldout.txt",
+ "text_sha256": "ae0516316100ff4cd839b3e1efbe933c6c500a794c99c36ef043f2b8a1716826",
+ "code_commit": "eabcec6dd42e8fb75a5431a9eeeb4416349a4822",
+ "elapsed_seconds": 227,
+ "log": "logs/ppl_screen/ko_Q4base.log",
+ "base_logits_file": "data/ppl/screen_base_UD-Q4_K_XL_ko.kld",
+ "chunks": 580,
+ "n_ctx": 512,
+ "batch_size": 2048,
+ "n_seq": 4,
+ "n_expert": null,
+ "n_expert_used": null,
+ "memory_mib": {
+  "system_used_max": 42868,
+  "available_min": 81739,
+  "rss_max": 13462
+ },
+ "gpu_temp_max_c": 90,
+ "ppl": {
+  "value": 18.0516,
+  "uncertainty": 0.15722
+ },
+ "base_logits_bytes": 73455427060,
+ "base_logits_header": {
+  "n_ctx": 512,
+  "n_vocab": 248320,
+  "n_chunk": 580
+ }
+}

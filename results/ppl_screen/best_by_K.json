@@ -1,0 +1,6 @@
+{
+ "224": "wsum_pool_K224",
+ "192": "reap_pool_K192",
+ "160": "reap_pool_K160",
+ "128": "reap_pool_K128"
+}

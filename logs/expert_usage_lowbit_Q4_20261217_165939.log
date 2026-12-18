@@ -1,0 +1,75 @@
+# 2026-12-17 16:59:39 lowbit_Q4
+# model models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
+# /home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input wikitext2_train:txt:data/ppl/wikitext-2-raw/wiki.train.raw --ms-input ko_web:txt:calib/data/ko_web_calib.txt --ms-max-tokens 204800 --ms-chunk 2048
+0.00.621.351 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.621.359 W model has unused tensor blk.40.hc_attn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.621.369 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.621.398 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.621.400 W model has unused tensor blk.40.hc_ffn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.621.410 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.621.450 W model has unused tensor blk.40.attn_q.weight (size = 11534336 bytes) -- ignoring
+0.00.621.460 W model has unused tensor blk.40.attn_k.weight (size = 720896 bytes) -- ignoring
+0.00.621.469 W model has unused tensor blk.40.attn_v.weight (size = 720896 bytes) -- ignoring
+0.00.621.483 W model has unused tensor blk.40.attn_output.weight (size = 5767168 bytes) -- ignoring
+0.00.621.492 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.621.495 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.621.497 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.00.621.507 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.00.621.517 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.00.621.519 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.00.621.521 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.00.621.531 W model has unused tensor blk.40.ffn_down_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.621.550 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.621.559 W model has unused tensor blk.40.ffn_up_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.621.569 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.00.621.580 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.621.590 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.621.600 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.621.610 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 5767168 bytes) -- ignoring
+0.00.621.620 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.621.622 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.00.621.625 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.00.621.627 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 1441792 bytes) -- ignoring
+0.00.621.637 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 1441792 bytes) -- ignoring
+0.06.496.542 I cmn          init: llama threadpool init, n_threads = 20
+0.06.496.588 I moe-stats: arch=qwen4exp block_count=41 nextn=1 -> n_layer=40 n_expert=256 n_used=8 add_bos=0
+0.07.335.881 I moe-stats: group wikitext2_train (data/ppl/wikitext-2-raw/wiki.train.raw) 100 sequences
+0.48.458.657 I moe-stats: wikitext2_train 20/100 seq, 40960 tok, 41.1 s, 996 tok/s
+1.28.457.260 I moe-stats: wikitext2_train 40/100 seq, 81920 tok, 81.1 s, 1010 tok/s
+2.08.396.575 I moe-stats: wikitext2_train 60/100 seq, 122880 tok, 121.1 s, 1015 tok/s
+2.48.408.166 I moe-stats: wikitext2_train 80/100 seq, 163840 tok, 161.1 s, 1017 tok/s
+3.28.395.320 I moe-stats: wikitext2_train 100/100 seq, 204800 tok, 201.1 s, 1019 tok/s
+3.28.408.743 I moe-stats: group wikitext2_train done: 204800 tokens in 201.1 s
+3.44.065.817 I moe-stats: group ko_web (calib/data/ko_web_calib.txt) 100 sequences
+4.23.859.792 I moe-stats: ko_web 20/100 seq, 40960 tok, 39.8 s, 1029 tok/s
+5.03.825.843 I moe-stats: ko_web 40/100 seq, 81920 tok, 79.8 s, 1027 tok/s
+5.43.687.582 I moe-stats: ko_web 60/100 seq, 122880 tok, 119.6 s, 1027 tok/s
+6.23.438.380 I moe-stats: ko_web 80/100 seq, 163840 tok, 159.4 s, 1028 tok/s
+7.03.322.784 I moe-stats: ko_web 100/100 seq, 204800 tok, 199.3 s, 1028 tok/s
+7.03.335.717 I moe-stats: group ko_web done: 204800 tokens in 199.3 s
+7.03.344.998 I moe-stats: wrote results/expert_usage/lowbit/en_ko_204800_UD-Q4_K_XL.json (bad_ids=0 max|wsum-1|=2.91e-07 mismatched=0)
+	Command being timed: "/home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input wikitext2_train:txt:data/ppl/wikitext-2-raw/wiki.train.raw --ms-input ko_web:txt:calib/data/ko_web_calib.txt --ms-out results/expert_usage/lowbit/en_ko_204800_UD-Q4_K_XL.json --ms-max-tokens 204800 --ms-chunk 2048 -m models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 2048 -b 2048 -ub 512"
+	User time (seconds): 426.06
+	System time (seconds): 8.92
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:04.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 17152284
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 4979864
+	Voluntary context switches: 84543
+	Involuntary context switches: 4246
+	Swaps: 0
+	File system inputs: 1863888
+	File system outputs: 4960
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+끝: 2026-12-17 17:06:44 rc=0
+e8327e3d2eb7a65da4f77a145a6fe35628d0826c678187d1038ac23fcf831a22  results/expert_usage/lowbit/en_ko_204800_UD-Q4_K_XL.json

@@ -1,0 +1,39 @@
+# 2026-12-17 20:13:03 reap_pool_K192_used10 (quant, en)
+# tools/llama.cpp/build/bin/llama-perplexity -m models/pruned/screen/reap_pool_K192_used10_UD-Q4_K_XL.gguf -f data/ppl/wikitext-2-raw/wiki.test.raw -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 512 -b 2048 --chunks 580 --seed 1234 --ple models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf --kl-divergence-base data/ppl/screen_base_UD-Q4_K_XL_en.kld --kl-divergence
+/home/data/qwen4-compression/tools/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:117: CUDA error
+0.00.163.214 E CUDA error: out of memory
+0.00.163.219 E   current device: 0, in function ggml_cuda_init at /home/data/qwen4-compression/tools/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:467
+0.00.163.221 E   cudaSetDevice(physical_id)
+[New LWP 1385780]
+[New LWP 1385779]
+
+This GDB supports auto-downloading debuginfo from the following URLs:
+  <https://debuginfod.ubuntu.com>
+Enable debuginfod for this session? (y or [n]) [answered N; input not from terminal]
+Debuginfod has been disabled.
+To make this setting permanent, add 'set debuginfod enabled off' to .gdbinit.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/aarch64-linux-gnu/libthread_db.so.1".
+0x0000e9e4ce077a34 in __GI___wait4 (pid=1385785, stat_loc=0x0, options=0, usage=0x0) at ../sysdeps/unix/sysv/linux/wait4.c:30
+warning: 30	../sysdeps/unix/sysv/linux/wait4.c: 그런 파일이나 디렉터리가 없습니다
+#0  0x0000e9e4ce077a34 in __GI___wait4 (pid=1385785, stat_loc=0x0, options=0, usage=0x0) at ../sysdeps/unix/sysv/linux/wait4.c:30
+30	in ../sysdeps/unix/sysv/linux/wait4.c
+#1  0x0000e9e4cd533d54 in ggml_print_backtrace () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libggml-base.so.1
+#2  0x0000e9e4cd533efc in ggml_abort () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libggml-base.so.1
+#3  0x0000e9e4ca40013c in ggml_cuda_error(char const*, char const*, char const*, int, char const*) () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libggml-cuda.so.1
+#4  0x0000e9e4ca402fa8 in ggml_cuda_init() () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libggml-cuda.so.1
+#5  0x0000e9e4ca40311c in ggml_cuda_info() () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libggml-cuda.so.1
+#6  0x0000e9e4ca4069dc in ggml_backend_cuda_reg () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libggml-cuda.so.1
+#7  0x0000e9e4cd172b1c in get_reg() () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libggml.so.1
+#8  0x0000e9e4cd172eac in ggml_backend_reg_count () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libggml.so.1
+#9  0x0000e9e4cd82bf8c in llama_supports_gpu_offload () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libllama.so.1
+#10 0x0000e9e4cdc1dcdc in common_params_parser_init(common_params&, llama_example, void (*)(int, char**))::{lambda(common_params&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)#75}::_FUN(common_params&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&) () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libllama-common.so.1
+#11 0x0000e9e4cdc45894 in common_params_parse_ex(int, char**, common_params_context&) () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libllama-common.so.1
+#12 0x0000e9e4cdc49928 in common_params_parse(int, char**, common_params&, llama_example, void (*)(int, char**)) () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libllama-common.so.1
+#13 0x0000e9e4ce190088 in llama_perplexity(int, char**) () from /home/data/qwen4-compression/tools/llama.cpp/build/bin/libllama-perplexity-impl.so
+#14 0x0000e9e4cdfc84c4 in __libc_start_call_main (main=main@entry=0xbfc96c3c06c0 <main>, argc=argc@entry=24, argv=argv@entry=0xffffd7ab4c08) at ../sysdeps/nptl/libc_start_call_main.h:58
+warning: 58	../sysdeps/nptl/libc_start_call_main.h: 그런 파일이나 디렉터리가 없습니다
+#15 0x0000e9e4cdfc8598 in __libc_start_main_impl (main=0xbfc96c3c06c0 <main>, argc=24, argv=0xffffd7ab4c08, init=<optimized out>, fini=<optimized out>, rtld_fini=<optimized out>, stack_end=<optimized out>) at ../csu/libc-start.c:360
+warning: 360	../csu/libc-start.c: 그런 파일이나 디렉터리가 없습니다
+#16 0x0000bfc96c3c0730 in _start ()
+[Inferior 1 (process 1385764) detached]
