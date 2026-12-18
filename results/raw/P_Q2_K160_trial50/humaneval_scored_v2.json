@@ -1,0 +1,211 @@
+{
+ "samples_file": "/home/data/qwen4-compression/results/raw/P_Q2_K160_trial50/P_Q2_K160_trial50/samples_q4_humaneval_2026-12-18T12-14-47.357573.jsonl",
+ "sandbox_image": "spark-llm-sandbox:latest",
+ "sandbox_image_id": "sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d",
+ "timeout_s": 3.0,
+ "n": 50,
+ "passed": 0,
+ "pass_at_1": 0.0,
+ "items": {
+  "humaneval/HumanEval/0": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp9r_07cn8/prog.py\", line 279\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 311)\n"
+  },
+  "humaneval/HumanEval/1": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp_lc0ivjv/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/2": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp1noksmcp/prog.py\", line 29, in <module>\n    check(truncate_number)\n  File \"/tmp/tmp1noksmcp/prog.py\", line 25, in check\n    assert candidate(3.5) == 0.5\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/3": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp4jtftjan/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/4": {
+   "passed": false,
+   "error": "prog.py\", line 41, in <module>\n    check(mean_absolute_deviation)\n  File \"/tmp/tmp4x2du02m/prog.py\", line 36, in check\n    assert abs(candidate([1.0, 2.0, 3.0]) - 2.0/3.0) < 1e-6\n               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~\nTypeError: unsupported operand type(s) for -: 'NoneType' and 'float'\n"
+  },
+  "humaneval/HumanEval/5": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpcp70qxif/prog.py\", line 26, in <module>\n    check(intersperse)\n  File \"/tmp/tmpcp70qxif/prog.py\", line 22, in check\n    assert candidate([], 7) == []\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/6": {
+   "passed": false,
+   "error": "e 13\n    The user wants me to complete a Python function that parses nested parentheses. Let me think about what's needed here.\n                                                                                                           ^\nSyntaxError: unterminated string literal (detected at line 13)\n"
+  },
+  "humaneval/HumanEval/7": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpmji0pzs4/prog.py\", line 22\n    The function takes a list of strings and a substring, then returns only those strings that contain the substring.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/8": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpha0v83vr/prog.py\", line 15\n    Here's the complete Python function:\n        ^\nSyntaxError: unterminated string literal (detected at line 15)\n"
+  },
+  "humaneval/HumanEval/9": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpvihexr2y/prog.py\", line 35, in <module>\n    check(rolling_max)\n  File \"/tmp/tmpvihexr2y/prog.py\", line 30, in check\n    assert candidate([]) == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/10": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpbelh_tds/prog.py\", line 38, in <module>\n    check(make_palindrome)\n  File \"/tmp/tmpbelh_tds/prog.py\", line 32, in check\n    assert candidate('') == ''\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/11": {
+   "passed": false,
+   "error": " 11\n    The `string_xor` function takes two binary strings (each consisting only of 1s and 0s) and performs a binary XOR operation on them, returning the result as a single string.\n                                                                                ^\nSyntaxError: invalid decimal literal\n"
+  },
+  "humaneval/HumanEval/12": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpoddv5wpd/prog.py\", line 42, in <module>\n    check(longest)\n  File \"/tmp/tmpoddv5wpd/prog.py\", line 39, in check\n    assert candidate(['x', 'y', 'z']) == 'x'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/13": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpiakhqvjj/prog.py\", line 11\n    The user wants me to complete a Python function that returns a greatest common divisor of two integers. Let me think about what this function should do.\n        ^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/14": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp7h8so80m/prog.py\", line 10\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/15": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp_7f4658r/prog.py\", line 11\n    string_sequence(n) -> str:\n                       ^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/16": {
+   "passed": false,
+   "error": "  File \"/tmp/tmps50nup7d/prog.py\", line 11\n    import string = int\n                  ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/17": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpk_0g9dqy/prog.py\", line 50, in <module>\n    check(parse_music)\n  File \"/tmp/tmpk_0g9dqy/prog.py\", line 44, in check\n    assert candidate('') == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/18": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpusn3jya2/prog.py\", line 37, in <module>\n    check(how_many_times)\n  File \"/tmp/tmpusn3jya2/prog.py\", line 32, in check\n    assert candidate('', 'x') == 0\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/19": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp281gb4t9/prog.py\", line 37, in <module>\n    check(sort_numbers)\n  File \"/tmp/tmp281gb4t9/prog.py\", line 31, in check\n    assert candidate('') == ''\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/20": {
+   "passed": false,
+   "error": "l last):\n  File \"/tmp/tmpxy8m7gnj/prog.py\", line 41, in <module>\n    check(find_closest_elements)\n  File \"/tmp/tmpxy8m7gnj/prog.py\", line 34, in check\n    assert candidate([1.0, 2.0, 3.9, 4.0, 5.0, 2.2]) == (3.9, 4.0)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/21": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp4v77v7tu/prog.py\", line 37, in <module>\n    check(rescale_to_unit)\n  File \"/tmp/tmp4v77v7tu/prog.py\", line 31, in check\n    assert candidate([2.0, 49.9]) == [0.0, 1.0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/22": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpwsw_pqg9/prog.py\", line 36, in <module>\n    check(filter_integers)\n  File \"/tmp/tmpwsw_pqg9/prog.py\", line 32, in check\n    assert candidate([]) == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/23": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp5qqyr_u8/prog.py\", line 25, in <module>\n    check(strlen)\n  File \"/tmp/tmp5qqyr_u8/prog.py\", line 21, in check\n    assert candidate('') == 0\n           ^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/24": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp0e03037g/prog.py\", line 30, in <module>\n    check(largest_divisor)\n  File \"/tmp/tmp0e03037g/prog.py\", line 24, in check\n    assert candidate(3) == 1\n           ^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/25": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpw8d2hqeg/prog.py\", line 49, in <module>\n    check(factorize)\n  File \"/tmp/tmpw8d2hqeg/prog.py\", line 40, in check\n    assert candidate(2) == [2]\n           ^^^^^^^^^^^^\nTypeError: factorize() missing 1 required positional argument: 'int'\n"
+  },
+  "humaneval/HumanEval/26": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpmy6ltsts/prog.py\", line 34, in <module>\n    check(remove_duplicates)\n  File \"/tmp/tmpmy6ltsts/prog.py\", line 30, in check\n    assert candidate([]) == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/27": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpvoagpj03/prog.py\", line 9\n    flip_case(string: str) -> str:\n                    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/28": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmplsbvfegx/prog.py\", line 26, in <module>\n    check(concatenate)\n  File \"/tmp/tmplsbvfegx/prog.py\", line 22, in check\n    assert candidate([]) == ''\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/29": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmphgt6knrw/prog.py\", line 35, in <module>\n    check(filter_by_prefix)\n  File \"/tmp/tmphgt6knrw/prog.py\", line 32, in check\n    assert candidate([], 'john') == []\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/30": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpoe9bty5t/prog.py\", line 11\n    The function `get_positive(l_ list)` is not a standard Python function, and the snippet you provided appears to be a custom or hypothetical function definition rather than an existing Python API.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/31": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpfg_5px3c/prog.py\", line 21\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/32": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpw9orq583/prog.py\", line 26\n    This means it returns the value of `x` that makes the polynomial equal to zero.\n         ^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/33": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpu41bl6h1/prog.py\", line 13\n    def sort_third(l: list);\n                           ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/34": {
+   "passed": false,
+   "error": " provides the actual code implementation. The imports section includes any necessary dependencies or libraries that the function requires to operate correctly.\n                                                                           ^\nSyntaxError: unterminated string literal (detected at line 12)\n"
+  },
+  "humaneval/HumanEval/35": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpphpn5264/prog.py\", line 28, in <module>\n    check(max_element)\n  File \"/tmp/tmpphpn5264/prog.py\", line 25, in check\n    assert candidate([1, 2, 3]) == 3\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/36": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp1i5tzeku/prog.py\", line 39, in <module>\n    check(fizz_buzz)\n  File \"/tmp/tmp1i5tzeku/prog.py\", line 29, in check\n    assert candidate(50) == 0\n           ^^^^^^^^^^^^^\nTypeError: fizz_buzz() missing 1 required positional argument: 'int'\n"
+  },
+  "humaneval/HumanEval/37": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpl7iilyev/prog.py\", line 304\n    \"\"\"This function takes a list l and returns a list l' such that\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 322)\n"
+  },
+  "humaneval/HumanEval/38": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp8ttrhf1k/prog.py\", line 37, in <module>\n    check(decode_cyclic)\n  File \"/tmp/tmp8ttrhf1k/prog.py\", line 34, in check\n    assert candidate(encoded_str) == str\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/39": {
+   "passed": false,
+   "error": ", 20483502720500, 29496830720500, 42519031040500, 60857640960500, 87654328320500, 126116728320500, 181904346240500, 262144023040500, 377487360960500, 545259466240500, 819200803200500, 11914098405000500, 17293861605000500, 23592914605000500, 343710220050\n        ^^^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/40": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpf0hbr2az/prog.py\", line 39, in <module>\n    check(triples_sum_to_zero)\n  File \"/tmp/tmpf0hbr2az/prog.py\", line 28, in check\n    assert candidate([1, 3, 5, 0]) == False\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/41": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp0u9aslli/prog.py\", line 16\n    def car_race_collision(n: int);\n                                  ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/42": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp_rbhbwk9/prog.py\", line 21\n    def incr_list(l: list):\n    ^^^\nIndentationError: expected an indented block after function definition on line 19\n"
+  },
+  "humaneval/HumanEval/43": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpbupp3cxp/prog.py\", line 21\n    def pairs_sum_to_zero(l)\n                            ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/44": {
+   "passed": false,
+   "error": "hich might mean they're exponent multipliers.\n                                                                                                                                                                                             ^\nSyntaxError: unterminated string literal (detected at line 29)\n"
+  },
+  "humaneval/HumanEval/45": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpyfpe61xi/prog.py\", line 9\n    This will return the area of the triangle as 7.5.\n         ^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/46": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpq7cscgv2/prog.py\", line 19\n    The `fib4(n)` function is a recursive function that computes the n-th element of the fib4 sequence. The sequence is defined as follows:\n        ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/47": {
+   "passed": false,
+   "error": ", line 17\n    The first example has 5 elements: 3, 1, 2, 4, 5. The median (middle value) would be 3 since it's the 3rd element out of 5.\n                                                                                                  ^\nSyntaxError: unterminated string literal (detected at line 17)\n"
+  },
+  "humaneval/HumanEval/48": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpxk4dkb4m/prog.py\", line 25\n    Here's the complete Python function:\n        ^\nSyntaxError: unterminated string literal (detected at line 25)\n"
+  },
+  "humaneval/HumanEval/49": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp3h9eyyxj/prog.py\", line 17\n    import modp(n: int, p: int)\n               ^\nSyntaxError: invalid syntax\n"
+  }
+ }
+}
