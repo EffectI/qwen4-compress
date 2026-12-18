@@ -1,0 +1,8 @@
+P_Q2_K224: KV {'expert_count': 224, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+P_Q2_K192: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+P_Q2_K160: KV {'expert_count': 160, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+P_Q2_K128: KV {'expert_count': 128, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+P_IQ2XXS_K224: KV {'expert_count': 224, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+P_IQ2XXS_K192: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+P_IQ1S_K224: KV {'expert_count': 224, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+P_IQ1S_K192: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개

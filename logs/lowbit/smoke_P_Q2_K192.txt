@@ -1,0 +1,23 @@
+# 2026-12-18 11:14:20 smoke_P_Q2_K192
+## 기동 전 free -m
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608        4789       22138           1       98805      119818
+로딩 대기..... 준비됨
+로그: /home/data/qwen4-compression/logs/server_smoke_P_Q2_K192_20261218_111420.log
+## 서버 로그: /home/data/qwen4-compression/logs/server_smoke_P_Q2_K192_20261218_111420.log
+## 로그의 슬롯·전문가 수
+0.13.973.136 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 32768, kv_unified = 'false'
+## 기동 뒤 free -m
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608       32934        2224         376       91714       91673
+## 서버 RSS
+VmHWM:	12133032 kB
+VmRSS:	12133032 kB
+## /props
+{'model_path': 'models/pruned/P_Q2_K192/P_Q2_K192.gguf', 'total_slots': 4, 'build_info': 'b13004-a105b1924'}
+## 요청 (max_tokens 64)
+{"choices":[{"finish_reason":"stop","index":0,"message":{"role":"assistant","content":"대한민국의 수도는 **서울특별시**입니다.\n\n서울은 대한민국의 정치·경제·문화의 중심지이며, 청와대, 경복궁 등 다양한 역사적 유산과 현대적인 도시 풍경이 공존하는 국제 대도시입니다."}}],"created":1797592486,"model":"models/pruned/P_Q2_K192/P_Q2_K192.gguf","system_fingerprint":"b13004-a105b1924","object":"chat.completion","usage":{"completion_tokens":55,"prompt_tokens":31,"total_tokens":86,"prompt_tokens_details":{"cached_tokens":0}},"id":"chatcmpl-epS95lva48Af0yHxngHzxK5fSfGuYiia","timings":{"cache_n":0,"prompt_n":31,"prompt_ms":392.42,"prompt_per_token_ms":12.658709677419356,"prompt_per_second":78.99699301768514,"predicted_n":55,"predicted_ms":1018.56,"predicted_per_token_ms":18.862222222222222,"predicted_per_second":53.01602262016965}}
+## 요청 뒤 free -m
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608       33399        1655         376       91819       91208
+VmHWM:	12537428 kB

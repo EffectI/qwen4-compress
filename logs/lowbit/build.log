@@ -1,0 +1,37 @@
+[2026-12-18 10:06:55] P_Q4_K160: 하드 링크 ← models/pruned/screen/reap_pool_K160_UD-Q4_K_XL.gguf
+P_Q4_K160	16072154240	8139a56d716ffefcdf3963409949e99aa001f8b2c2e6807fc4b1e96377b0f8d6	합계 27592412480	(sha 재계산 21초)
+[2026-12-18 10:07:16] P_Q4_K128: 하드 링크 ← models/pruned/screen/reap_pool_K128_UD-Q4_K_XL.gguf
+P_Q4_K128	13387799680	ed30825cdcba7c686d9567a6e067e1ab3d3047ccd6a14155897ef52919946c0e	합계 24908057920	(sha 재계산 18초)
+[2026-12-18 10:07:33] P_Q2_K224: 자르기 (UD-Q2_K_XL, wsum_pool_K224)
+썼다: models/pruned/P_Q2_K224/P_Q2_K224.gguf.part 14005410944 B sha256 3ade171fd659580eb23d8ea32186fb8af74824a82ffe758d9f9836dfc26d7982 (26 s)
+남긴 전문가 목록: models/pruned/P_Q2_K224/kept_experts.json
+P_Q2_K224	14005410944	3ade171fd659580eb23d8ea32186fb8af74824a82ffe758d9f9836dfc26d7982	합계 25525669184	(sha 재계산 6초)
+[2026-12-18 10:08:06] P_Q2_K192: 자르기 (UD-Q2_K_XL, reap_pool_K192)
+썼다: models/pruned/P_Q2_K192/P_Q2_K192.gguf.part 12336077952 B sha256 ceec1c19c48405e776dbff6bde2f7fa64690b65e30b47a8a338f720ebd1fc3b7 (13 s)
+남긴 전문가 목록: models/pruned/P_Q2_K192/kept_experts.json
+P_Q2_K192	12336077952	ceec1c19c48405e776dbff6bde2f7fa64690b65e30b47a8a338f720ebd1fc3b7	합계 23856336192	(sha 재계산 6초)
+[2026-12-18 10:08:26] P_Q2_K160: 자르기 (UD-Q2_K_XL, reap_pool_K160)
+썼다: models/pruned/P_Q2_K160/P_Q2_K160.gguf.part 10666744960 B sha256 01feda3d36feb566ee71dab36d4e7beed548412adf79b6b0250b9d73e836d1ad (13 s)
+남긴 전문가 목록: models/pruned/P_Q2_K160/kept_experts.json
+P_Q2_K160	10666744960	01feda3d36feb566ee71dab36d4e7beed548412adf79b6b0250b9d73e836d1ad	합계 22187003200	(sha 재계산 5초)
+[2026-12-18 10:08:44] P_Q2_K128: 자르기 (UD-Q2_K_XL, reap_pool_K128)
+썼다: models/pruned/P_Q2_K128/P_Q2_K128.gguf.part 8997411968 B sha256 396ce8b8f64ef1dc988fdc1c1e7e5f6f4d03dafe2184015f3fc3780dc16aaff5 (12 s)
+남긴 전문가 목록: models/pruned/P_Q2_K128/kept_experts.json
+P_Q2_K128	8997411968	396ce8b8f64ef1dc988fdc1c1e7e5f6f4d03dafe2184015f3fc3780dc16aaff5	합계 20517670208	(sha 재계산 4초)
+[2026-12-18 10:09:00] P_IQ2XXS_K224: 자르기 (UD-IQ2_XXS, wsum_pool_K224)
+썼다: models/pruned/P_IQ2XXS_K224/P_IQ2XXS_K224.gguf.part 10215324800 B sha256 026f04e30c1ee97b9f034522d80526c5f35d6c7c86c02fa2a8358f395ee08040 (21 s)
+남긴 전문가 목록: models/pruned/P_IQ2XXS_K224/kept_experts.json
+P_IQ2XXS_K224	10215324800	026f04e30c1ee97b9f034522d80526c5f35d6c7c86c02fa2a8358f395ee08040	합계 21735583040	(sha 재계산 5초)
+[2026-12-18 10:09:26] P_IQ2XXS_K192: 자르기 (UD-IQ2_XXS, reap_pool_K192)
+썼다: models/pruned/P_IQ2XXS_K192/P_IQ2XXS_K192.gguf.part 9040919680 B sha256 b283fbe01d3e7eb33ce048c791f556afa6edd8584496ac6dcbdf97ca4e5e5f1c (11 s)
+남긴 전문가 목록: models/pruned/P_IQ2XXS_K192/kept_experts.json
+P_IQ2XXS_K192	9040919680	b283fbe01d3e7eb33ce048c791f556afa6edd8584496ac6dcbdf97ca4e5e5f1c	합계 20561177920	(sha 재계산 4초)
+[2026-12-18 10:09:42] P_IQ1S_K224: 자르기 (UD-IQ1_S, wsum_pool_K224)
+썼다: models/pruned/P_IQ1S_K224/P_IQ1S_K224.gguf.part 8329952384 B sha256 52ff03faaa56260cde981d46e94cc1a2775f469c900bf1a71c16bcf97678427e (18 s)
+남긴 전문가 목록: models/pruned/P_IQ1S_K224/kept_experts.json
+P_IQ1S_K224	8329952384	52ff03faaa56260cde981d46e94cc1a2775f469c900bf1a71c16bcf97678427e	합계 19850210624	(sha 재계산 4초)
+[2026-12-18 10:10:05] P_IQ1S_K192: 자르기 (UD-IQ1_S, reap_pool_K192)
+썼다: models/pruned/P_IQ1S_K192/P_IQ1S_K192.gguf.part 7394622592 B sha256 603ac21ef316e80cccf11976a2222ec9d04a051e9a35d8a12a68d794d688b96d (10 s)
+남긴 전문가 목록: models/pruned/P_IQ1S_K192/kept_experts.json
+P_IQ1S_K192	7394622592	603ac21ef316e80cccf11976a2222ec9d04a051e9a35d8a12a68d794d688b96d	합계 18914880832	(sha 재계산 3초)
+종료 코드 0

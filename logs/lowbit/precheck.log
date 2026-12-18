@@ -1,0 +1,30 @@
+P_Q4_K160 해시 조회 통과 [('P_Q4_K160.gguf', 16072154240, 'pruned/P_Q4_K160/P_Q4_K160.gguf', '8139a56d716f', '자체 생성', True), ('Qwen4-35B-A3B-engram-IQ4_NL.gguf', 11520258240, 'pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf', 'da740466adc6', 'yes', True)]
+   실행 ID P_Q4_K160 없음
+   실행 ID P_Q4_K160_trial50 없음
+P_Q4_K128 해시 조회 통과 [('P_Q4_K128.gguf', 13387799680, 'pruned/P_Q4_K128/P_Q4_K128.gguf', 'ed30825cdcba', '자체 생성', True), ('Qwen4-35B-A3B-engram-IQ4_NL.gguf', 11520258240, 'pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf', 'da740466adc6', 'yes', True)]
+   실행 ID P_Q4_K128 없음
+   실행 ID P_Q4_K128_trial50 없음
+P_Q2_K224 해시 조회 통과 [('P_Q2_K224.gguf', 14005410944, 'pruned/P_Q2_K224/P_Q2_K224.gguf', '3ade171fd659', '자체 생성', True), ('Qwen4-35B-A3B-engram-IQ4_NL.gguf', 11520258240, 'pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf', 'da740466adc6', 'yes', True)]
+   실행 ID P_Q2_K224 없음
+   실행 ID P_Q2_K224_trial50 없음
+P_Q2_K192 해시 조회 통과 [('P_Q2_K192.gguf', 12336077952, 'pruned/P_Q2_K192/P_Q2_K192.gguf', 'ceec1c19c484', '자체 생성', True), ('Qwen4-35B-A3B-engram-IQ4_NL.gguf', 11520258240, 'pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf', 'da740466adc6', 'yes', True)]
+   실행 ID P_Q2_K192 없음
+   실행 ID P_Q2_K192_trial50 없음
+P_Q2_K160 해시 조회 통과 [('P_Q2_K160.gguf', 10666744960, 'pruned/P_Q2_K160/P_Q2_K160.gguf', '01feda3d36fe', '자체 생성', True), ('Qwen4-35B-A3B-engram-IQ4_NL.gguf', 11520258240, 'pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf', 'da740466adc6', 'yes', True)]
+   실행 ID P_Q2_K160 없음
+   실행 ID P_Q2_K160_trial50 없음
+P_Q2_K128 해시 조회 통과 [('P_Q2_K128.gguf', 8997411968, 'pruned/P_Q2_K128/P_Q2_K128.gguf', '396ce8b8f64e', '자체 생성', True), ('Qwen4-35B-A3B-engram-IQ4_NL.gguf', 11520258240, 'pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf', 'da740466adc6', 'yes', True)]
+   실행 ID P_Q2_K128 없음
+   실행 ID P_Q2_K128_trial50 없음
+P_IQ2XXS_K224 해시 조회 통과 [('P_IQ2XXS_K224.gguf', 10215324800, 'pruned/P_IQ2XXS_K224/P_IQ2XXS_K224.gguf', '026f04e30c1e', '자체 생성', True), ('Qwen4-35B-A3B-engram-IQ4_NL.gguf', 11520258240, 'pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf', 'da740466adc6', 'yes', True)]
+   실행 ID P_IQ2XXS_K224 없음
+   실행 ID P_IQ2XXS_K224_trial50 없음
+P_IQ2XXS_K192 해시 조회 통과 [('P_IQ2XXS_K192.gguf', 9040919680, 'pruned/P_IQ2XXS_K192/P_IQ2XXS_K192.gguf', 'b283fbe01d3e', '자체 생성', True), ('Qwen4-35B-A3B-engram-IQ4_NL.gguf', 11520258240, 'pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf', 'da740466adc6', 'yes', True)]
+   실행 ID P_IQ2XXS_K192 없음
+   실행 ID P_IQ2XXS_K192_trial50 없음
+P_IQ1S_K224 해시 조회 통과 [('P_IQ1S_K224.gguf', 8329952384, 'pruned/P_IQ1S_K224/P_IQ1S_K224.gguf', '52ff03faaa56', '자체 생성', True), ('Qwen4-35B-A3B-engram-IQ4_NL.gguf', 11520258240, 'pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf', 'da740466adc6', 'yes', True)]
+   실행 ID P_IQ1S_K224 없음
+   실행 ID P_IQ1S_K224_trial50 없음
+P_IQ1S_K192 해시 조회 통과 [('P_IQ1S_K192.gguf', 7394622592, 'pruned/P_IQ1S_K192/P_IQ1S_K192.gguf', '603ac21ef316', '자체 생성', True), ('Qwen4-35B-A3B-engram-IQ4_NL.gguf', 11520258240, 'pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf', 'da740466adc6', 'yes', True)]
+   실행 ID P_IQ1S_K192 없음
+   실행 ID P_IQ1S_K192_trial50 없음

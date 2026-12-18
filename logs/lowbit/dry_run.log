@@ -1,0 +1,32 @@
+[2026-12-18 10:06:08] dry-run P_Q2_K224 (UD-Q2_K_XL, wsum_pool_K224)
+조각 2: 테이블만 있음 (['per_layer_token_embd.weight']) → 출력에 넣지 않음, 서버에서 --ple 로 지정
+arch=qwen4exp block_count=41 nextn=1 MoE층=40 expert_count 256->224 drop_mtp=True alignment=32
+텐서 881개 (전문가 텐서 160개, 원본 911개), KV 67개, 헤더 11004544 B, 예상 파일 크기 14005410944 B
+[2026-12-18 10:06:14] dry-run P_Q2_K192 (UD-Q2_K_XL, reap_pool_K192)
+조각 2: 테이블만 있음 (['per_layer_token_embd.weight']) → 출력에 넣지 않음, 서버에서 --ple 로 지정
+arch=qwen4exp block_count=41 nextn=1 MoE층=40 expert_count 256->192 drop_mtp=True alignment=32
+텐서 881개 (전문가 텐서 160개, 원본 911개), KV 67개, 헤더 11004544 B, 예상 파일 크기 12336077952 B
+[2026-12-18 10:06:19] dry-run P_Q2_K160 (UD-Q2_K_XL, reap_pool_K160)
+조각 2: 테이블만 있음 (['per_layer_token_embd.weight']) → 출력에 넣지 않음, 서버에서 --ple 로 지정
+arch=qwen4exp block_count=41 nextn=1 MoE층=40 expert_count 256->160 drop_mtp=True alignment=32
+텐서 881개 (전문가 텐서 160개, 원본 911개), KV 67개, 헤더 11004544 B, 예상 파일 크기 10666744960 B
+[2026-12-18 10:06:24] dry-run P_Q2_K128 (UD-Q2_K_XL, reap_pool_K128)
+조각 2: 테이블만 있음 (['per_layer_token_embd.weight']) → 출력에 넣지 않음, 서버에서 --ple 로 지정
+arch=qwen4exp block_count=41 nextn=1 MoE층=40 expert_count 256->128 drop_mtp=True alignment=32
+텐서 881개 (전문가 텐서 160개, 원본 911개), KV 67개, 헤더 11004544 B, 예상 파일 크기 8997411968 B
+[2026-12-18 10:06:30] dry-run P_IQ2XXS_K224 (UD-IQ2_XXS, wsum_pool_K224)
+조각 2: 테이블만 있음 (['per_layer_token_embd.weight']) → 출력에 넣지 않음, 서버에서 --ple 로 지정
+arch=qwen4exp block_count=41 nextn=1 MoE층=40 expert_count 256->224 drop_mtp=True alignment=32
+텐서 881개 (전문가 텐서 160개, 원본 911개), KV 67개, 헤더 11004544 B, 예상 파일 크기 10215324800 B
+[2026-12-18 10:06:35] dry-run P_IQ2XXS_K192 (UD-IQ2_XXS, reap_pool_K192)
+조각 2: 테이블만 있음 (['per_layer_token_embd.weight']) → 출력에 넣지 않음, 서버에서 --ple 로 지정
+arch=qwen4exp block_count=41 nextn=1 MoE층=40 expert_count 256->192 drop_mtp=True alignment=32
+텐서 881개 (전문가 텐서 160개, 원본 911개), KV 67개, 헤더 11004544 B, 예상 파일 크기 9040919680 B
+[2026-12-18 10:06:41] dry-run P_IQ1S_K224 (UD-IQ1_S, wsum_pool_K224)
+조각 2: 테이블만 있음 (['per_layer_token_embd.weight']) → 출력에 넣지 않음, 서버에서 --ple 로 지정
+arch=qwen4exp block_count=41 nextn=1 MoE층=40 expert_count 256->224 drop_mtp=True alignment=32
+텐서 881개 (전문가 텐서 160개, 원본 911개), KV 67개, 헤더 11004544 B, 예상 파일 크기 8329952384 B
+[2026-12-18 10:06:46] dry-run P_IQ1S_K192 (UD-IQ1_S, reap_pool_K192)
+조각 2: 테이블만 있음 (['per_layer_token_embd.weight']) → 출력에 넣지 않음, 서버에서 --ple 로 지정
+arch=qwen4exp block_count=41 nextn=1 MoE층=40 expert_count 256->192 drop_mtp=True alignment=32
+텐서 881개 (전문가 텐서 160개, 원본 911개), KV 67개, 헤더 11004544 B, 예상 파일 크기 7394622592 B

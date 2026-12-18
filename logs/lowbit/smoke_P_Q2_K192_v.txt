@@ -1,0 +1,42 @@
+# 2026-12-18 11:15:39 smoke_P_Q2_K192_v
+## 기동 전 free -m
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608        5496       29556           1       91446      119111
+로딩 대기.. 준비됨
+로그: /home/data/qwen4-compression/logs/server_smoke_P_Q2_K192_v_20261218_111539.log
+## 서버 로그: /home/data/qwen4-compression/logs/server_smoke_P_Q2_K192_v_20261218_111539.log
+## 로그의 슬롯·전문가 수
+# /home/data/qwen4-compression/tools/llama.cpp/build/bin/llama-server -m models/pruned/P_Q2_K192/P_Q2_K192.gguf -ngl 999 -fa on --jinja -c 131072 -np 4 -ot per_layer_token_embd=CPU --reasoning off --seed 1234 --temp 0 --host 127.0.0.1 --port 8090 --metrics --ple models/pruned/P_Q2_K192/Qwen4-35B-A3B-engram-IQ4_NL.gguf
+0.00.355.051 I llama_model_loader: - kv  19:                      qwen4exp.expert_count u32              = 192
+0.00.492.220 I print_info: n_layer               = 40
+0.00.492.252 I print_info: n_expert              = 192
+0.00.492.253 I print_info: n_expert_used         = 8
+0.00.492.253 I print_info: n_expert_groups       = 0
+0.00.492.578 D create_tensor: loading tensor per_layer_token_embd.weight
+0.00.492.586 D tensor per_layer_token_embd.weight (10986 MiB iq4_nl) buffer type overridden to CPU
+0.00.492.593 D create_tensor: loading tensor per_layer_token_embd.scale
+0.00.501.419 D done_getting_tensors: tensor 'per_layer_token_embd.weight' (iq4_nl) (and 0 others) cannot be used with preferred buffer type CUDA_Host, using CPU instead
+0.00.600.215 I llama_model_loader: - kv  19:                      qwen4exp.expert_count u32              = 192
+0.00.719.792 I print_info: n_layer               = 40
+0.00.719.811 I print_info: n_expert              = 192
+0.00.719.812 I print_info: n_expert_used         = 8
+0.00.719.812 I print_info: n_expert_groups       = 0
+0.00.720.082 D create_tensor: loading tensor per_layer_token_embd.weight
+0.00.720.094 D tensor per_layer_token_embd.weight (10986 MiB iq4_nl) buffer type overridden to CPU
+0.00.720.096 D create_tensor: loading tensor per_layer_token_embd.scale
+0.00.729.233 D done_getting_tensors: tensor 'per_layer_token_embd.weight' (iq4_nl) (and 0 others) cannot be used with preferred buffer type CUDA_Host, using CPU instead
+0.04.691.861 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 32768, kv_unified = 'false'
+## 기동 뒤 free -m
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608       32092        3808         376       90207       92516
+## 서버 RSS
+VmHWM:	12141416 kB
+VmRSS:	12141416 kB
+## /props
+{'model_path': 'models/pruned/P_Q2_K192/P_Q2_K192.gguf', 'total_slots': 4, 'build_info': 'b13004-a105b1924'}
+## 요청 (max_tokens 64)
+{"choices":[{"finish_reason":"stop","index":0,"message":{"role":"assistant","content":"대한민국의 수도는 **서울특별시**입니다.\n\n서울은 대한민국의 정치·경제·문화의 중심지이며, 청와대, 경복궁 등 다양한 역사적 유산과 현대적인 도시 풍경이 공존하는 국제 대도시입니다."}}],"created":1797592556,"model":"models/pruned/P_Q2_K192/P_Q2_K192.gguf","system_fingerprint":"b13004-a105b1924","object":"chat.completion","usage":{"completion_tokens":55,"prompt_tokens":31,"total_tokens":86,"prompt_tokens_details":{"cached_tokens":0}},"id":"chatcmpl-B6pGORbsW7mgQxrj8BolR6pWqzOZUaGv","timings":{"cache_n":0,"prompt_n":31,"prompt_ms":295.148,"prompt_per_token_ms":9.520903225806453,"prompt_per_second":105.032051716427,"predicted_n":55,"predicted_ms":876.654,"predicted_per_token_ms":16.234333333333332,"predicted_per_second":61.597848181836845}}
+## 요청 뒤 free -m
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608       32539        3362         376       90207       92069
+VmHWM:	12545828 kB

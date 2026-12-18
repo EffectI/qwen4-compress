@@ -1,0 +1,18 @@
+[2026-12-18 10:05:25] 테이블 조각 inode·링크 수
+3146462 1 11520258240 models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf
+5899643 7 11520258240 models/Qwen4-35B-A3B-GGUF/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00002-of-00002.gguf
+5899643 7 11520258240 models/Qwen4-35B-A3B-GGUF/UD-IQ2_XXS/Qwen4-35B-A3B-UD-IQ2_XXS-00002-of-00002.gguf
+5899643 7 11520258240 models/Qwen4-35B-A3B-GGUF/UD-IQ1_S/Qwen4-35B-A3B-UD-IQ1_S-00002-of-00002.gguf
+4481885 1 11520258240 models/pruned/REAP128_UD-Q4_K_XL/Qwen4-35B-A3B-engram-IQ4_NL.gguf
+[2026-12-18 10:05:25] 전체 cmp: UD-Q4_K_XL 둘째 조각 ↔ UD-Q2_K_XL 둘째 조각
+같음
+[2026-12-18 10:05:44] 전체 cmp: UD-Q4_K_XL 둘째 조각 ↔ UD-IQ2_XXS 둘째 조각
+같음
+[2026-12-18 10:05:52] 전체 cmp: UD-Q4_K_XL 둘째 조각 ↔ UD-IQ1_S 둘째 조각
+같음
+[2026-12-18 10:05:55] 헤더(앞 192B) 차이: UD-Q2_K_XL 둘째 조각 ↔ 단일 테이블 (cmp -l: 오프셋 8진 값)
+                 45   1   0
+                 70   2   1
+                103 220 162
+[2026-12-18 10:05:55] 헤더 뒤 cmp (-i 192): UD-Q2_K_XL 둘째 조각 ↔ 단일 테이블
+같음
