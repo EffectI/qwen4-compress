@@ -1,0 +1,211 @@
+{
+ "samples_file": "/home/data/qwen4-compression/results/raw/P_Q4_K160_trial50/P_Q4_K160_trial50/samples_q4_humaneval_2026-12-18T16-40-24.514922.jsonl",
+ "sandbox_image": "spark-llm-sandbox:latest",
+ "sandbox_image_id": "sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d",
+ "timeout_s": 3.0,
+ "n": 50,
+ "passed": 0,
+ "pass_at_1": 0.0,
+ "items": {
+  "humaneval/HumanEval/0": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp_wqm7hfa/prog.py\", line 24\n    Signature:\n              ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/1": {
+   "passed": false,
+   "error": "  File \"/tmp/tmph9hjhu8s/prog.py\", line 13\n    Thinking of a fun Python katakana problem, let me work through it.\n             ^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/2": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpwsx33zgu/prog.py\", line 1354\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 1369)\n"
+  },
+  "humaneval/HumanEval/3": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpyo9rkr_m/prog.py\", line 43, in <module>\n    check(below_zero)\n  File \"/tmp/tmpyo9rkr_m/prog.py\", line 36, in check\n    assert candidate([]) == False\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/4": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpwxwemorl/prog.py\", line 27\n    The function takes a list of input numbers and calculates the Mean Absolute Deviation (MAD) around the mean of this dataset.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/5": {
+   "passed": false,
+   "error": "    The function works by taking the input list of numbers and the delimiter, and then interleaving the delimiter between each pair of numbers. For example, if the input list is [1, 2, 3] and the delimiter is 4, the function will produce [1, 4, 2, 4, 3].\n        ^^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/6": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp8q3lrnac/prog.py\", line 25\n    Parameters:\n               ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/7": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpdp9oy4lp/prog.py\", line 36\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 53)\n"
+  },
+  "humaneval/HumanEval/8": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpx1qqb_35/prog.py\", line 35\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 51)\n"
+  },
+  "humaneval/HumanEval/9": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpjerym3sj/prog.py\", line 325\n    \"\"\" From a given list of integers, generate a list\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 340)\n"
+  },
+  "humaneval/HumanEval/10": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp5xy4pv6c/prog.py\", line 37, in <module>\n    check(make_palindrome)\n  File \"/tmp/tmp5xy4pv6c/prog.py\", line 31, in check\n    assert candidate('') == ''\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/11": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpy2bzx795/prog.py\", line 45, in <module>\n    check(string_xor)\n  File \"/tmp/tmpy2bzx795/prog.py\", line 41, in check\n    assert candidate('111000', '101010') == '010010'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/12": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpwei1m_sg/prog.py\", line 41, in <module>\n    check(longest)\n  File \"/tmp/tmpwei1m_sg/prog.py\", line 38, in check\n    assert candidate(['x', 'y', 'z']) == 'x'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/13": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp1y9opbgg/prog.py\", line 11, in <module>\n    import a, b\nModuleNotFoundError: No module named 'a'\n"
+  },
+  "humaneval/HumanEval/14": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpv3jf9ri5/prog.py\", line 12\n    Here's the function:\n        ^\nSyntaxError: unterminated string literal (detected at line 12)\n"
+  },
+  "humaneval/HumanEval/15": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp4pep31sc/prog.py\", line 12\n    The function `string_sequence(n, int)` takes an integer `n` as input and returns a string containing space-delimited numbers starting from 0 up to `n` inclusive.\n        ^^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/16": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpnsqcu_5m/prog.py\", line 11\n    The snippet you provided is a specification for a function, not a Python code block. To complete it, I need to write the actual Python code that implements the described behavior.\n        ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/17": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpsaex35ak/prog.py\", line 20\n    Here's a legend:\n        ^\nSyntaxError: unterminated string literal (detected at line 20)\n"
+  },
+  "humaneval/HumanEval/18": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpr2thad71/prog.py\", line 23\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 39)\n"
+  },
+  "humaneval/HumanEval/19": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpyjb4yjqp/prog.py\", line 338\n    \"\"\" Input is a space-delimited string of numberals from 'zero' to 'nine'.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 355)\n"
+  },
+  "humaneval/HumanEval/20": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpv00bthjc/prog.py\", line 15\n    - Example 1: `[1.0, 2.0, 3.0, 4.0, 5.0, 2.2]` → returns `(2.0, 2.2)` because 2.0 and 2.2 are closest (gap of 0.2)\n                                                  ^\nSyntaxError: invalid character '→' (U+2192)\n"
+  },
+  "humaneval/HumanEval/21": {
+   "passed": false,
+   "error": " mapping the original values onto a new scale where 0 is the minimum and 1 is the maximum.\n                                                                                                                                                ^\nSyntaxError: unterminated string literal (detected at line 24)\n"
+  },
+  "humaneval/HumanEval/22": {
+   "passed": false,
+   "error": "uested function is a Python utility that filters a list of values to extract only integers. Here's the complete implementation:\n                                                                                                           ^\nSyntaxError: unterminated string literal (detected at line 12)\n"
+  },
+  "humaneval/HumanEval/23": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpa_1d5sna/prog.py\", line 27\n    Here's my implementation:\n        ^\nSyntaxError: unterminated string literal (detected at line 27)\n"
+  },
+  "humaneval/HumanEval/24": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpbwmjvf7p/prog.py\", line 9\n    import 1\n           ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/25": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpqn8cij9r/prog.py\", line 394\n    \"\"\" Return list of prime factors of given integer in the order from smallest to largest.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 420)\n"
+  },
+  "humaneval/HumanEval/26": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpyjsgkjz5/prog.py\", line 13\n    Here's the complete function:\n        ^\nSyntaxError: unterminated string literal (detected at line 13)\n"
+  },
+  "humaneval/HumanEval/27": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpmitj54xa/prog.py\", line 9\n    flip_case(string: str) -> str:\n                    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/28": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpbk59rzak/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/29": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmphiqkpoog/prog.py\", line 34, in <module>\n    check(filter_by_prefix)\n  File \"/tmp/tmphiqkpoog/prog.py\", line 31, in check\n    assert candidate([], 'john') == []\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/30": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpxyu3knpp/prog.py\", line 12, in <module>\n    get_positive(l, list)\n                 ^\nNameError: name 'l' is not defined\n"
+  },
+  "humaneval/HumanEval/31": {
+   "passed": false,
+   "error": "ded is a Python function signature from the `PythonPython` package (a Python interpreter written entirely in Python). The `is_prime(n)` function is a recursive function that, when called, returns a boolean value based on whether the input number is prime.\n        ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/32": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp0fg23qmg/prog.py\", line 312\n    \"\"\" xs are coefficients of a polynomial.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 341)\n"
+  },
+  "humaneval/HumanEval/33": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp9dam63fp/prog.py\", line 14\n    This function takes a list l and returns a list l' such that\n                                                     ^\nSyntaxError: unterminated string literal (detected at line 14)\n"
+  },
+  "humaneval/HumanEval/34": {
+   "passed": false,
+   "error": " returning all elements sorted, but the unique ones are highlighted? Or maybe it's returning only the unique elements?\n                                                                                                                    ^\nSyntaxError: unterminated string literal (detected at line 24)\n"
+  },
+  "humaneval/HumanEval/35": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpd85xek5l/prog.py\", line 11, in <module>\n    import max_element\nModuleNotFoundError: No module named 'max_element'\n"
+  },
+  "humaneval/HumanEval/36": {
+   "passed": false,
+   "error": "one 7... unless it's counting something else). For 79, there are three 7s?\n                                                                                                                                                                                                    ^\nSyntaxError: unmatched ')'\n"
+  },
+  "humaneval/HumanEval/37": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp13difi95/prog.py\", line 24\n    l': sorted_list\n     ^\nSyntaxError: unterminated string literal (detected at line 24)\n"
+  },
+  "humaneval/HumanEval/38": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpymcal01o/prog.py\", line 19\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/39": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp3z0woima/prog.py\", line 19\n    n is the number of the Fibonacci number that prime_fib returns.\n             ^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/40": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp_rs3k6i7/prog.py\", line 39, in <module>\n    check(triples_sum_to_zero)\n  File \"/tmp/tmp_rs3k6i7/prog.py\", line 28, in check\n    assert candidate([1, 3, 5, 0]) == False\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/41": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp8kryzc5x/prog.py\", line 18\n    Let's break down the problem:\n       ^\nSyntaxError: unterminated string literal (detected at line 18)\n"
+  },
+  "humaneval/HumanEval/42": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2na0r1jj/prog.py\", line 43\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 56)\n"
+  },
+  "humaneval/HumanEval/43": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp9sorz_9k/prog.py\", line 20\n    import pairs_sum_to_zero(l)\n                            ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/44": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpg6n4cmlp/prog.py\", line 15\n    change_base(x: int, base: int):\n                 ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/45": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpjuqsjfdn/prog.py\", line 14\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 27)\n"
+  },
+  "humaneval/HumanEval/46": {
+   "passed": false,
+   "error": "he previous four elements' contributions. Let me think through this carefully.\n                                                                                                                                                            ^\nSyntaxError: unterminated string literal (detected at line 19)\n"
+  },
+  "humaneval/HumanEval/47": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp02yjgwdh/prog.py\", line 11\n    I cannot fulfill this request.\n      ^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/48": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2ahq4jbc/prog.py\", line 16\n    import is_palindrome(text, str)\n                        ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/49": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp3mhpa5br/prog.py\", line 33, in <module>\n    check(modp)\n  File \"/tmp/tmp3mhpa5br/prog.py\", line 24, in check\n    assert candidate(3, 5) == 3\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  }
+ }
+}
