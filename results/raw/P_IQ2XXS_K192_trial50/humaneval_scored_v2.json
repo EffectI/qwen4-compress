@@ -1,0 +1,211 @@
+{
+ "samples_file": "/home/data/qwen4-compression/results/raw/P_IQ2XXS_K192_trial50/P_IQ2XXS_K192_trial50/samples_q4_humaneval_2026-12-18T14-46-48.222288.jsonl",
+ "sandbox_image": "spark-llm-sandbox:latest",
+ "sandbox_image_id": "sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d",
+ "timeout_s": 3.0,
+ "n": 50,
+ "passed": 0,
+ "pass_at_1": 0.0,
+ "items": {
+  "humaneval/HumanEval/0": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpt_c8b_mf/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/1": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2asfv27t/prog.py\", line 305\n    \"\"\" Input to this function is a string containing multiple groups of nested parentheses. Your goal is to\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 328)\n"
+  },
+  "humaneval/HumanEval/2": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpjjp2osoq/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/3": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpzgc8ed1i/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/4": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpnrj6p9q4/prog.py\", line 334\n    \"\"\" For a given list of input numbers, calculate Mean Absolute Deviation\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 350)\n"
+  },
+  "humaneval/HumanEval/5": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpxtjytiq6/prog.py\", line 24\n    Insert a number 'delimeter' between every two consecutive elements of input list `numbers'\n                                                                                             ^\nSyntaxError: unterminated string literal (detected at line 24)\n"
+  },
+  "humaneval/HumanEval/6": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp4ndog5e7/prog.py\", line 313\n    \"\"\" Input to this function is a string represented multiple groups for nested parentheses separated by spaces.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 332)\n"
+  },
+  "humaneval/HumanEval/7": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpi9n54hed/prog.py\", line 332\n    \"\"\" Filter an input list of strings only for ones that contain given substring\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 351)\n"
+  },
+  "humaneval/HumanEval/8": {
+   "passed": false,
+   "error": "  File \"/tmp/tmppvhfsnnv/prog.py\", line 225\n    def sum_product = {\n                      ^\nSyntaxError: too many nested parentheses\n"
+  },
+  "humaneval/HumanEval/9": {
+   "passed": false,
+   "error": "ans we're looking at the list sequentially and determining what the highest value is at each point.\n                                                                                                                                       ^\nSyntaxError: unterminated string literal (detected at line 11)\n"
+  },
+  "humaneval/HumanEval/10": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp4j334igl/prog.py\", line 21\n    import None\n           ^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/11": {
+   "passed": false,
+   "error": "hing else. Let me just implement: XOR of 0 and 0 = 0, XOR of 1 and 1 = 1, XOR of 0 and 1 = 0.\n                                                                                              ^\nSyntaxError: leading zeros in decimal integer literals are not permitted; use an 0o prefix for octal integers\n"
+  },
+  "humaneval/HumanEval/12": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp7907tfaq/prog.py\", line 488\n    \"\"\" Out of list of strings, return the longest one. Return the first one in\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 502)\n"
+  },
+  "humaneval/HumanEval/13": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpfg4le5k9/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/14": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2s4vdl2r/prog.py\", line 10\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/15": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpby6jgkiy/prog.py\", line 421\n    \"\"\" Return a string containing space-delimited numbers starting from 0 upto\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 435)\n"
+  },
+  "humaneval/HumanEval/16": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpmnwre53n/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/17": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp03srwaf8/prog.py\", line 338\n    \"\"\" Input to this function is a string representing musical notes in\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 354)\n"
+  },
+  "humaneval/HumanEval/18": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp1rz1v9cm/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/19": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2vtl5trm/prog.py\", line 297\n    \"\"\" Input is a space-delimited string of numberals from 'zero' to 'nine'.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 314)\n"
+  },
+  "humaneval/HumanEval/20": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpu4xu4sof/prog.py\", line 226\n    \"\"\" From a supplied list of numbers (of length at least\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 243)\n"
+  },
+  "humaneval/HumanEval/21": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpqfczpxaj/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/22": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpccjpisho/prog.py\", line 24\n    def filter_integers(values: List[Any) -> List[int]:\n                                        ^\nSyntaxError: closing parenthesis ')' does not match opening parenthesis '['\n"
+  },
+  "humaneval/HumanEval/23": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpd6qpetqx/prog.py\", line 693\n    \"\"\" Return length of given\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 707)\n"
+  },
+  "humaneval/HumanEval/24": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp1e1hjmaj/prog.py\", line 9\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/25": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpzzq4fx4b/prog.py\", line 373\n    \"\"\" Return list of prime factors of given integer in the\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 392)\n"
+  },
+  "humaneval/HumanEval/26": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpht2g2s3_/prog.py\", line 11\n    I need to write a function that takes a list of integers and removes duplicates while preserving the original order. Let me think through the logic:\n      ^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/27": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpkjbzj525/prog.py\", line 9\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/28": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp_t8_bjka/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/29": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpqlgkx7tu/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/30": {
+   "passed": false,
+   "error": "  File \"/tmp/tmppvhwwa9y/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/31": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpggdh2yqk/prog.py\", line 652\n    \"\"\"Return true if a given number is prime, and false otherwise.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 675)\n"
+  },
+  "humaneval/HumanEval/32": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpyjyzk4fx/prog.py\", line 25\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/33": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp3gs0ls34/prog.py\", line 15\n    Example 1: [1, 2, 3] → [1, 2, 3] (no change, so 1, 2, 3 are not divisible by three)\n                         ^\nSyntaxError: invalid character '→' (U+2192)\n"
+  },
+  "humaneval/HumanEval/34": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2gkcxxxk/prog.py\", line 289\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 300)\n"
+  },
+  "humaneval/HumanEval/35": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpldgerx77/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/36": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp_0w3dj9u/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/37": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpceqshnus/prog.py\", line 15\n    - For `[1, 2, 3]`, the output is `[1, 2, 3]` — no change because there are no even indices to sort.\n                                                 ^\nSyntaxError: invalid character '—' (U+2014)\n"
+  },
+  "humaneval/HumanEval/38": {
+   "passed": false,
+   "error": "recent call last):\n  File \"/tmp/tmpxo6jgx8f/prog.py\", line 55, in <module>\n    check(decode_cyclic)\n  File \"/tmp/tmpxo6jgx8f/prog.py\", line 51, in check\n    encoded_str = encode_cyclic(str)\n                  ^^^^^^^^^^^^^^^^^^\nTypeError: encode_cyclic() missing 1 required positional argument: 'str'\n"
+  },
+  "humaneval/HumanEval/39": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp4qs49hqg/prog.py\", line 18\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/40": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp64ovcsg2/prog.py\", line 21\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/41": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpal1v31uw/prog.py\", line 50, in <module>\n    check(car_race_collision)\n  File \"/tmp/tmpal1v31uw/prog.py\", line 43, in check\n    assert candidate(2) == 4\n           ^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/42": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpnbwokem1/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/43": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpmhdskjao/prog.py\", line 21\n    - [1, 3, 5, 0] → False (no pair sums to zero)\n                   ^\nSyntaxError: invalid character '→' (U+2192)\n"
+  },
+  "humaneval/HumanEval/44": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp47llvgwg/prog.py\", line 15\n    I'll analyze the examples to understand the pattern. Looking at the examples:\n     ^\nSyntaxError: unterminated string literal (detected at line 15)\n"
+  },
+  "humaneval/HumanEval/45": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpo051dpj_/prog.py\", line 9\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/46": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpth7czf8g/prog.py\", line 21\n    - `fib4(5)` → 4\n                ^\nSyntaxError: invalid character '→' (U+2192)\n"
+  },
+  "humaneval/HumanEval/47": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp9jg5t9ro/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/48": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpqc41fraq/prog.py\", line 666\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 687)\n"
+  },
+  "humaneval/HumanEval/49": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpwmgt1oyf/prog.py\", line 17\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  }
+ }
+}
