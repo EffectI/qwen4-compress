@@ -1,0 +1,273 @@
+{
+ "config_runs": [
+  "P5_Q2_K128_reap_pool5c_trial50"
+ ],
+ "baseline_runs": [
+  "baseline_BF16_run1",
+  "baseline_BF16_run2"
+ ],
+ "limit": 50,
+ "margin": 0.9,
+ "bootstrap": {
+  "B": 10000,
+  "seed": 20261206,
+  "interval": "percentile",
+  "paired": true,
+  "stratified_by_benchmark": true
+ },
+ "primary": {
+  "retention": 0.8343195266272188,
+  "ci": [
+   0.7761129696345856,
+   0.8944143618056661
+  ],
+  "level": 0.95,
+  "verdict": "불합격",
+  "ci95": [
+   0.7761129696345856,
+   0.8944143618056661
+  ],
+  "point_criterion_met": false,
+  "config_mean": 0.705,
+  "baseline_mean": 0.8450000000000001,
+  "per_benchmark": {
+   "mmlu_pro": {
+    "n": 50,
+    "config": 0.54,
+    "baseline": 0.68,
+    "retention": 0.7941176470588235,
+    "ci95": [
+     0.6133333333333334,
+     0.9863013698630136
+    ],
+    "below_80": true
+   },
+   "gsm8k": {
+    "n": 50,
+    "config": 0.96,
+    "baseline": 0.98,
+    "retention": 0.9795918367346939,
+    "ci95": [
+     0.9375000000000001,
+     1.0
+    ],
+    "below_80": false
+   },
+   "kmmlu": {
+    "n": 50,
+    "config": 0.36,
+    "baseline": 0.74,
+    "retention": 0.48648648648648646,
+    "ci95": [
+     0.3157894736842105,
+     0.6666666666666667
+    ],
+    "below_80": true
+   },
+   "humaneval": {
+    "n": 50,
+    "config": 0.96,
+    "baseline": 0.98,
+    "retention": 0.9795918367346939,
+    "ci95": [
+     0.9375000000000001,
+     1.0
+    ],
+    "below_80": false
+   }
+  }
+ },
+ "failures_counted_wrong": {
+  "config": {},
+  "baseline": {
+   "gsm8k": 1
+  }
+ },
+ "sensitivity_last_match": {
+  "retention": 0.8343195266272188,
+  "ci": [
+   0.7761129696345856,
+   0.8944143618056661
+  ],
+  "level": 0.95,
+  "verdict": "불합격",
+  "ci95": [
+   0.7761129696345856,
+   0.8944143618056661
+  ],
+  "point_criterion_met": false,
+  "config_mean": 0.705,
+  "baseline_mean": 0.8450000000000001,
+  "per_benchmark": {
+   "mmlu_pro": {
+    "n": 50,
+    "config": 0.54,
+    "baseline": 0.68,
+    "retention": 0.7941176470588235,
+    "ci95": [
+     0.6133333333333334,
+     0.9863013698630136
+    ],
+    "below_80": true
+   },
+   "gsm8k": {
+    "n": 50,
+    "config": 0.96,
+    "baseline": 0.98,
+    "retention": 0.9795918367346939,
+    "ci95": [
+     0.9375000000000001,
+     1.0
+    ],
+    "below_80": false
+   },
+   "kmmlu": {
+    "n": 50,
+    "config": 0.36,
+    "baseline": 0.74,
+    "retention": 0.48648648648648646,
+    "ci95": [
+     0.3157894736842105,
+     0.6666666666666667
+    ],
+    "below_80": true
+   },
+   "humaneval": {
+    "n": 50,
+    "config": 0.96,
+    "baseline": 0.98,
+    "retention": 0.9795918367346939,
+    "ci95": [
+     0.9375000000000001,
+     1.0
+    ],
+    "below_80": false
+   }
+  }
+ },
+ "sensitivity_no_strip": {
+  "retention": 0.8367952522255193,
+  "ci": [
+   0.7777777777777778,
+   0.8978359764958614
+  ],
+  "level": 0.95,
+  "verdict": "불합격",
+  "ci95": [
+   0.7777777777777778,
+   0.8978359764958614
+  ],
+  "point_criterion_met": false,
+  "config_mean": 0.705,
+  "baseline_mean": 0.8424999999999999,
+  "per_benchmark": {
+   "mmlu_pro": {
+    "n": 50,
+    "config": 0.54,
+    "baseline": 0.67,
+    "retention": 0.8059701492537313,
+    "ci95": [
+     0.619718309859155,
+     1.0153846153846153
+    ],
+    "below_80": false
+   },
+   "gsm8k": {
+    "n": 50,
+    "config": 0.96,
+    "baseline": 0.98,
+    "retention": 0.9795918367346939,
+    "ci95": [
+     0.9375000000000001,
+     1.0
+    ],
+    "below_80": false
+   },
+   "kmmlu": {
+    "n": 50,
+    "config": 0.36,
+    "baseline": 0.74,
+    "retention": 0.48648648648648646,
+    "ci95": [
+     0.3157894736842105,
+     0.6666666666666667
+    ],
+    "below_80": true
+   },
+   "humaneval": {
+    "n": 50,
+    "config": 0.96,
+    "baseline": 0.98,
+    "retention": 0.9795918367346939,
+    "ci95": [
+     0.9375000000000001,
+     1.0
+    ],
+    "below_80": false
+   }
+  }
+ },
+ "sensitivity_baseline_failures_correct": {
+  "retention": 0.831858407079646,
+  "ci": [
+   0.7736389684813755,
+   0.8921304621078544
+  ],
+  "level": 0.95,
+  "verdict": "불합격",
+  "ci95": [
+   0.7736389684813755,
+   0.8921304621078544
+  ],
+  "point_criterion_met": false,
+  "config_mean": 0.705,
+  "baseline_mean": 0.8475,
+  "per_benchmark": {
+   "mmlu_pro": {
+    "n": 50,
+    "config": 0.54,
+    "baseline": 0.68,
+    "retention": 0.7941176470588235,
+    "ci95": [
+     0.6133333333333334,
+     0.9863013698630136
+    ],
+    "below_80": true
+   },
+   "gsm8k": {
+    "n": 50,
+    "config": 0.96,
+    "baseline": 0.99,
+    "retention": 0.9696969696969697,
+    "ci95": [
+     0.9183673469387755,
+     1.0
+    ],
+    "below_80": false
+   },
+   "kmmlu": {
+    "n": 50,
+    "config": 0.36,
+    "baseline": 0.74,
+    "retention": 0.48648648648648646,
+    "ci95": [
+     0.3157894736842105,
+     0.6666666666666667
+    ],
+    "below_80": true
+   },
+   "humaneval": {
+    "n": 50,
+    "config": 0.96,
+    "baseline": 0.98,
+    "retention": 0.9795918367346939,
+    "ci95": [
+     0.9375000000000001,
+     1.0
+    ],
+    "below_80": false
+   }
+  }
+ },
+ "trial_rejected": true
+}
