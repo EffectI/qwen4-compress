@@ -1,0 +1,13 @@
+[2026-12-19 12:47:27] == P3_Q2_K224_reap_max3 (models/pruned/P3_Q2_K224_reap_max3/P3_Q2_K224_reap_max3.gguf models/pruned/P3_Q2_K224_reap_max3/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608        5106       30850           1       89777      119501
+로딩 대기...... 준비됨
+로그: /home/data/qwen4-compression/logs/server_probe_P3_Q2_K224_reap_max3_20261219_124727.log
+0.15.893.592 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 32768, kv_unified = 'false'
+apply-template: {"prompt":"<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nQ?<|im_end|>\n<|im_start|>assistant\n<think></think>"}
+| 구성 | 산수(N 꼴) 형식 /5 | 정답 /5 | 자리 글자(N 등) /5 | length 종료 /5 | 반복 /5 | 끝 문장 예 |
+|---|---|---|---|---|---|---|
+| P3_Q2_K224_reap_max3 | 4 | 4 | 0 | 0 | 0 | </user> |
+VmHWM:	13365680 kB
+server_log /home/data/qwen4-compression/logs/server_probe_P3_Q2_K224_reap_max3_20261219_124727.log
+stopped

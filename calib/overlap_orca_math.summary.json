@@ -1,0 +1,24 @@
+{
+ "kind": "jsonl",
+ "source": "calib/data/cand_orca_math.jsonl",
+ "docs": 200035,
+ "eval_items": 1064,
+ "eval_items_question_shorter_than_substr_min": 63,
+ "ngram_index_sizes": {
+  "30": 5789,
+  "50": 143232
+ },
+ "criteria": {
+  "normalize": "NFKC, casefold, remove [\\W_]+",
+  "a_substring": "normalized question (humaneval: prompt) contained in normalized doc, question length >= 20",
+  "b_ngram": "shared normalized char n-gram; kmmlu n=30, mmlu_pro/gsm8k/humaneval n=50; fields: kmmlu question+A-D, mmlu_pro question+options, gsm8k question, humaneval prompt"
+ },
+ "overlap_rows": 0,
+ "overlap_docs": [],
+ "overlap_eval_items": [],
+ "by_criterion": {
+  "a_substring": 0,
+  "b_ngram": 0
+ },
+ "seconds": 12.8
+}

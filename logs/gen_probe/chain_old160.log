@@ -1,0 +1,5 @@
+[2026-12-19 12:39:39] Dirty+Writeback 9804 kB, MemAvailable:   122259316 kB
+[2026-12-19 12:39:39] == P_Q2_K160 (models/pruned/P_Q2_K160/P_Q2_K160.gguf models/pruned/P_Q2_K160/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:43:40] 끝: P_Q2_K160
+| P_Q2_K160 | 8 | 7 | 4096/183/27 | 3 | 2 | 2 | 7 | 5 | 5 | 0 | 5 | 5 | 0.77 (0.60) |
+[2026-12-19 12:43:40] == 차례 끝

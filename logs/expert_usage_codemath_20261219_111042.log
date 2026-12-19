@@ -1,0 +1,407 @@
+# 2026-12-19 11:10:42 codemath
+# model /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
+# /home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input codeqa:txt:calib/data/codeqa_calib.txt --ms-input codeqa_chat:jsonl:calib/data/codeqa_chat_calib.jsonl --ms-input math_orca:txt:calib/data/math_orca_calib.txt --ms-input math_orca_chat:jsonl:calib/data/math_orca_chat_calib.jsonl --ms-max-tokens 1048576 --ms-chunk 2048
+0.00.724.608 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.724.615 W model has unused tensor blk.40.hc_attn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.724.625 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.724.652 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.724.654 W model has unused tensor blk.40.hc_ffn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.724.663 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.724.700 W model has unused tensor blk.40.attn_q.weight (size = 11534336 bytes) -- ignoring
+0.00.724.709 W model has unused tensor blk.40.attn_k.weight (size = 720896 bytes) -- ignoring
+0.00.724.718 W model has unused tensor blk.40.attn_v.weight (size = 720896 bytes) -- ignoring
+0.00.724.731 W model has unused tensor blk.40.attn_output.weight (size = 5767168 bytes) -- ignoring
+0.00.724.740 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.724.742 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.724.744 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.00.724.754 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.00.724.763 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.00.724.765 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.00.724.767 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.00.724.776 W model has unused tensor blk.40.ffn_down_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.724.794 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.724.803 W model has unused tensor blk.40.ffn_up_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.724.812 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.00.724.822 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.724.831 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.724.840 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.724.849 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 5767168 bytes) -- ignoring
+0.00.724.859 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.724.861 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.00.724.863 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.00.724.865 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 1441792 bytes) -- ignoring
+0.00.724.875 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 1441792 bytes) -- ignoring
+0.31.641.881 I cmn          init: llama threadpool init, n_threads = 20
+0.31.641.921 I moe-stats: arch=qwen4exp block_count=41 nextn=1 -> n_layer=40 n_expert=256 n_used=8 add_bos=0
+0.31.993.209 I moe-stats: group codeqa (calib/data/codeqa_calib.txt) 512 sequences
+1.14.447.394 I moe-stats: codeqa 20/512 seq, 40960 tok, 42.5 s, 965 tok/s
+1.55.555.183 I moe-stats: codeqa 40/512 seq, 81920 tok, 83.6 s, 980 tok/s
+2.36.888.351 I moe-stats: codeqa 60/512 seq, 122880 tok, 124.9 s, 984 tok/s
+3.18.120.710 I moe-stats: codeqa 80/512 seq, 163840 tok, 166.1 s, 986 tok/s
+3.59.486.911 I moe-stats: codeqa 100/512 seq, 204800 tok, 207.5 s, 987 tok/s
+4.40.703.035 I moe-stats: codeqa 120/512 seq, 245760 tok, 248.7 s, 988 tok/s
+5.21.954.732 I moe-stats: codeqa 140/512 seq, 286720 tok, 290.0 s, 989 tok/s
+6.03.109.227 I moe-stats: codeqa 160/512 seq, 327680 tok, 331.1 s, 990 tok/s
+6.44.260.139 I moe-stats: codeqa 180/512 seq, 368640 tok, 372.3 s, 990 tok/s
+7.25.590.210 I moe-stats: codeqa 200/512 seq, 409600 tok, 413.6 s, 990 tok/s
+8.06.811.179 I moe-stats: codeqa 220/512 seq, 450560 tok, 454.8 s, 991 tok/s
+8.47.946.803 I moe-stats: codeqa 240/512 seq, 491520 tok, 496.0 s, 991 tok/s
+9.29.208.839 I moe-stats: codeqa 260/512 seq, 532480 tok, 537.2 s, 991 tok/s
+10.10.423.847 I moe-stats: codeqa 280/512 seq, 573440 tok, 578.4 s, 991 tok/s
+10.51.772.977 I moe-stats: codeqa 300/512 seq, 614400 tok, 619.8 s, 991 tok/s
+11.32.984.964 I moe-stats: codeqa 320/512 seq, 655360 tok, 661.0 s, 991 tok/s
+12.14.271.399 I moe-stats: codeqa 340/512 seq, 696320 tok, 702.3 s, 992 tok/s
+12.55.551.831 I moe-stats: codeqa 360/512 seq, 737280 tok, 743.6 s, 992 tok/s
+13.36.826.649 I moe-stats: codeqa 380/512 seq, 778240 tok, 784.8 s, 992 tok/s
+14.18.017.592 I moe-stats: codeqa 400/512 seq, 819200 tok, 826.0 s, 992 tok/s
+14.59.305.522 I moe-stats: codeqa 420/512 seq, 860160 tok, 867.3 s, 992 tok/s
+15.40.471.729 I moe-stats: codeqa 440/512 seq, 901120 tok, 908.5 s, 992 tok/s
+16.21.678.985 I moe-stats: codeqa 460/512 seq, 942080 tok, 949.7 s, 992 tok/s
+17.02.850.474 I moe-stats: codeqa 480/512 seq, 983040 tok, 990.9 s, 992 tok/s
+17.44.060.986 I moe-stats: codeqa 500/512 seq, 1024000 tok, 1032.1 s, 992 tok/s
+18.08.743.030 I moe-stats: codeqa 512/512 seq, 1048576 tok, 1056.7 s, 992 tok/s
+18.08.757.128 I moe-stats: group codeqa done: 1048576 tokens in 1056.8 s
+18.09.056.528 I moe-stats: group codeqa_chat (calib/data/codeqa_chat_calib.jsonl) 2986 sequences
+18.17.010.145 I moe-stats: codeqa_chat 20/2986 seq, 7046 tok, 8.0 s, 886 tok/s
+18.22.740.173 I moe-stats: codeqa_chat 40/2986 seq, 11950 tok, 13.7 s, 873 tok/s
+18.30.054.465 I moe-stats: codeqa_chat 60/2986 seq, 18405 tok, 21.0 s, 877 tok/s
+18.36.139.196 I moe-stats: codeqa_chat 80/2986 seq, 23596 tok, 27.1 s, 871 tok/s
+18.47.851.662 I moe-stats: codeqa_chat 100/2986 seq, 34633 tok, 38.8 s, 893 tok/s
+18.55.579.429 I moe-stats: codeqa_chat 120/2986 seq, 41513 tok, 46.5 s, 892 tok/s
+19.03.955.390 I moe-stats: codeqa_chat 140/2986 seq, 48956 tok, 54.9 s, 892 tok/s
+19.10.959.374 I moe-stats: codeqa_chat 160/2986 seq, 55165 tok, 61.9 s, 891 tok/s
+19.17.666.504 I moe-stats: codeqa_chat 180/2986 seq, 61200 tok, 68.6 s, 892 tok/s
+19.24.322.652 I moe-stats: codeqa_chat 200/2986 seq, 67051 tok, 75.3 s, 891 tok/s
+19.34.874.179 I moe-stats: codeqa_chat 220/2986 seq, 76974 tok, 85.8 s, 897 tok/s
+19.41.622.254 I moe-stats: codeqa_chat 240/2986 seq, 82875 tok, 92.6 s, 895 tok/s
+19.52.580.463 I moe-stats: codeqa_chat 260/2986 seq, 93082 tok, 103.5 s, 899 tok/s
+20.00.019.375 I moe-stats: codeqa_chat 280/2986 seq, 99893 tok, 111.0 s, 900 tok/s
+20.08.530.682 I moe-stats: codeqa_chat 300/2986 seq, 107553 tok, 119.5 s, 900 tok/s
+20.17.371.787 I moe-stats: codeqa_chat 320/2986 seq, 115390 tok, 128.3 s, 899 tok/s
+20.25.162.164 I moe-stats: codeqa_chat 340/2986 seq, 122289 tok, 136.1 s, 898 tok/s
+20.33.152.801 I moe-stats: codeqa_chat 360/2986 seq, 129458 tok, 144.1 s, 898 tok/s
+20.41.972.399 I moe-stats: codeqa_chat 380/2986 seq, 137473 tok, 152.9 s, 899 tok/s
+20.48.027.755 I moe-stats: codeqa_chat 400/2986 seq, 142681 tok, 159.0 s, 898 tok/s
+20.54.308.363 I moe-stats: codeqa_chat 420/2986 seq, 148235 tok, 165.3 s, 897 tok/s
+21.00.943.117 I moe-stats: codeqa_chat 440/2986 seq, 154011 tok, 171.9 s, 896 tok/s
+21.08.830.910 I moe-stats: codeqa_chat 460/2986 seq, 161092 tok, 179.8 s, 896 tok/s
+21.16.295.830 I moe-stats: codeqa_chat 480/2986 seq, 167773 tok, 187.2 s, 896 tok/s
+21.24.950.650 I moe-stats: codeqa_chat 500/2986 seq, 175645 tok, 195.9 s, 897 tok/s
+21.34.174.599 I moe-stats: codeqa_chat 520/2986 seq, 184082 tok, 205.1 s, 897 tok/s
+21.43.424.520 I moe-stats: codeqa_chat 540/2986 seq, 192452 tok, 214.4 s, 898 tok/s
+21.53.340.509 I moe-stats: codeqa_chat 560/2986 seq, 201463 tok, 224.3 s, 898 tok/s
+21.59.878.995 I moe-stats: codeqa_chat 580/2986 seq, 207233 tok, 230.8 s, 898 tok/s
+22.10.439.200 I moe-stats: codeqa_chat 600/2986 seq, 216944 tok, 241.4 s, 899 tok/s
+22.17.248.690 I moe-stats: codeqa_chat 620/2986 seq, 222939 tok, 248.2 s, 898 tok/s
+22.23.777.967 I moe-stats: codeqa_chat 640/2986 seq, 228642 tok, 254.7 s, 898 tok/s
+22.32.446.647 I moe-stats: codeqa_chat 660/2986 seq, 236521 tok, 263.4 s, 898 tok/s
+22.41.925.804 I moe-stats: codeqa_chat 680/2986 seq, 245053 tok, 272.9 s, 898 tok/s
+22.51.151.100 I moe-stats: codeqa_chat 700/2986 seq, 253411 tok, 282.1 s, 898 tok/s
+22.59.653.496 I moe-stats: codeqa_chat 720/2986 seq, 261178 tok, 290.6 s, 899 tok/s
+23.05.848.093 I moe-stats: codeqa_chat 740/2986 seq, 266534 tok, 296.8 s, 898 tok/s
+23.13.615.533 I moe-stats: codeqa_chat 760/2986 seq, 273468 tok, 304.6 s, 898 tok/s
+23.19.448.454 I moe-stats: codeqa_chat 780/2986 seq, 278404 tok, 310.4 s, 897 tok/s
+23.26.071.221 I moe-stats: codeqa_chat 800/2986 seq, 284347 tok, 317.0 s, 897 tok/s
+23.33.937.469 I moe-stats: codeqa_chat 820/2986 seq, 291429 tok, 324.9 s, 897 tok/s
+23.42.109.532 I moe-stats: codeqa_chat 840/2986 seq, 298914 tok, 333.1 s, 897 tok/s
+23.49.646.713 I moe-stats: codeqa_chat 860/2986 seq, 305611 tok, 340.6 s, 897 tok/s
+23.56.224.581 I moe-stats: codeqa_chat 880/2986 seq, 311310 tok, 347.2 s, 897 tok/s
+24.05.446.616 I moe-stats: codeqa_chat 900/2986 seq, 319778 tok, 356.4 s, 897 tok/s
+24.13.101.522 I moe-stats: codeqa_chat 920/2986 seq, 326667 tok, 364.0 s, 897 tok/s
+24.22.469.325 I moe-stats: codeqa_chat 940/2986 seq, 335269 tok, 373.4 s, 898 tok/s
+24.29.488.896 I moe-stats: codeqa_chat 960/2986 seq, 341459 tok, 380.4 s, 898 tok/s
+24.36.772.056 I moe-stats: codeqa_chat 980/2986 seq, 347973 tok, 387.7 s, 897 tok/s
+24.46.549.708 I moe-stats: codeqa_chat 1000/2986 seq, 356950 tok, 397.5 s, 898 tok/s
+24.54.046.402 I moe-stats: codeqa_chat 1020/2986 seq, 363703 tok, 405.0 s, 898 tok/s
+25.02.189.190 I moe-stats: codeqa_chat 1040/2986 seq, 371022 tok, 413.1 s, 898 tok/s
+25.09.391.797 I moe-stats: codeqa_chat 1060/2986 seq, 377342 tok, 420.3 s, 898 tok/s
+25.15.058.408 I moe-stats: codeqa_chat 1080/2986 seq, 382228 tok, 426.0 s, 897 tok/s
+25.27.086.779 I moe-stats: codeqa_chat 1100/2986 seq, 393590 tok, 438.0 s, 899 tok/s
+25.37.360.274 I moe-stats: codeqa_chat 1120/2986 seq, 403050 tok, 448.3 s, 899 tok/s
+25.47.037.379 I moe-stats: codeqa_chat 1140/2986 seq, 411861 tok, 458.0 s, 899 tok/s
+25.54.825.508 I moe-stats: codeqa_chat 1160/2986 seq, 418974 tok, 465.8 s, 900 tok/s
+26.03.413.845 I moe-stats: codeqa_chat 1180/2986 seq, 426633 tok, 474.4 s, 899 tok/s
+26.08.742.013 I moe-stats: codeqa_chat 1200/2986 seq, 431131 tok, 479.7 s, 899 tok/s
+26.17.139.187 I moe-stats: codeqa_chat 1220/2986 seq, 438832 tok, 488.1 s, 899 tok/s
+26.25.773.191 I moe-stats: codeqa_chat 1240/2986 seq, 446707 tok, 496.7 s, 899 tok/s
+26.33.555.118 I moe-stats: codeqa_chat 1260/2986 seq, 453602 tok, 504.5 s, 899 tok/s
+26.41.214.726 I moe-stats: codeqa_chat 1280/2986 seq, 460273 tok, 512.2 s, 899 tok/s
+26.48.585.943 I moe-stats: codeqa_chat 1300/2986 seq, 466789 tok, 519.5 s, 898 tok/s
+26.55.975.264 I moe-stats: codeqa_chat 1320/2986 seq, 473431 tok, 526.9 s, 898 tok/s
+27.03.339.674 I moe-stats: codeqa_chat 1340/2986 seq, 479990 tok, 534.3 s, 898 tok/s
+27.08.886.595 I moe-stats: codeqa_chat 1360/2986 seq, 484747 tok, 539.8 s, 898 tok/s
+27.15.126.816 I moe-stats: codeqa_chat 1380/2986 seq, 490321 tok, 546.1 s, 898 tok/s
+27.24.029.829 I moe-stats: codeqa_chat 1400/2986 seq, 498455 tok, 555.0 s, 898 tok/s
+27.34.384.385 I moe-stats: codeqa_chat 1420/2986 seq, 507997 tok, 565.3 s, 899 tok/s
+27.40.358.751 I moe-stats: codeqa_chat 1440/2986 seq, 513198 tok, 571.3 s, 898 tok/s
+27.50.060.029 I moe-stats: codeqa_chat 1460/2986 seq, 522194 tok, 581.0 s, 899 tok/s
+27.58.728.732 I moe-stats: codeqa_chat 1480/2986 seq, 530051 tok, 589.7 s, 899 tok/s
+28.05.691.689 I moe-stats: codeqa_chat 1500/2986 seq, 536242 tok, 596.6 s, 899 tok/s
+28.13.234.977 I moe-stats: codeqa_chat 1520/2986 seq, 542901 tok, 604.2 s, 899 tok/s
+28.19.520.578 I moe-stats: codeqa_chat 1540/2986 seq, 548323 tok, 610.5 s, 898 tok/s
+28.27.124.335 I moe-stats: codeqa_chat 1560/2986 seq, 555139 tok, 618.1 s, 898 tok/s
+28.35.314.693 I moe-stats: codeqa_chat 1580/2986 seq, 562531 tok, 626.3 s, 898 tok/s
+28.42.250.196 I moe-stats: codeqa_chat 1600/2986 seq, 568727 tok, 633.2 s, 898 tok/s
+28.51.023.850 I moe-stats: codeqa_chat 1620/2986 seq, 576765 tok, 642.0 s, 898 tok/s
+28.57.535.811 I moe-stats: codeqa_chat 1640/2986 seq, 582357 tok, 648.5 s, 898 tok/s
+29.05.107.336 I moe-stats: codeqa_chat 1660/2986 seq, 589162 tok, 656.1 s, 898 tok/s
+29.11.593.295 I moe-stats: codeqa_chat 1680/2986 seq, 594932 tok, 662.5 s, 898 tok/s
+29.18.860.879 I moe-stats: codeqa_chat 1700/2986 seq, 601417 tok, 669.8 s, 898 tok/s
+29.25.825.936 I moe-stats: codeqa_chat 1720/2986 seq, 607557 tok, 676.8 s, 898 tok/s
+29.32.583.307 I moe-stats: codeqa_chat 1740/2986 seq, 613400 tok, 683.5 s, 897 tok/s
+29.40.055.774 I moe-stats: codeqa_chat 1760/2986 seq, 620168 tok, 691.0 s, 897 tok/s
+29.47.241.485 I moe-stats: codeqa_chat 1780/2986 seq, 626720 tok, 698.2 s, 898 tok/s
+29.54.697.849 I moe-stats: codeqa_chat 1800/2986 seq, 633441 tok, 705.6 s, 898 tok/s
+30.01.213.069 I moe-stats: codeqa_chat 1820/2986 seq, 639064 tok, 712.2 s, 897 tok/s
+30.06.818.263 I moe-stats: codeqa_chat 1840/2986 seq, 643741 tok, 717.8 s, 897 tok/s
+30.18.225.329 I moe-stats: codeqa_chat 1860/2986 seq, 654413 tok, 729.2 s, 897 tok/s
+30.27.757.579 I moe-stats: codeqa_chat 1880/2986 seq, 663177 tok, 738.7 s, 898 tok/s
+30.36.708.307 I moe-stats: codeqa_chat 1900/2986 seq, 671363 tok, 747.7 s, 898 tok/s
+30.44.742.501 I moe-stats: codeqa_chat 1920/2986 seq, 678591 tok, 755.7 s, 898 tok/s
+30.55.372.047 I moe-stats: codeqa_chat 1940/2986 seq, 688461 tok, 766.3 s, 898 tok/s
+31.01.835.330 I moe-stats: codeqa_chat 1960/2986 seq, 694166 tok, 772.8 s, 898 tok/s
+31.08.357.820 I moe-stats: codeqa_chat 1980/2986 seq, 699932 tok, 779.3 s, 898 tok/s
+31.16.919.085 I moe-stats: codeqa_chat 2000/2986 seq, 707853 tok, 787.9 s, 898 tok/s
+31.26.604.921 I moe-stats: codeqa_chat 2020/2986 seq, 716719 tok, 797.5 s, 899 tok/s
+31.34.948.000 I moe-stats: codeqa_chat 2040/2986 seq, 724257 tok, 805.9 s, 899 tok/s
+31.41.227.906 I moe-stats: codeqa_chat 2060/2986 seq, 729815 tok, 812.2 s, 899 tok/s
+31.49.477.257 I moe-stats: codeqa_chat 2080/2986 seq, 737239 tok, 820.4 s, 899 tok/s
+31.56.777.711 I moe-stats: codeqa_chat 2100/2986 seq, 743690 tok, 827.7 s, 898 tok/s
+32.06.094.958 I moe-stats: codeqa_chat 2120/2986 seq, 752216 tok, 837.0 s, 899 tok/s
+32.16.168.627 I moe-stats: codeqa_chat 2140/2986 seq, 761570 tok, 847.1 s, 899 tok/s
+32.26.475.124 I moe-stats: codeqa_chat 2160/2986 seq, 771038 tok, 857.4 s, 899 tok/s
+32.34.392.100 I moe-stats: codeqa_chat 2180/2986 seq, 778031 tok, 865.3 s, 899 tok/s
+32.40.190.161 I moe-stats: codeqa_chat 2200/2986 seq, 782953 tok, 871.1 s, 899 tok/s
+32.48.425.314 I moe-stats: codeqa_chat 2220/2986 seq, 790345 tok, 879.4 s, 899 tok/s
+32.56.192.778 I moe-stats: codeqa_chat 2240/2986 seq, 797261 tok, 887.1 s, 899 tok/s
+33.02.402.572 I moe-stats: codeqa_chat 2260/2986 seq, 802635 tok, 893.3 s, 898 tok/s
+33.10.706.234 I moe-stats: codeqa_chat 2280/2986 seq, 810081 tok, 901.6 s, 898 tok/s
+33.16.770.955 I moe-stats: codeqa_chat 2300/2986 seq, 815373 tok, 907.7 s, 898 tok/s
+33.24.080.480 I moe-stats: codeqa_chat 2320/2986 seq, 821944 tok, 915.0 s, 898 tok/s
+33.32.461.903 I moe-stats: codeqa_chat 2340/2986 seq, 829539 tok, 923.4 s, 898 tok/s
+33.41.178.362 I moe-stats: codeqa_chat 2360/2986 seq, 837452 tok, 932.1 s, 898 tok/s
+33.48.871.887 I moe-stats: codeqa_chat 2380/2986 seq, 844370 tok, 939.8 s, 898 tok/s
+33.54.889.024 I moe-stats: codeqa_chat 2400/2986 seq, 849551 tok, 945.8 s, 898 tok/s
+34.01.168.858 I moe-stats: codeqa_chat 2420/2986 seq, 854995 tok, 952.1 s, 898 tok/s
+34.09.476.084 I moe-stats: codeqa_chat 2440/2986 seq, 862568 tok, 960.4 s, 898 tok/s
+34.17.197.687 I moe-stats: codeqa_chat 2460/2986 seq, 869430 tok, 968.1 s, 898 tok/s
+34.23.978.081 I moe-stats: codeqa_chat 2480/2986 seq, 875458 tok, 974.9 s, 898 tok/s
+34.31.875.348 I moe-stats: codeqa_chat 2500/2986 seq, 882526 tok, 982.8 s, 898 tok/s
+34.39.007.344 I moe-stats: codeqa_chat 2520/2986 seq, 888927 tok, 990.0 s, 898 tok/s
+34.47.999.859 I moe-stats: codeqa_chat 2540/2986 seq, 897104 tok, 998.9 s, 898 tok/s
+34.54.120.646 I moe-stats: codeqa_chat 2560/2986 seq, 902342 tok, 1005.1 s, 898 tok/s
+35.00.977.976 I moe-stats: codeqa_chat 2580/2986 seq, 908336 tok, 1011.9 s, 898 tok/s
+35.09.942.808 I moe-stats: codeqa_chat 2600/2986 seq, 916529 tok, 1020.9 s, 898 tok/s
+35.17.493.282 I moe-stats: codeqa_chat 2620/2986 seq, 923274 tok, 1028.4 s, 898 tok/s
+35.23.577.669 I moe-stats: codeqa_chat 2640/2986 seq, 928562 tok, 1034.5 s, 898 tok/s
+35.30.691.000 I moe-stats: codeqa_chat 2660/2986 seq, 934770 tok, 1041.6 s, 897 tok/s
+35.39.440.279 I moe-stats: codeqa_chat 2680/2986 seq, 942737 tok, 1050.4 s, 898 tok/s
+35.46.423.856 I moe-stats: codeqa_chat 2700/2986 seq, 948919 tok, 1057.4 s, 897 tok/s
+35.53.962.552 I moe-stats: codeqa_chat 2720/2986 seq, 955693 tok, 1064.9 s, 897 tok/s
+36.02.541.462 I moe-stats: codeqa_chat 2740/2986 seq, 963450 tok, 1073.5 s, 897 tok/s
+36.09.336.599 I moe-stats: codeqa_chat 2760/2986 seq, 969498 tok, 1080.3 s, 897 tok/s
+36.15.773.768 I moe-stats: codeqa_chat 2780/2986 seq, 975196 tok, 1086.7 s, 897 tok/s
+36.22.822.558 I moe-stats: codeqa_chat 2800/2986 seq, 981382 tok, 1093.8 s, 897 tok/s
+36.29.379.984 I moe-stats: codeqa_chat 2820/2986 seq, 987182 tok, 1100.3 s, 897 tok/s
+36.38.362.333 I moe-stats: codeqa_chat 2840/2986 seq, 995456 tok, 1109.3 s, 897 tok/s
+36.47.161.481 I moe-stats: codeqa_chat 2860/2986 seq, 1003574 tok, 1118.1 s, 898 tok/s
+36.54.293.269 I moe-stats: codeqa_chat 2880/2986 seq, 1009928 tok, 1125.2 s, 898 tok/s
+37.03.260.427 I moe-stats: codeqa_chat 2900/2986 seq, 1018007 tok, 1134.2 s, 898 tok/s
+37.10.726.095 I moe-stats: codeqa_chat 2920/2986 seq, 1024610 tok, 1141.7 s, 897 tok/s
+37.19.452.425 I moe-stats: codeqa_chat 2940/2986 seq, 1032595 tok, 1150.4 s, 898 tok/s
+37.27.664.346 I moe-stats: codeqa_chat 2960/2986 seq, 1039949 tok, 1158.6 s, 898 tok/s
+37.34.719.268 I moe-stats: codeqa_chat 2980/2986 seq, 1046157 tok, 1165.7 s, 897 tok/s
+37.36.463.068 I moe-stats: codeqa_chat 2986/2986 seq, 1047686 tok, 1167.4 s, 897 tok/s
+37.36.473.043 I moe-stats: group codeqa_chat done: 1047686 tokens in 1167.4 s
+37.36.754.105 I moe-stats: group math_orca (calib/data/math_orca_calib.txt) 512 sequences
+38.17.328.722 I moe-stats: math_orca 20/512 seq, 40960 tok, 40.6 s, 1009 tok/s
+38.57.884.602 I moe-stats: math_orca 40/512 seq, 81920 tok, 81.1 s, 1010 tok/s
+39.38.507.175 I moe-stats: math_orca 60/512 seq, 122880 tok, 121.8 s, 1009 tok/s
+40.19.084.415 I moe-stats: math_orca 80/512 seq, 163840 tok, 162.3 s, 1009 tok/s
+40.59.480.898 I moe-stats: math_orca 100/512 seq, 204800 tok, 202.7 s, 1010 tok/s
+41.40.112.049 I moe-stats: math_orca 120/512 seq, 245760 tok, 243.4 s, 1010 tok/s
+42.20.670.636 I moe-stats: math_orca 140/512 seq, 286720 tok, 283.9 s, 1010 tok/s
+43.01.138.750 I moe-stats: math_orca 160/512 seq, 327680 tok, 324.4 s, 1010 tok/s
+43.41.728.726 I moe-stats: math_orca 180/512 seq, 368640 tok, 365.0 s, 1010 tok/s
+44.22.363.440 I moe-stats: math_orca 200/512 seq, 409600 tok, 405.6 s, 1010 tok/s
+45.02.951.717 I moe-stats: math_orca 220/512 seq, 450560 tok, 446.2 s, 1010 tok/s
+45.43.557.279 I moe-stats: math_orca 240/512 seq, 491520 tok, 486.8 s, 1010 tok/s
+46.24.130.734 I moe-stats: math_orca 260/512 seq, 532480 tok, 527.4 s, 1010 tok/s
+47.04.757.064 I moe-stats: math_orca 280/512 seq, 573440 tok, 568.0 s, 1010 tok/s
+47.45.328.413 I moe-stats: math_orca 300/512 seq, 614400 tok, 608.6 s, 1010 tok/s
+48.25.933.202 I moe-stats: math_orca 320/512 seq, 655360 tok, 649.2 s, 1010 tok/s
+49.06.510.712 I moe-stats: math_orca 340/512 seq, 696320 tok, 689.8 s, 1010 tok/s
+49.47.180.825 I moe-stats: math_orca 360/512 seq, 737280 tok, 730.4 s, 1009 tok/s
+50.27.925.917 I moe-stats: math_orca 380/512 seq, 778240 tok, 771.2 s, 1009 tok/s
+51.08.634.975 I moe-stats: math_orca 400/512 seq, 819200 tok, 811.9 s, 1009 tok/s
+51.49.252.202 I moe-stats: math_orca 420/512 seq, 860160 tok, 852.5 s, 1009 tok/s
+52.29.805.456 I moe-stats: math_orca 440/512 seq, 901120 tok, 893.1 s, 1009 tok/s
+53.10.418.543 I moe-stats: math_orca 460/512 seq, 942080 tok, 933.7 s, 1009 tok/s
+53.50.987.714 I moe-stats: math_orca 480/512 seq, 983040 tok, 974.2 s, 1009 tok/s
+54.31.507.876 I moe-stats: math_orca 500/512 seq, 1024000 tok, 1014.8 s, 1009 tok/s
+54.55.919.018 I moe-stats: math_orca 512/512 seq, 1048576 tok, 1039.2 s, 1009 tok/s
+54.55.932.724 I moe-stats: group math_orca done: 1048576 tokens in 1039.2 s
+54.56.126.415 I moe-stats: group math_orca_chat (calib/data/math_orca_chat_calib.jsonl) 2707 sequences
+55.02.744.344 I moe-stats: math_orca_chat 20/2707 seq, 5998 tok, 6.6 s, 906 tok/s
+55.10.882.203 I moe-stats: math_orca_chat 40/2707 seq, 13606 tok, 14.8 s, 922 tok/s
+55.18.847.260 I moe-stats: math_orca_chat 60/2707 seq, 20987 tok, 22.7 s, 924 tok/s
+55.26.976.312 I moe-stats: math_orca_chat 80/2707 seq, 28581 tok, 30.8 s, 926 tok/s
+55.37.300.382 I moe-stats: math_orca_chat 100/2707 seq, 38421 tok, 41.2 s, 933 tok/s
+55.46.473.456 I moe-stats: math_orca_chat 120/2707 seq, 47108 tok, 50.3 s, 936 tok/s
+55.55.969.288 I moe-stats: math_orca_chat 140/2707 seq, 55966 tok, 59.8 s, 935 tok/s
+56.02.901.548 I moe-stats: math_orca_chat 160/2707 seq, 62413 tok, 66.8 s, 935 tok/s
+56.11.101.514 I moe-stats: math_orca_chat 180/2707 seq, 70112 tok, 75.0 s, 935 tok/s
+56.20.054.310 I moe-stats: math_orca_chat 200/2707 seq, 78623 tok, 83.9 s, 937 tok/s
+56.29.148.956 I moe-stats: math_orca_chat 220/2707 seq, 87199 tok, 93.0 s, 937 tok/s
+56.38.183.897 I moe-stats: math_orca_chat 240/2707 seq, 95692 tok, 102.1 s, 938 tok/s
+56.45.663.225 I moe-stats: math_orca_chat 260/2707 seq, 102509 tok, 109.5 s, 936 tok/s
+56.54.834.871 I moe-stats: math_orca_chat 280/2707 seq, 111104 tok, 118.7 s, 936 tok/s
+57.01.677.371 I moe-stats: math_orca_chat 300/2707 seq, 117381 tok, 125.6 s, 935 tok/s
+57.10.865.320 I moe-stats: math_orca_chat 320/2707 seq, 126106 tok, 134.7 s, 936 tok/s
+57.18.797.833 I moe-stats: math_orca_chat 340/2707 seq, 133478 tok, 142.7 s, 936 tok/s
+57.26.103.508 I moe-stats: math_orca_chat 360/2707 seq, 140342 tok, 150.0 s, 936 tok/s
+57.34.605.839 I moe-stats: math_orca_chat 380/2707 seq, 148409 tok, 158.5 s, 936 tok/s
+57.42.313.833 I moe-stats: math_orca_chat 400/2707 seq, 155749 tok, 166.2 s, 937 tok/s
+57.52.648.903 I moe-stats: math_orca_chat 420/2707 seq, 165620 tok, 176.5 s, 938 tok/s
+58.01.324.780 I moe-stats: math_orca_chat 440/2707 seq, 173943 tok, 185.2 s, 939 tok/s
+58.09.346.546 I moe-stats: math_orca_chat 460/2707 seq, 181508 tok, 193.2 s, 939 tok/s
+58.19.771.285 I moe-stats: math_orca_chat 480/2707 seq, 191487 tok, 203.6 s, 940 tok/s
+58.28.238.462 I moe-stats: math_orca_chat 500/2707 seq, 199525 tok, 212.1 s, 941 tok/s
+58.34.958.026 I moe-stats: math_orca_chat 520/2707 seq, 205664 tok, 218.8 s, 940 tok/s
+58.42.009.811 I moe-stats: math_orca_chat 540/2707 seq, 212080 tok, 225.9 s, 939 tok/s
+58.49.694.047 I moe-stats: math_orca_chat 560/2707 seq, 219189 tok, 233.6 s, 938 tok/s
+58.57.114.990 I moe-stats: math_orca_chat 580/2707 seq, 226028 tok, 241.0 s, 938 tok/s
+59.04.503.157 I moe-stats: math_orca_chat 600/2707 seq, 232858 tok, 248.4 s, 938 tok/s
+59.12.414.067 I moe-stats: math_orca_chat 620/2707 seq, 240184 tok, 256.3 s, 937 tok/s
+59.21.137.088 I moe-stats: math_orca_chat 640/2707 seq, 248445 tok, 265.0 s, 937 tok/s
+59.29.599.402 I moe-stats: math_orca_chat 660/2707 seq, 256311 tok, 273.5 s, 937 tok/s
+59.37.548.299 I moe-stats: math_orca_chat 680/2707 seq, 263851 tok, 281.4 s, 938 tok/s
+59.45.213.518 I moe-stats: math_orca_chat 700/2707 seq, 271164 tok, 289.1 s, 938 tok/s
+59.54.180.553 I moe-stats: math_orca_chat 720/2707 seq, 279558 tok, 298.1 s, 938 tok/s
+60.02.931.760 I moe-stats: math_orca_chat 740/2707 seq, 287775 tok, 306.8 s, 938 tok/s
+60.11.566.805 I moe-stats: math_orca_chat 760/2707 seq, 296027 tok, 315.4 s, 938 tok/s
+60.18.960.704 I moe-stats: math_orca_chat 780/2707 seq, 302967 tok, 322.8 s, 938 tok/s
+60.26.710.725 I moe-stats: math_orca_chat 800/2707 seq, 310101 tok, 330.6 s, 938 tok/s
+60.35.235.119 I moe-stats: math_orca_chat 820/2707 seq, 318032 tok, 339.1 s, 938 tok/s
+60.43.696.754 I moe-stats: math_orca_chat 840/2707 seq, 326048 tok, 347.6 s, 938 tok/s
+60.50.891.308 I moe-stats: math_orca_chat 860/2707 seq, 332695 tok, 354.8 s, 938 tok/s
+60.59.436.878 I moe-stats: math_orca_chat 880/2707 seq, 340810 tok, 363.3 s, 938 tok/s
+61.07.669.107 I moe-stats: math_orca_chat 900/2707 seq, 348441 tok, 371.5 s, 938 tok/s
+61.14.916.786 I moe-stats: math_orca_chat 920/2707 seq, 355183 tok, 378.8 s, 938 tok/s
+61.24.418.243 I moe-stats: math_orca_chat 940/2707 seq, 364125 tok, 388.3 s, 938 tok/s
+61.30.434.636 I moe-stats: math_orca_chat 960/2707 seq, 369549 tok, 394.3 s, 937 tok/s
+61.39.793.772 I moe-stats: math_orca_chat 980/2707 seq, 378222 tok, 403.7 s, 937 tok/s
+61.48.271.656 I moe-stats: math_orca_chat 1000/2707 seq, 386095 tok, 412.1 s, 937 tok/s
+61.56.926.260 I moe-stats: math_orca_chat 1020/2707 seq, 394278 tok, 420.8 s, 937 tok/s
+62.04.886.926 I moe-stats: math_orca_chat 1040/2707 seq, 401622 tok, 428.8 s, 937 tok/s
+62.12.585.594 I moe-stats: math_orca_chat 1060/2707 seq, 408819 tok, 436.5 s, 937 tok/s
+62.20.128.127 I moe-stats: math_orca_chat 1080/2707 seq, 415948 tok, 444.0 s, 937 tok/s
+62.29.458.282 I moe-stats: math_orca_chat 1100/2707 seq, 424842 tok, 453.3 s, 937 tok/s
+62.37.940.609 I moe-stats: math_orca_chat 1120/2707 seq, 432726 tok, 461.8 s, 937 tok/s
+62.45.960.152 I moe-stats: math_orca_chat 1140/2707 seq, 440313 tok, 469.8 s, 937 tok/s
+62.54.311.223 I moe-stats: math_orca_chat 1160/2707 seq, 448129 tok, 478.2 s, 937 tok/s
+63.02.345.893 I moe-stats: math_orca_chat 1180/2707 seq, 455616 tok, 486.2 s, 937 tok/s
+63.10.064.882 I moe-stats: math_orca_chat 1200/2707 seq, 462848 tok, 493.9 s, 937 tok/s
+63.17.370.236 I moe-stats: math_orca_chat 1220/2707 seq, 469718 tok, 501.2 s, 937 tok/s
+63.27.205.901 I moe-stats: math_orca_chat 1240/2707 seq, 479157 tok, 511.1 s, 938 tok/s
+63.35.929.333 I moe-stats: math_orca_chat 1260/2707 seq, 487296 tok, 519.8 s, 937 tok/s
+63.43.060.386 I moe-stats: math_orca_chat 1280/2707 seq, 493860 tok, 526.9 s, 937 tok/s
+63.51.161.596 I moe-stats: math_orca_chat 1300/2707 seq, 501345 tok, 535.0 s, 937 tok/s
+64.00.271.822 I moe-stats: math_orca_chat 1320/2707 seq, 509933 tok, 544.1 s, 937 tok/s
+64.08.733.764 I moe-stats: math_orca_chat 1340/2707 seq, 517932 tok, 552.6 s, 937 tok/s
+64.17.316.866 I moe-stats: math_orca_chat 1360/2707 seq, 525989 tok, 561.2 s, 937 tok/s
+64.25.200.817 I moe-stats: math_orca_chat 1380/2707 seq, 533247 tok, 569.1 s, 937 tok/s
+64.33.960.223 I moe-stats: math_orca_chat 1400/2707 seq, 541484 tok, 577.8 s, 937 tok/s
+64.41.821.906 I moe-stats: math_orca_chat 1420/2707 seq, 548908 tok, 585.7 s, 937 tok/s
+64.49.857.275 I moe-stats: math_orca_chat 1440/2707 seq, 556437 tok, 593.7 s, 937 tok/s
+64.58.044.102 I moe-stats: math_orca_chat 1460/2707 seq, 564154 tok, 601.9 s, 937 tok/s
+65.06.669.388 I moe-stats: math_orca_chat 1480/2707 seq, 572111 tok, 610.5 s, 937 tok/s
+65.14.917.105 I moe-stats: math_orca_chat 1500/2707 seq, 579910 tok, 618.8 s, 937 tok/s
+65.23.845.568 I moe-stats: math_orca_chat 1520/2707 seq, 588413 tok, 627.7 s, 937 tok/s
+65.31.466.109 I moe-stats: math_orca_chat 1540/2707 seq, 595583 tok, 635.3 s, 937 tok/s
+65.38.233.934 I moe-stats: math_orca_chat 1560/2707 seq, 601845 tok, 642.1 s, 937 tok/s
+65.46.481.496 I moe-stats: math_orca_chat 1580/2707 seq, 609585 tok, 650.4 s, 937 tok/s
+65.55.007.756 I moe-stats: math_orca_chat 1600/2707 seq, 617719 tok, 658.9 s, 938 tok/s
+66.02.122.335 I moe-stats: math_orca_chat 1620/2707 seq, 624284 tok, 666.0 s, 937 tok/s
+66.11.113.260 I moe-stats: math_orca_chat 1640/2707 seq, 632724 tok, 675.0 s, 937 tok/s
+66.20.285.246 I moe-stats: math_orca_chat 1660/2707 seq, 641320 tok, 684.2 s, 937 tok/s
+66.28.499.746 I moe-stats: math_orca_chat 1680/2707 seq, 648878 tok, 692.4 s, 937 tok/s
+66.35.747.000 I moe-stats: math_orca_chat 1700/2707 seq, 655450 tok, 699.6 s, 937 tok/s
+66.44.824.740 I moe-stats: math_orca_chat 1720/2707 seq, 664037 tok, 708.7 s, 937 tok/s
+66.53.109.495 I moe-stats: math_orca_chat 1740/2707 seq, 671965 tok, 717.0 s, 937 tok/s
+67.01.512.267 I moe-stats: math_orca_chat 1760/2707 seq, 679769 tok, 725.4 s, 937 tok/s
+67.09.652.736 I moe-stats: math_orca_chat 1780/2707 seq, 687442 tok, 733.5 s, 937 tok/s
+67.17.334.456 I moe-stats: math_orca_chat 1800/2707 seq, 694553 tok, 741.2 s, 937 tok/s
+67.24.973.707 I moe-stats: math_orca_chat 1820/2707 seq, 701793 tok, 748.8 s, 937 tok/s
+67.31.483.082 I moe-stats: math_orca_chat 1840/2707 seq, 707713 tok, 755.4 s, 937 tok/s
+67.38.757.102 I moe-stats: math_orca_chat 1860/2707 seq, 714596 tok, 762.6 s, 937 tok/s
+67.48.127.478 I moe-stats: math_orca_chat 1880/2707 seq, 723551 tok, 772.0 s, 937 tok/s
+67.56.814.977 I moe-stats: math_orca_chat 1900/2707 seq, 731796 tok, 780.7 s, 937 tok/s
+68.05.474.601 I moe-stats: math_orca_chat 1920/2707 seq, 739976 tok, 789.3 s, 937 tok/s
+68.12.954.532 I moe-stats: math_orca_chat 1940/2707 seq, 746903 tok, 796.8 s, 937 tok/s
+68.21.891.259 I moe-stats: math_orca_chat 1960/2707 seq, 755270 tok, 805.8 s, 937 tok/s
+68.30.885.148 I moe-stats: math_orca_chat 1980/2707 seq, 763978 tok, 814.8 s, 938 tok/s
+68.38.262.233 I moe-stats: math_orca_chat 2000/2707 seq, 770892 tok, 822.1 s, 938 tok/s
+68.47.177.417 I moe-stats: math_orca_chat 2020/2707 seq, 779313 tok, 831.1 s, 938 tok/s
+68.56.418.908 I moe-stats: math_orca_chat 2040/2707 seq, 788055 tok, 840.3 s, 938 tok/s
+69.05.266.139 I moe-stats: math_orca_chat 2060/2707 seq, 796370 tok, 849.1 s, 938 tok/s
+69.13.350.785 I moe-stats: math_orca_chat 2080/2707 seq, 804114 tok, 857.2 s, 938 tok/s
+69.22.481.519 I moe-stats: math_orca_chat 2100/2707 seq, 812668 tok, 866.4 s, 938 tok/s
+69.30.618.968 I moe-stats: math_orca_chat 2120/2707 seq, 820337 tok, 874.5 s, 938 tok/s
+69.38.035.270 I moe-stats: math_orca_chat 2140/2707 seq, 827227 tok, 881.9 s, 938 tok/s
+69.47.646.531 I moe-stats: math_orca_chat 2160/2707 seq, 836332 tok, 891.5 s, 938 tok/s
+69.54.674.629 I moe-stats: math_orca_chat 2180/2707 seq, 842865 tok, 898.5 s, 938 tok/s
+70.04.232.249 I moe-stats: math_orca_chat 2200/2707 seq, 852011 tok, 908.1 s, 938 tok/s
+70.12.140.445 I moe-stats: math_orca_chat 2220/2707 seq, 859546 tok, 916.0 s, 938 tok/s
+70.19.391.340 I moe-stats: math_orca_chat 2240/2707 seq, 866327 tok, 923.3 s, 938 tok/s
+70.28.201.666 I moe-stats: math_orca_chat 2260/2707 seq, 874556 tok, 932.1 s, 938 tok/s
+70.36.498.793 I moe-stats: math_orca_chat 2280/2707 seq, 882449 tok, 940.4 s, 938 tok/s
+70.45.341.707 I moe-stats: math_orca_chat 2300/2707 seq, 890668 tok, 949.2 s, 938 tok/s
+70.53.232.883 I moe-stats: math_orca_chat 2320/2707 seq, 898056 tok, 957.1 s, 938 tok/s
+71.00.974.601 I moe-stats: math_orca_chat 2340/2707 seq, 905189 tok, 964.8 s, 938 tok/s
+71.09.064.833 I moe-stats: math_orca_chat 2360/2707 seq, 912765 tok, 972.9 s, 938 tok/s
+71.17.560.471 I moe-stats: math_orca_chat 2380/2707 seq, 920687 tok, 981.4 s, 938 tok/s
+71.27.108.834 I moe-stats: math_orca_chat 2400/2707 seq, 929621 tok, 991.0 s, 938 tok/s
+71.34.732.218 I moe-stats: math_orca_chat 2420/2707 seq, 936695 tok, 998.6 s, 938 tok/s
+71.41.717.547 I moe-stats: math_orca_chat 2440/2707 seq, 943170 tok, 1005.6 s, 938 tok/s
+71.48.893.667 I moe-stats: math_orca_chat 2460/2707 seq, 949649 tok, 1012.8 s, 938 tok/s
+71.57.637.984 I moe-stats: math_orca_chat 2480/2707 seq, 957889 tok, 1021.5 s, 938 tok/s
+72.06.063.539 I moe-stats: math_orca_chat 2500/2707 seq, 965761 tok, 1029.9 s, 938 tok/s
+72.14.465.681 I moe-stats: math_orca_chat 2520/2707 seq, 973735 tok, 1038.3 s, 938 tok/s
+72.23.703.251 I moe-stats: math_orca_chat 2540/2707 seq, 982471 tok, 1047.6 s, 938 tok/s
+72.33.201.587 I moe-stats: math_orca_chat 2560/2707 seq, 991508 tok, 1057.1 s, 938 tok/s
+72.42.052.092 I moe-stats: math_orca_chat 2580/2707 seq, 999891 tok, 1065.9 s, 938 tok/s
+72.50.346.102 I moe-stats: math_orca_chat 2600/2707 seq, 1007751 tok, 1074.2 s, 938 tok/s
+72.58.392.981 I moe-stats: math_orca_chat 2620/2707 seq, 1015360 tok, 1082.3 s, 938 tok/s
+73.06.009.753 I moe-stats: math_orca_chat 2640/2707 seq, 1022264 tok, 1089.9 s, 938 tok/s
+73.13.749.986 I moe-stats: math_orca_chat 2660/2707 seq, 1029468 tok, 1097.6 s, 938 tok/s
+73.22.498.909 I moe-stats: math_orca_chat 2680/2707 seq, 1037862 tok, 1106.4 s, 938 tok/s
+73.30.557.808 I moe-stats: math_orca_chat 2700/2707 seq, 1045321 tok, 1114.4 s, 938 tok/s
+73.33.734.674 I moe-stats: math_orca_chat 2707/2707 seq, 1048304 tok, 1117.6 s, 938 tok/s
+73.33.740.927 I moe-stats: group math_orca_chat done: 1048304 tokens in 1117.6 s
+73.33.761.937 I moe-stats: wrote results/expert_usage/codemath_UD-Q4_K_XL.json (bad_ids=0 max|wsum-1|=3.35e-07 mismatched=0)
+	Command being timed: "/home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input codeqa:txt:calib/data/codeqa_calib.txt --ms-input codeqa_chat:jsonl:calib/data/codeqa_chat_calib.jsonl --ms-input math_orca:txt:calib/data/math_orca_calib.txt --ms-input math_orca_chat:jsonl:calib/data/math_orca_chat_calib.jsonl --ms-out results/expert_usage/codemath_UD-Q4_K_XL.json --ms-max-tokens 1048576 --ms-chunk 2048 -m /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 2048 -b 2048 -ub 512"
+	User time (seconds): 4498.82
+	System time (seconds): 25.62
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:13:35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14789380
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 4969956
+	Voluntary context switches: 1141013
+	Involuntary context switches: 46844
+	Swaps: 0
+	File system inputs: 69790136
+	File system outputs: 11776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+끝: 2026-12-19 12:24:17 rc=0
+498765ec6d23a1829d108f9b88522fedde87a89bc9c7eba7c0c65b713418b466  results/expert_usage/codemath_UD-Q4_K_XL.json

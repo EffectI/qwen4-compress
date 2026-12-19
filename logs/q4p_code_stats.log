@@ -1,0 +1,45 @@
+# 전문가 사용 통계 요약: code_py
+
+- 통계 파일: `results/expert_usage/code_py_UD-Q4_K_XL.json` (묶음 `code_py`)
+- 토큰 1,048,576개, 시퀀스 512개 (길이 2048), 처리 1021초
+- 모델: `/home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf`, 층 40개 × 전문가 256개, 토큰당 8개 선택
+- 한 번도 선택되지 않은 전문가: 전체 24개 / 10240개, 그런 층 12개
+- 비율은 모두 % 이다. count = 선택 횟수, weight = 선택 뒤 정규화한 라우터 가중치 합, reap = Σ 가중치 × ||전문가 출력||.
+- 상위 N 점유율은 그 지표로 줄 세운 상위 N개의 점유율이다. 버린 점유율은 선택 목록이 뺀 전문가들의 점유율이다.
+- 뺄 수 있는 수(w0.1 / w1 / reap1): 작은 쪽부터 뺄 때 빠진 가중치(또는 reap)가 0.1% / 1% / 1% 이하인 최대 개수.
+
+## 전체 요약 (층 40개의 평균 / 최소 / 최대)
+
+| 값 | 평균 | 최소 | 최대 |
+|---|---|---|---|
+| unused | 0.6 | 0 | 6 |
+| used_lt_10 | 1.25 | 0 | 8 |
+| top128_count | 90.79 | 79.71 | 96.31 |
+| top128_weight | 92.45 | 83.51 | 96.89 |
+| top128_reap | 94.72 | 89.34 | 98.06 |
+| top160_count | 95.27 | 89.37 | 98.13 |
+| top160_weight | 96.19 | 91.13 | 98.44 |
+| top160_reap | 97.44 | 94.02 | 99.03 |
+| top192_count | 98.07 | 94.87 | 99.21 |
+| top192_weight | 98.47 | 95.75 | 99.34 |
+| top192_reap | 99.00 | 97.25 | 99.61 |
+| top224_count | 99.56 | 98.49 | 99.88 |
+| top224_weight | 99.65 | 98.82 | 99.90 |
+| top224_reap | 99.77 | 99.31 | 99.95 |
+| droppable_w0.1 | 19.05 | 8 | 32 |
+| droppable_w1 | 54.65 | 29 | 77 |
+| droppable_reap1 | 66.05 | 38 | 97 |
+| wsum_pool_K224_dropped_count | 26.65 | 11.04 | 44.40 |
+| wsum_pool_K224_dropped_weight | 28.91 | 12.57 | 48.33 |
+| wsum_pool_K224_dropped_reap | 33.75 | 11.24 | 55.99 |
+| reap_pool_K192_dropped_count | 44.84 | 23.19 | 66.74 |
+| reap_pool_K192_dropped_weight | 47.30 | 24.24 | 68.67 |
+| reap_pool_K192_dropped_reap | 52.47 | 21.28 | 75.65 |
+| reap_pool_K160_dropped_count | 56.98 | 35.08 | 78.12 |
+| reap_pool_K160_dropped_weight | 59.46 | 36.53 | 81.45 |
+| reap_pool_K160_dropped_reap | 63.83 | 34.63 | 88.27 |
+| reap_pool_K128_dropped_count | 67.12 | 49.45 | 84.63 |
+| reap_pool_K128_dropped_weight | 69.12 | 50.12 | 87.00 |
+| reap_pool_K128_dropped_reap | 72.41 | 46.08 | 91.76 |
+| wsum_pool_K224_jacc_count | 0.8075 | 0.7708 | 0.8667 |
+끝 2026-12-19 10:58:44

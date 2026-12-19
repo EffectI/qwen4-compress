@@ -21,6 +21,8 @@
 입력 형식:
   fineweb2 : parquet (열 id, text)  → 문서 ID = id 열
   wikitext : wiki.*.raw             → 맨 윗단 제목 줄(' = 제목 = ')마다 문서 하나. 문서 ID = 'wikitext2_train/<순번>:<제목>'
+  jsonl    : 줄마다 {"doc_id": ..., "text": ...} → 줄 하나가 문서 하나 (2026-12-19 추가: 파이썬 표준 라이브러리 코드 후보,
+             생성 점검 프롬프트. 입력 형식만 추가했고 정규화·기준·평가 문항 필드는 그대로)
 
 출력: TSV (doc_id, eval_item_id, criterion, n, matched_ngrams, longest_run_chars, phrase) 와 요약 JSON.
 겹침이 0건이어도 머리줄만 있는 TSV 를 쓴다.
@@ -142,13 +144,18 @@ def iter_wikitext(path, prefix="wikitext2_train"):
     return docs
 
 
+def iter_jsonl(path):
+    with open(path, encoding="utf-8") as f:
+        return [(d["doc_id"], d["text"]) for d in map(json.loads, f) if d]
+
+
 def main():
     global G_ITEMS, G_IDX
     kind, src, out_tsv = sys.argv[1], Path(sys.argv[2]), Path(sys.argv[3])
     t0 = time.time()
     G_ITEMS = load_eval()
     G_IDX = build_index(G_ITEMS)
-    docs = iter_fineweb(src) if kind == "fineweb2" else iter_wikitext(src)
+    docs = {"fineweb2": iter_fineweb, "wikitext": iter_wikitext, "jsonl": iter_jsonl}[kind](src)
     with Pool(16) as pool:
         res = [r for part in pool.imap(scan, docs, chunksize=64) for r in part]
     res.sort()

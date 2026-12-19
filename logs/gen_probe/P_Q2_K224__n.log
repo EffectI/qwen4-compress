@@ -1,0 +1,13 @@
+[2026-12-19 12:46:27] == P_Q2_K224 (models/pruned/P_Q2_K224/P_Q2_K224.gguf models/pruned/P_Q2_K224/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608        5452       33088           1       87193      119155
+로딩 대기...... 준비됨
+로그: /home/data/qwen4-compression/logs/server_probe_P_Q2_K224_20261219_124627.log
+0.17.004.628 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 32768, kv_unified = 'false'
+apply-template: {"prompt":"<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nQ?<|im_end|>\n<|im_start|>assistant\n<think></think>"}
+| 구성 | 산수(N 꼴) 형식 /5 | 정답 /5 | 자리 글자(N 등) /5 | length 종료 /5 | 반복 /5 | 끝 문장 예 |
+|---|---|---|---|---|---|---|
+| P_Q2_K224 | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+VmHWM:	13287848 kB
+server_log /home/data/qwen4-compression/logs/server_probe_P_Q2_K224_20261219_124627.log
+stopped

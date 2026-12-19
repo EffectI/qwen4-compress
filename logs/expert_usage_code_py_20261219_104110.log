@@ -1,0 +1,89 @@
+# 2026-12-19 10:41:10 code_py
+# model /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
+# /home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input code_py:txt:calib/data/code_py_calib.txt --ms-max-tokens 1048576 --ms-chunk 2048
+0.00.732.051 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.732.058 W model has unused tensor blk.40.hc_attn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.732.068 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.732.095 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.732.097 W model has unused tensor blk.40.hc_ffn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.732.106 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.732.143 W model has unused tensor blk.40.attn_q.weight (size = 11534336 bytes) -- ignoring
+0.00.732.152 W model has unused tensor blk.40.attn_k.weight (size = 720896 bytes) -- ignoring
+0.00.732.161 W model has unused tensor blk.40.attn_v.weight (size = 720896 bytes) -- ignoring
+0.00.732.174 W model has unused tensor blk.40.attn_output.weight (size = 5767168 bytes) -- ignoring
+0.00.732.183 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.732.185 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.732.187 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.00.732.197 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.00.732.206 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.00.732.208 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.00.732.210 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.00.732.219 W model has unused tensor blk.40.ffn_down_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.732.237 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.732.246 W model has unused tensor blk.40.ffn_up_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.732.255 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.00.732.265 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.732.274 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.732.283 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.732.292 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 5767168 bytes) -- ignoring
+0.00.732.302 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.732.304 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.00.732.306 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.00.732.308 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 1441792 bytes) -- ignoring
+0.00.732.318 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 1441792 bytes) -- ignoring
+0.30.801.073 I cmn          init: llama threadpool init, n_threads = 20
+0.30.801.113 I moe-stats: arch=qwen4exp block_count=41 nextn=1 -> n_layer=40 n_expert=256 n_used=8 add_bos=0
+0.31.412.775 I moe-stats: group code_py (calib/data/code_py_calib.txt) 512 sequences
+1.11.523.245 I moe-stats: code_py 20/512 seq, 40960 tok, 40.1 s, 1021 tok/s
+1.51.476.871 I moe-stats: code_py 40/512 seq, 81920 tok, 80.1 s, 1023 tok/s
+2.31.265.885 I moe-stats: code_py 60/512 seq, 122880 tok, 119.9 s, 1025 tok/s
+3.10.621.164 I moe-stats: code_py 80/512 seq, 163840 tok, 159.2 s, 1029 tok/s
+3.49.951.704 I moe-stats: code_py 100/512 seq, 204800 tok, 198.5 s, 1032 tok/s
+4.29.377.437 I moe-stats: code_py 120/512 seq, 245760 tok, 238.0 s, 1033 tok/s
+5.09.384.845 I moe-stats: code_py 140/512 seq, 286720 tok, 278.0 s, 1031 tok/s
+5.48.654.206 I moe-stats: code_py 160/512 seq, 327680 tok, 317.2 s, 1033 tok/s
+6.29.223.043 I moe-stats: code_py 180/512 seq, 368640 tok, 357.8 s, 1030 tok/s
+7.09.324.484 I moe-stats: code_py 200/512 seq, 409600 tok, 397.9 s, 1029 tok/s
+7.49.079.104 I moe-stats: code_py 220/512 seq, 450560 tok, 437.7 s, 1029 tok/s
+8.28.901.536 I moe-stats: code_py 240/512 seq, 491520 tok, 477.5 s, 1029 tok/s
+9.08.667.313 I moe-stats: code_py 260/512 seq, 532480 tok, 517.3 s, 1029 tok/s
+9.48.637.604 I moe-stats: code_py 280/512 seq, 573440 tok, 557.2 s, 1029 tok/s
+10.28.492.910 I moe-stats: code_py 300/512 seq, 614400 tok, 597.1 s, 1029 tok/s
+11.08.376.006 I moe-stats: code_py 320/512 seq, 655360 tok, 637.0 s, 1029 tok/s
+11.47.985.337 I moe-stats: code_py 340/512 seq, 696320 tok, 676.6 s, 1029 tok/s
+12.28.020.212 I moe-stats: code_py 360/512 seq, 737280 tok, 716.6 s, 1029 tok/s
+13.08.203.066 I moe-stats: code_py 380/512 seq, 778240 tok, 756.8 s, 1028 tok/s
+13.48.446.571 I moe-stats: code_py 400/512 seq, 819200 tok, 797.0 s, 1028 tok/s
+14.28.510.416 I moe-stats: code_py 420/512 seq, 860160 tok, 837.1 s, 1028 tok/s
+15.08.292.726 I moe-stats: code_py 440/512 seq, 901120 tok, 876.9 s, 1028 tok/s
+15.48.247.962 I moe-stats: code_py 460/512 seq, 942080 tok, 916.8 s, 1028 tok/s
+16.28.233.599 I moe-stats: code_py 480/512 seq, 983040 tok, 956.8 s, 1027 tok/s
+17.08.100.208 I moe-stats: code_py 500/512 seq, 1024000 tok, 996.7 s, 1027 tok/s
+17.32.103.321 I moe-stats: code_py 512/512 seq, 1048576 tok, 1020.7 s, 1027 tok/s
+17.32.116.711 I moe-stats: group code_py done: 1048576 tokens in 1020.7 s
+17.32.122.063 I moe-stats: wrote results/expert_usage/code_py_UD-Q4_K_XL.json (bad_ids=0 max|wsum-1|=2.97e-07 mismatched=0)
+	Command being timed: "/home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input code_py:txt:calib/data/code_py_calib.txt --ms-out results/expert_usage/code_py_UD-Q4_K_XL.json --ms-max-tokens 1048576 --ms-chunk 2048 -m /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 2048 -b 2048 -ub 512"
+	User time (seconds): 1044.19
+	System time (seconds): 14.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 17:33.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14442980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5
+	Minor (reclaiming a frame) page faults: 4011151
+	Voluntary context switches: 341856
+	Involuntary context switches: 11065
+	Swaps: 0
+	File system inputs: 69637872
+	File system outputs: 2744
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+끝: 2026-12-19 10:58:44 rc=0
+7c0822c688fa618d737560e80aeaf198965866f6f2abb473dd0a5bbb6fb1d542  results/expert_usage/code_py_UD-Q4_K_XL.json

@@ -1,0 +1,13 @@
+[2026-12-19 12:35:13] == P5_Q2_K192_reap_max5 (models/pruned/P5_Q2_K192_reap_max5/P5_Q2_K192_reap_max5.gguf models/pruned/P5_Q2_K192_reap_max5/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+               총계         사용        여분      공유    버퍼/캐시    가용
+메모리:       124608        5582       31940           1       88222      119025
+로딩 대기..... 준비됨
+로그: /home/data/qwen4-compression/logs/server_probe_P5_Q2_K192_reap_max5_20261219_123513.log
+0.14.160.834 I srv    load_model: initializing, n_slots = 4, n_ctx_slot = 32768, kv_unified = 'false'
+apply-template: {"prompt":"<|im_start|>system\nReasoning effort is set to off.<|im_end|>\n<|im_start|>user\nQ?<|im_end|>\n<|im_start|>assistant\n<think></think>"}
+| 구성 | length 종료 /20 | 반복 /20 | 토큰 중앙값 코드/산수/한국어 | 코드 블록 닫힘 /10 | ast.parse /10 | 함수 정의 /10 | 코드 반복 /10 | 산수 형식 /5 | 산수 정답 /5 | 자리 글자 /5 | 한국어 형식 /5 | 한국어 정답 /5 | 한글 비율 중앙값 (최소) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| P5_Q2_K192_reap_max5 | 0 | 0 | 142/93/34 | 10 | 10 | 10 | 0 | 5 | 5 | 0 | 5 | 5 | 0.84 (0.69) |
+VmHWM:	16103108 kB
+server_log /home/data/qwen4-compression/logs/server_probe_P5_Q2_K192_reap_max5_20261219_123513.log
+stopped

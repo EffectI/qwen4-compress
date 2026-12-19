@@ -15,7 +15,7 @@ for C in "$@"; do
   [ -e "results/raw/$ID" ] && { say "이미 있음: $ID → 건너뜀"; continue; }
   say "== 작은 시험 $ID"
   LIMIT=50 PLE="$D/Qwen4-35B-A3B-engram-IQ4_NL.gguf" \
-    NOTE="작은 시험(200문항): $C (바탕 양자화본에서 전문가를 줄인 조합, 영어+한국어 통계로 선택)" \
+    NOTE="${NOTE:-작은 시험(200문항): $C (바탕 양자화본에서 전문가를 줄인 조합, 선택 목록은 models/pruned/$C/provenance.json)}" \
     scripts/71_measure.sh "$ID" "$D/$C.gguf" 1 2>&1 | tee -a "logs/${ID}_pipeline.log"
   rc=${PIPESTATUS[0]}
   if [ "$rc" -ne 0 ] || [ ! -f "results/raw/$ID/scores.json" ]; then

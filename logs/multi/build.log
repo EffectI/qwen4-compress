@@ -1,0 +1,87 @@
+[2026-12-19 11:05:39] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.4T  2.2T   38% /
+[2026-12-19 11:05:39] P3_Q2_K224_reap_pool3: 자르기 (UD-Q2_K_XL, reap_pool3_K224)
+썼다: models/pruned/P3_Q2_K224_reap_pool3/P3_Q2_K224_reap_pool3.gguf.part 14005410944 B sha256 c29acc348621cbe954b8599500b2834c3b9a5f2166548c94542efdeb16192365 (14 s)
+남긴 전문가 목록: models/pruned/P3_Q2_K224_reap_pool3/kept_experts.json
+P3_Q2_K224_reap_pool3	14005410944	c29acc348621cbe954b8599500b2834c3b9a5f2166548c94542efdeb16192365	합계 25525669184	(sha 재계산 6초)
+P3_Q2_K224_reap_pool3: KV {'expert_count': 224, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 11:06:13] P3_Q2_K224_reap_max3: 자르기 (UD-Q2_K_XL, reap_max3_K224)
+썼다: models/pruned/P3_Q2_K224_reap_max3/P3_Q2_K224_reap_max3.gguf.part 14005410944 B sha256 5a3b51d90ec2cf372310e0be8e121c391c5d648377a46c1cb81d224c82047eb1 (15 s)
+남긴 전문가 목록: models/pruned/P3_Q2_K224_reap_max3/kept_experts.json
+P3_Q2_K224_reap_max3	14005410944	5a3b51d90ec2cf372310e0be8e121c391c5d648377a46c1cb81d224c82047eb1	합계 25525669184	(sha 재계산 6초)
+P3_Q2_K224_reap_max3: KV {'expert_count': 224, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 11:06:49] P3_Q2_K192_reap_pool3: 자르기 (UD-Q2_K_XL, reap_pool3_K192)
+썼다: models/pruned/P3_Q2_K192_reap_pool3/P3_Q2_K192_reap_pool3.gguf.part 12336077952 B sha256 1e6e089ecb1868bfdb3b8e70d3d8503434870aea0ac388916545f26d73f3ebf1 (13 s)
+남긴 전문가 목록: models/pruned/P3_Q2_K192_reap_pool3/kept_experts.json
+P3_Q2_K192_reap_pool3	12336077952	1e6e089ecb1868bfdb3b8e70d3d8503434870aea0ac388916545f26d73f3ebf1	합계 23856336192	(sha 재계산 6초)
+P3_Q2_K192_reap_pool3: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 11:07:21] P3_Q2_K192_reap_max3: 자르기 (UD-Q2_K_XL, reap_max3_K192)
+썼다: models/pruned/P3_Q2_K192_reap_max3/P3_Q2_K192_reap_max3.gguf.part 12336077952 B sha256 74f300be3331cfdc2dfad73d855c11bbfa61d1769f66001dd5ec8a331c8a8b94 (13 s)
+남긴 전문가 목록: models/pruned/P3_Q2_K192_reap_max3/kept_experts.json
+P3_Q2_K192_reap_max3	12336077952	74f300be3331cfdc2dfad73d855c11bbfa61d1769f66001dd5ec8a331c8a8b94	합계 23856336192	(sha 재계산 6초)
+P3_Q2_K192_reap_max3: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 11:07:54] 끝
+MemAvailable:   121729916 kB
+Dirty:           8029296 kB
+Writeback:             0 kB
+[2026-12-19 12:25:10] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.4T  2.2T   40% /
+[2026-12-19 12:25:10] P5_Q2_K224_reap_pool5: 자르기 (UD-Q2_K_XL, reap_pool5_K224)
+썼다: models/pruned/P5_Q2_K224_reap_pool5/P5_Q2_K224_reap_pool5.gguf.part 14005410944 B sha256 203b7cee7c6386cbe2c9ee85e9fb6e975b6d192d0d13911ad06bbf841d90c565 (15 s)
+남긴 전문가 목록: models/pruned/P5_Q2_K224_reap_pool5/kept_experts.json
+P5_Q2_K224_reap_pool5	14005410944	203b7cee7c6386cbe2c9ee85e9fb6e975b6d192d0d13911ad06bbf841d90c565	합계 25525669184	(sha 재계산 6초)
+P5_Q2_K224_reap_pool5: KV {'expert_count': 224, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:25:46] P5_Q2_K224_reap_max5: 자르기 (UD-Q2_K_XL, reap_max5_K224)
+썼다: models/pruned/P5_Q2_K224_reap_max5/P5_Q2_K224_reap_max5.gguf.part 14005410944 B sha256 473c9dc02a0d4ec4aabb275e11dda41329ade12cb7677fc8eb65847ad015bccb (14 s)
+남긴 전문가 목록: models/pruned/P5_Q2_K224_reap_max5/kept_experts.json
+P5_Q2_K224_reap_max5	14005410944	473c9dc02a0d4ec4aabb275e11dda41329ade12cb7677fc8eb65847ad015bccb	합계 25525669184	(sha 재계산 6초)
+P5_Q2_K224_reap_max5: KV {'expert_count': 224, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:26:21] P5_Q2_K224_reap_pool5c: 자르기 (UD-Q2_K_XL, reap_pool5c_K224)
+썼다: models/pruned/P5_Q2_K224_reap_pool5c/P5_Q2_K224_reap_pool5c.gguf.part 14005410944 B sha256 c12e05a754c468a2232c69a47b79cc0ea41a0ae0715e73e97f5d9e4032f52089 (15 s)
+남긴 전문가 목록: models/pruned/P5_Q2_K224_reap_pool5c/kept_experts.json
+P5_Q2_K224_reap_pool5c	14005410944	c12e05a754c468a2232c69a47b79cc0ea41a0ae0715e73e97f5d9e4032f52089	합계 25525669184	(sha 재계산 6초)
+P5_Q2_K224_reap_pool5c: KV {'expert_count': 224, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:26:58] P5_Q2_K224_reap_max5c: 자르기 (UD-Q2_K_XL, reap_max5c_K224)
+썼다: models/pruned/P5_Q2_K224_reap_max5c/P5_Q2_K224_reap_max5c.gguf.part 14005410944 B sha256 8d6ec3a46b14cf15f5a88662cbba8e889ad442e594f837f0404645525ea5466b (15 s)
+남긴 전문가 목록: models/pruned/P5_Q2_K224_reap_max5c/kept_experts.json
+P5_Q2_K224_reap_max5c	14005410944	8d6ec3a46b14cf15f5a88662cbba8e889ad442e594f837f0404645525ea5466b	합계 25525669184	(sha 재계산 6초)
+P5_Q2_K224_reap_max5c: KV {'expert_count': 224, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:27:33] P5_Q2_K192_reap_pool5: 자르기 (UD-Q2_K_XL, reap_pool5_K192)
+썼다: models/pruned/P5_Q2_K192_reap_pool5/P5_Q2_K192_reap_pool5.gguf.part 12336077952 B sha256 948b8ee06597e16eb05fb496be1dc6a05aa08e2906aa840ec4dad6684a156c07 (13 s)
+남긴 전문가 목록: models/pruned/P5_Q2_K192_reap_pool5/kept_experts.json
+P5_Q2_K192_reap_pool5	12336077952	948b8ee06597e16eb05fb496be1dc6a05aa08e2906aa840ec4dad6684a156c07	합계 23856336192	(sha 재계산 6초)
+P5_Q2_K192_reap_pool5: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:28:06] P5_Q2_K192_reap_max5: 자르기 (UD-Q2_K_XL, reap_max5_K192)
+썼다: models/pruned/P5_Q2_K192_reap_max5/P5_Q2_K192_reap_max5.gguf.part 12336077952 B sha256 5a034c5bf154482eda1b8f7b55e7239ffcb33d5148d4a052d4cb8db6963c7f81 (14 s)
+남긴 전문가 목록: models/pruned/P5_Q2_K192_reap_max5/kept_experts.json
+P5_Q2_K192_reap_max5	12336077952	5a034c5bf154482eda1b8f7b55e7239ffcb33d5148d4a052d4cb8db6963c7f81	합계 23856336192	(sha 재계산 6초)
+P5_Q2_K192_reap_max5: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:28:40] P5_Q2_K192_reap_pool5c: 자르기 (UD-Q2_K_XL, reap_pool5c_K192)
+썼다: models/pruned/P5_Q2_K192_reap_pool5c/P5_Q2_K192_reap_pool5c.gguf.part 12336077952 B sha256 4c0d266435e2441d340f7d9f305d0776552a20b80ace9d79c73b92781021a41c (14 s)
+남긴 전문가 목록: models/pruned/P5_Q2_K192_reap_pool5c/kept_experts.json
+P5_Q2_K192_reap_pool5c	12336077952	4c0d266435e2441d340f7d9f305d0776552a20b80ace9d79c73b92781021a41c	합계 23856336192	(sha 재계산 6초)
+P5_Q2_K192_reap_pool5c: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:29:13] P5_Q2_K192_reap_max5c: 자르기 (UD-Q2_K_XL, reap_max5c_K192)
+썼다: models/pruned/P5_Q2_K192_reap_max5c/P5_Q2_K192_reap_max5c.gguf.part 12336077952 B sha256 85c590ade7488daec45d75a5acf92b15644f902a39fcb8733a2c4de8bd35c25d (14 s)
+남긴 전문가 목록: models/pruned/P5_Q2_K192_reap_max5c/kept_experts.json
+P5_Q2_K192_reap_max5c	12336077952	85c590ade7488daec45d75a5acf92b15644f902a39fcb8733a2c4de8bd35c25d	합계 23856336192	(sha 재계산 6초)
+P5_Q2_K192_reap_max5c: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:29:47] P3_Q2_K160_reap_pool3: 자르기 (UD-Q2_K_XL, reap_pool3_K160)
+썼다: models/pruned/P3_Q2_K160_reap_pool3/P3_Q2_K160_reap_pool3.gguf.part 10666744960 B sha256 d367d5811804e0f279da9fe068ec27a85b957ae976f1683e484f1efd3b664447 (12 s)
+남긴 전문가 목록: models/pruned/P3_Q2_K160_reap_pool3/kept_experts.json
+P3_Q2_K160_reap_pool3	10666744960	d367d5811804e0f279da9fe068ec27a85b957ae976f1683e484f1efd3b664447	합계 22187003200	(sha 재계산 5초)
+P3_Q2_K160_reap_pool3: KV {'expert_count': 160, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:30:18] P5_Q2_K160_reap_pool5c: 자르기 (UD-Q2_K_XL, reap_pool5c_K160)
+썼다: models/pruned/P5_Q2_K160_reap_pool5c/P5_Q2_K160_reap_pool5c.gguf.part 10666744960 B sha256 12f7dc4fe51da7183bf2e649f29f5822f19feab16c7cf24ac62b449984149801 (12 s)
+남긴 전문가 목록: models/pruned/P5_Q2_K160_reap_pool5c/kept_experts.json
+P5_Q2_K160_reap_pool5c	10666744960	12f7dc4fe51da7183bf2e649f29f5822f19feab16c7cf24ac62b449984149801	합계 22187003200	(sha 재계산 5초)
+P5_Q2_K160_reap_pool5c: KV {'expert_count': 160, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:30:49] P5_Q2_K128_reap_pool5c: 자르기 (UD-Q2_K_XL, reap_pool5c_K128)
+썼다: models/pruned/P5_Q2_K128_reap_pool5c/P5_Q2_K128_reap_pool5c.gguf.part 8997411968 B sha256 4fd60631fa112f0e3eb6e15f9c87478d282d64c001d6d3afde3a47071bde3ac4 (11 s)
+남긴 전문가 목록: models/pruned/P5_Q2_K128_reap_pool5c/kept_experts.json
+P5_Q2_K128_reap_pool5c	8997411968	4fd60631fa112f0e3eb6e15f9c87478d282d64c001d6d3afde3a47071bde3ac4	합계 20517670208	(sha 재계산 4초)
+P5_Q2_K128_reap_pool5c: KV {'expert_count': 128, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-19 12:31:18] 끝
+MemAvailable:   122118596 kB
+Dirty:           5463608 kB
+Writeback:             0 kB

@@ -1,0 +1,56 @@
+[2026-12-19 12:45:47] Dirty+Writeback 8744 kB, MemAvailable:   122287456 kB
+[2026-12-19 12:45:47] == base_UD-Q2_K_XL (models/Qwen4-35B-A3B-GGUF/UD-Q2_K_XL/Qwen4-35B-A3B-UD-Q2_K_XL-00001-of-00002.gguf )
+[2026-12-19 12:46:12] 끝: base_UD-Q2_K_XL
+| base_UD-Q2_K_XL | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:46:12] == P_Q2_K160 (models/pruned/P_Q2_K160/P_Q2_K160.gguf models/pruned/P_Q2_K160/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:46:27] 끝: P_Q2_K160
+| P_Q2_K160 | 1 | 1 | 4 | 0 | 0 | The answer is N. |
+[2026-12-19 12:46:27] == P_Q2_K224 (models/pruned/P_Q2_K224/P_Q2_K224.gguf models/pruned/P_Q2_K224/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:46:58] 끝: P_Q2_K224
+| P_Q2_K224 | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:46:58] == P3_Q2_K224_reap_pool3 (models/pruned/P3_Q2_K224_reap_pool3/P3_Q2_K224_reap_pool3.gguf models/pruned/P3_Q2_K224_reap_pool3/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:47:27] 끝: P3_Q2_K224_reap_pool3
+| P3_Q2_K224_reap_pool3 | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:47:27] == P3_Q2_K224_reap_max3 (models/pruned/P3_Q2_K224_reap_max3/P3_Q2_K224_reap_max3.gguf models/pruned/P3_Q2_K224_reap_max3/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:47:57] 끝: P3_Q2_K224_reap_max3
+| P3_Q2_K224_reap_max3 | 4 | 4 | 0 | 0 | 0 | </user> |
+[2026-12-19 12:47:57] == P3_Q2_K192_reap_pool3 (models/pruned/P3_Q2_K192_reap_pool3/P3_Q2_K192_reap_pool3.gguf models/pruned/P3_Q2_K192_reap_pool3/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:48:22] 끝: P3_Q2_K192_reap_pool3
+| P3_Q2_K192_reap_pool3 | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:48:22] == P3_Q2_K192_reap_max3 (models/pruned/P3_Q2_K192_reap_max3/P3_Q2_K192_reap_max3.gguf models/pruned/P3_Q2_K192_reap_max3/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:48:47] 끝: P3_Q2_K192_reap_max3
+| P3_Q2_K192_reap_max3 | 5 | 5 | 0 | 0 | 0 | The answer is 28 |
+[2026-12-19 12:48:47] == P5_Q2_K224_reap_pool5 (models/pruned/P5_Q2_K224_reap_pool5/P5_Q2_K224_reap_pool5.gguf models/pruned/P5_Q2_K224_reap_pool5/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:49:11] 끝: P5_Q2_K224_reap_pool5
+| P5_Q2_K224_reap_pool5 | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:49:11] == P5_Q2_K224_reap_max5 (models/pruned/P5_Q2_K224_reap_max5/P5_Q2_K224_reap_max5.gguf models/pruned/P5_Q2_K224_reap_max5/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:49:38] 끝: P5_Q2_K224_reap_max5
+| P5_Q2_K224_reap_max5 | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:49:38] == P5_Q2_K224_reap_pool5c (models/pruned/P5_Q2_K224_reap_pool5c/P5_Q2_K224_reap_pool5c.gguf models/pruned/P5_Q2_K224_reap_pool5c/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:50:04] 끝: P5_Q2_K224_reap_pool5c
+| P5_Q2_K224_reap_pool5c | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:50:04] == P5_Q2_K224_reap_max5c (models/pruned/P5_Q2_K224_reap_max5c/P5_Q2_K224_reap_max5c.gguf models/pruned/P5_Q2_K224_reap_max5c/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:50:29] 끝: P5_Q2_K224_reap_max5c
+| P5_Q2_K224_reap_max5c | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:50:29] == P5_Q2_K192_reap_pool5 (models/pruned/P5_Q2_K192_reap_pool5/P5_Q2_K192_reap_pool5.gguf models/pruned/P5_Q2_K192_reap_pool5/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:50:56] 끝: P5_Q2_K192_reap_pool5
+| P5_Q2_K192_reap_pool5 | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:50:56] == P5_Q2_K192_reap_max5 (models/pruned/P5_Q2_K192_reap_max5/P5_Q2_K192_reap_max5.gguf models/pruned/P5_Q2_K192_reap_max5/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:51:20] 끝: P5_Q2_K192_reap_max5
+| P5_Q2_K192_reap_max5 | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:51:20] == P5_Q2_K192_reap_pool5c (models/pruned/P5_Q2_K192_reap_pool5c/P5_Q2_K192_reap_pool5c.gguf models/pruned/P5_Q2_K192_reap_pool5c/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:51:43] 끝: P5_Q2_K192_reap_pool5c
+| P5_Q2_K192_reap_pool5c | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:51:43] == P5_Q2_K192_reap_max5c (models/pruned/P5_Q2_K192_reap_max5c/P5_Q2_K192_reap_max5c.gguf models/pruned/P5_Q2_K192_reap_max5c/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:52:06] 끝: P5_Q2_K192_reap_max5c
+| P5_Q2_K192_reap_max5c | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:52:06] == P3_Q2_K160_reap_pool3 (models/pruned/P3_Q2_K160_reap_pool3/P3_Q2_K160_reap_pool3.gguf models/pruned/P3_Q2_K160_reap_pool3/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:52:29] 끝: P3_Q2_K160_reap_pool3
+| P3_Q2_K160_reap_pool3 | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:52:29] == P5_Q2_K160_reap_pool5c (models/pruned/P5_Q2_K160_reap_pool5c/P5_Q2_K160_reap_pool5c.gguf models/pruned/P5_Q2_K160_reap_pool5c/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:52:52] 끝: P5_Q2_K160_reap_pool5c
+| P5_Q2_K160_reap_pool5c | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:52:52] == P5_Q2_K128_reap_pool5c (models/pruned/P5_Q2_K128_reap_pool5c/P5_Q2_K128_reap_pool5c.gguf models/pruned/P5_Q2_K128_reap_pool5c/Qwen4-35B-A3B-engram-IQ4_NL.gguf)
+[2026-12-19 12:53:10] 끝: P5_Q2_K128_reap_pool5c
+| P5_Q2_K128_reap_pool5c | 5 | 5 | 0 | 0 | 0 | The answer is 28. |
+[2026-12-19 12:53:10] == 차례 끝
