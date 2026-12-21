@@ -121,6 +121,17 @@
   ],
   "n_weights_all_shards": 56376690560
  },
+ "8d6ec3a46b14cf15f5a88662cbba8e889ad442e594f837f0404645525ea5466b": {
+  "bpw_all_shards": 3.9643,
+  "bpw_first_shard": 3.6105,
+  "expert_count": 224,
+  "expert_used_count": 8,
+  "files": [
+   "models/pruned/P5_Q2_K224_reap_max5c/P5_Q2_K224_reap_max5c.gguf",
+   "models/pruned/P5_Q2_K224_reap_max5c/Qwen4-35B-A3B-engram-IQ4_NL.gguf"
+  ],
+  "n_weights_all_shards": 51488912512
+ },
  "c70ce391c1a6bb464837e52c5c5648292cb48b7ab38fb01b2238ed0676b97cb8": {
   "bpw_all_shards": 5.1409,
   "bpw_first_shard": 5.5066,

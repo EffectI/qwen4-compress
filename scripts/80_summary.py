@@ -25,6 +25,9 @@
 
 --check  58_retention.py 를 임시 폴더로 다시 돌려 results/retention/*.json 과 같은지 확인한다(표는 바꾸지 않는다).
 
+가지치기본(전문가 일부만 남긴 본체 1개 + 별도 테이블 파일, 서버 인자 --ple)도 같은 방식이다: 파일 크기는 model_files 의
+합(본체 + 테이블), 남긴 전문가 수는 본체 GGUF 헤더의 expert_count 다. 검증 기록의 단서는 VERIFY_NOTE·EXTRA_NOTES 에 옮긴다.
+
 새 구성(가지치기·조합)을 넣을 때는 CONFIGS 에 한 줄을 더한다. 7장 순서 밖에서 잰 구성은 판정 순서를 None 으로
 적는다(그 계열의 '참고(확증 아님)'으로 들어가고 확증 판정 칸은 '확증 아님(판정 순서 밖)'). 검증을 통과했는데 CONFIGS 에
 없는 실행은 '미분류(참고)'로 표에 넣고 경고를 낸다.
@@ -68,8 +71,35 @@ CONFIGS = [
     ("UD-IQ2_XXS", "A 양자화", None, ["quant_UD-IQ2_XXS"]),
     ("UD-IQ1_M", "A 양자화", None, ["quant_UD-IQ1_M"]),
     ("UD-IQ1_S", "A 양자화", None, ["quant_UD-IQ1_S"]),
+    # 계열 C(조합·채택 기법). 7장 순서 1: 공개 가지치기본(층당 전문가 128/256, UD-Q4_K_XL에서 잘라낸 것과 바이트 동일).
+    ("REAP128 + UD-Q4_K_XL (공개 가지치기본)", "C 조합·채택 기법", 1, ["combo_REAP128_UD-Q4_K_XL"]),
+    # 자체 제작 가지치기본(UD-Q2_K_XL 바탕, 224/256 유지, 5분야 통계 최댓값 기준). 7장 순서 밖.
+    ("P5_Q2_K224_reap_max5c (자체 가지치기 224 + UD-Q2_K_XL)", "C 조합·채택 기법", None, ["combo_P5_Q2_K224_reap_max5c"]),
 ]
-ORDER_TEXT = {"A 양자화": "Q8_0 → UD-Q6_K_XL → UD-Q5_K_XL → UD-Q4_K_XL → UD-Q3_K_XL → UD-Q2_K_XL"}
+ORDER_TEXT = {"A 양자화": "Q8_0 → UD-Q6_K_XL → UD-Q5_K_XL → UD-Q4_K_XL → UD-Q3_K_XL → UD-Q2_K_XL",
+              "C 조합·채택 기법": "REAP128 + UD-Q4_K_XL → REAP128 + UD-Q3_K_XL → REAP128 + UD-Q2_K_XL"}
+
+# 검증 기록에 적힌 단서. 표의 '검증 기록' 칸 뒤에 붙이는 말과 '비고'에 더하는 말 (results/verify/<실행 ID>.md 에서 옮김).
+VERIFY_NOTE = {
+    "combo_REAP128_UD-Q4_K_XL": "통과, 데이터 분리 확인 불가(공개본의 보정 데이터 목록 없음, 사용자 결정 2026-12-21)",
+    "combo_P5_Q2_K224_reap_max5c": "통과",
+}
+EXTRA_NOTES = {
+    "combo_REAP128_UD-Q4_K_XL": [
+        "공개 파일 anik-jha/Qwen4-35B-A3B-16GB-DFlash-GGUF 의 REAP50-UD-Q4_K_XL(층당 전문가 128/256)과 Unsloth IQ4_NL 테이블. "
+        "텐서가 Unsloth UD-Q4_K_XL 첫 조각에서 공개 선택 목록대로 고른 바이트와 같음(검증 기록)",
+        "데이터 분리: 확인 불가. 공개본의 보정 데이터 문항 목록이 없어 평가 문항과 문항 단위로 대조하지 못함(사용자 결정 2026-12-21)",
+        "KMMLU 0점: 한국어 문항에 한국어 대신 주로 라틴 문자·한자로 답하고 '정답: X' 형식을 지키지 못함(추출 실패 299/300, "
+        "남은 1문항은 오답, 출력 상한 도달 102, 검증 기록)",
+    ],
+    "combo_P5_Q2_K224_reap_max5c": [
+        "자체 제작: UD-Q2_K_XL 첫 조각에서 층당 전문가 224/256 을 남기고 바이트를 잘라냄(재양자화 없음). 선택 목록 reap_max5c_K224 "
+        "(영어·한국어·코드·코드 문답·수학 5분야 전문가 사용 통계의 최댓값 기준)",
+        "계열 C 판정 순서 1(공개 가지치기본)이 불합격이라 순서가 끊겼고, 이 구성은 순서에도 없음",
+        "단서: 1회 측정. 작은 시험 6개 중 200문항 점수가 가장 좋은 것을 골라 쟀고 전체 측정이 그 200문항을 포함해 점추정이 위로 "
+        "치우쳤을 수 있음(선택 편향, 크기는 재지 않음, 검증 기록)",
+    ],
+}
 
 COLUMNS = [
     "구성", "행 종류", "실행 ID", "장비 구성", "계열", "판정 순서", "확증 여부",
@@ -219,7 +249,8 @@ def resource_cols(rec, notes):
         "출력 상한 도달 수": rec["speed"]["hit_max_gen_toks"],
         "장비 구성": rec["server"]["topology"],
         "모델 해시 공개값 일치": "예" if all(f.get("matches_published") == "yes" for f in rec["model_files"]) else
-                              ",".join(str(f.get("matches_published")) for f in rec["model_files"]),
+                              " + ".join({"yes": "예"}.get(f.get("matches_published"), str(f.get("matches_published")))
+                                         for f in rec["model_files"]),
     }
 
 
@@ -367,7 +398,9 @@ def main():
                          "빈 응답·추출 실패·출력 상한 도달은 실행들의 합")
         if len(ok_runs) == 1:
             row["두 실행 대조"] = "1회 측정"
-        row["검증 기록"] = "; ".join(status[r][1] for r in ok_runs)
+        row["검증 기록"] = "; ".join(status[r][1] + (f" ({VERIFY_NOTE[r]})" if r in VERIFY_NOTE else "") for r in ok_runs)
+        for r in ok_runs:
+            notes.extend(EXTRA_NOTES.get(r, []))
         row["비고"] = "; ".join(notes)
         cfg_rows.append(row)
         # 여러 번 잰 구성: 기준선처럼 개별 실행 행을 참고로 덧붙인다
