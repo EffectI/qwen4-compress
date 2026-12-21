@@ -13,6 +13,13 @@
        벤치마크별(구성 15개)과 전체. 구간은 구성 단위 부트스트랩(백분위수, 10,000회).
   S3나: R1~R3 의 벤치마크별 점수와 범위. (S3가의 Jaccard 는 scripts/29n_select_paper.py 가 results/paper/jaccard.json 에 계산한다.)
   S4 : A5 두 실행의 문항 뒤집힘 수와 정확 p.
+  S6 : 특이성. 주 대조의 빼기 구성마다 (대응 벤치마크의 하락) − (나머지 세 벤치마크 하락의 평균), 하락 = A5(run1) − 구성.
+       구간은 벤치마크 안에서 문항을 다시 뽑는 쌍체·층화 부트스트랩(백분위수, 10,000회).
+  S2b: 대응 분야를 선택에 쓰지 않은 구성만(벤치마크마다 5~6개)의 Spearman 과, 벤치마크별 평균을 뺀 뒤의 기울기
+       (버린 점유율 1%p당 정확도 변화, %p). 기울기 구간은 x 를 고정하고 문항을 다시 뽑는 쌍체·층화 부트스트랩.
+  D  : 용량-반응(A5, Dk15, Dk25, Dk35, Lk). x = 한국어 글의 버린 reap_sum 점유율(results/paper/dose_dropped_share.json),
+       y = 벤치마크 정확도. 최소제곱 기울기(1%p당 %p)와 문항 단위 쌍체 부트스트랩 95% 구간. KMMLU 기울기가 가설 D
+       (구간이 0을 포함하지 않으면 기각, 양측 0.05, 주 대조와 별도 묶음). 나머지 벤치마크와 (KMMLU − 나머지 평균)은 기술 통계.
   S5 : 8,000자를 넘는 응답 수, 출력 상한 도달 수(run.json), 빈 응답·추출 실패 수, KMMLU 응답의 한글 비율 중앙값.
 """
 import argparse
@@ -37,6 +44,11 @@ PRIMARY = [("P1", "Lk", "kmmlu"), ("P2", "Lcq", "humaneval"), ("P3", "Lm", "gsm8
 # 벤치마크의 대응 분야 (PAPER_PROTOCOL.md 2장, S2에서 HumanEval 은 q)
 MATCH = {"mmlu_pro": "e", "kmmlu": "k", "humaneval": "q", "gsm8k": "m"}
 CURVE = ["paper_K128_A5", "paper_K160_A5", "paper_K224_A5"]
+DOSE = ["Dk15", "Dk25", "Dk35"]                 # 용량-반응 구성 (PAPER_PROTOCOL.md 3장, 2026-12-21 추가)
+DOSE_ORDER = ["A5", "Dk15", "Dk25", "Dk35", "Lk"]
+# 구성이 선택에 쓴 분야 (S2b 에서 "대응 분야를 쓰지 않은 구성"을 가르는 데 쓴다. R1~R3 와 A5 는 5분야 전부)
+USED = {"A5": "ekcqm", "Le": "kcqm", "Lk": "ecqm", "Lc": "ekqm", "Lq": "ekcm", "Lcq": "ekm", "Lm": "ekcq",
+        "Se": "e", "Sk": "k", "Sc": "c", "Sq": "q", "Sm": "m", "R1": "ekcqm", "R2": "ekcqm", "R3": "ekcqm"}
 
 
 def rid(name):
@@ -107,6 +119,22 @@ def spearman(x, y):
     if rx.std() == 0 or ry.std() == 0:
         return float("nan")
     return float(np.corrcoef(rx, ry)[0, 1])
+
+
+def slope(x, y):
+    """y = a + b x 의 최소제곱 기울기 b."""
+    x, y = np.asarray(x, dtype=float), np.asarray(y, dtype=float)
+    xc = x - x.mean()
+    return float((xc * (y - y.mean())).sum() / (xc ** 2).sum())
+
+
+def boot_idx(key, n):
+    """대조 이름에서 정한 시드로 문항 번호를 다시 뽑는다 (B × n)."""
+    return np.random.default_rng([SEED, zlib.crc32(key.encode())]).integers(0, n, size=(B, n))
+
+
+def ci(v):
+    return [float(np.percentile(v, 2.5)), float(np.percentile(v, 97.5))]
 
 
 def hangul_ratio(s):
@@ -206,6 +234,79 @@ def main():
     else:
         rep["S2"] = "미측정 또는 dropped_share.json 없음"
 
+    # S6 특이성
+    if a5[0] is not None:
+        s6 = {}
+        for pid, cfg, bench in PRIMARY:
+            if runs[cfg] is None:
+                continue
+            drop, bdrop = {}, {}
+            for b in BENCH:
+                d = a5[0][b][1] - runs[cfg][b][1]
+                drop[b] = float(d.mean())
+                bdrop[b] = d[boot_idx(f"S6/{cfg}/{b}", len(d))].mean(axis=1)
+            others = [b for b in BENCH if b != bench]
+            sp = drop[bench] - float(np.mean([drop[b] for b in others]))
+            bsp = bdrop[bench] - np.mean([bdrop[b] for b in others], axis=0)
+            s6[pid] = {"config": cfg, "matched": bench, "drop": drop, "specificity": sp, "ci95": ci(bsp)}
+        rep["S6"] = s6
+
+    # S2b 대응 분야를 쓰지 않은 구성만
+    if ds.exists() and all(v is not None for v in q2):
+        share = json.loads(ds.read_text())["lists"]
+        allruns = {"A5": a5[0], **runs}
+        s2b, xs, cols = {}, [], []          # cols: 점마다 (벤치마크, 문항별 정오 − 기준)
+        for b in BENCH:
+            names = [n for n in USED if MATCH[b] not in USED[n] and allruns.get(n) is not None]
+            base = np.mean([q[b][1] for q in q2], axis=0)
+            x = [share[n][MATCH[b]]["r_mean"] for n in names]
+            y = [float((allruns[n][b][1] - base).mean()) for n in names]
+            s2b[b] = {"configs": names, "x_pct": x, "diff_vs_q2": y, "spearman": spearman(x, y) if len(names) > 2 else None}
+            xm = float(np.mean(x)) if x else 0.0
+            for n, xv in zip(names, x):
+                xs.append(xv - xm)
+                cols.append((b, allruns[n][b][1] - base))
+        if len(xs) > 2:
+            xs = np.array(xs)
+            idx = {b: boot_idx(f"S2b/{b}", len(q2[0][b][1])) for b in BENCH}
+
+            def pooled(means):      # 벤치마크 안에서 평균을 뺀 y 를 x 에 회귀 (단위: 1%p당 %p)
+                y = np.array(means, dtype=float)
+                for b in BENCH:
+                    m = np.array([c[0] == b for c in cols])
+                    if m.any():
+                        y[m] -= y[m].mean()
+                return float((xs * y).sum() / (xs ** 2).sum() * 100)
+            est = pooled([c[1].mean() for c in cols])
+            bm = np.stack([c[1][idx[c[0]]].mean(axis=1) for c in cols], axis=1)     # B × 점
+            s2b["pooled_slope_pp_per_pct"] = {"n_points": len(xs), "slope": est, "ci95": ci([pooled(r) for r in bm])}
+        rep["S2b"] = s2b
+
+    # D 용량-반응
+    dd = ROOT / "results" / "paper" / "dose_dropped_share.json"
+    dose_runs = {"A5": a5[0], "Lk": runs["Lk"], **{n: load(rid(n)) for n in DOSE}}
+    rep["missing"] += [rid(n) for n in DOSE if dose_runs[n] is None]
+    if dd.exists() and all(dose_runs[n] is not None for n in DOSE_ORDER):
+        x = [json.loads(dd.read_text())["lists"][n]["k"]["r_mean"] for n in DOSE_ORDER]
+        dose = {"x_dropped_k_r_share_pct": dict(zip(DOSE_ORDER, x)), "benchmarks": {}}
+        bs = {}
+        for b in BENCH:
+            m = np.stack([dose_runs[n][b][1] for n in DOSE_ORDER], axis=1)          # 문항 × 구성
+            idx = boot_idx(f"D/{b}", len(m))
+            bs[b] = np.array([slope(x, m[i].mean(axis=0)) for i in idx]) * 100
+            dose["benchmarks"][b] = {"scores": dict(zip(DOSE_ORDER, map(float, m.mean(axis=0)))),
+                                     "slope_pp_per_pct": slope(x, m.mean(axis=0)) * 100, "ci95": ci(bs[b])}
+        k = dose["benchmarks"]["kmmlu"]
+        dose["hypothesis_D"] = {"benchmark": "kmmlu", "slope_pp_per_pct": k["slope_pp_per_pct"], "ci95": k["ci95"],
+                                "reject": bool(k["ci95"][1] < 0 or k["ci95"][0] > 0),
+                                "direction": "예상 방향(음수)" if k["slope_pp_per_pct"] < 0 else "예상과 반대 또는 0"}
+        oth = [b for b in BENCH if b != "kmmlu"]
+        dose["kmmlu_minus_others"] = {"diff": k["slope_pp_per_pct"] - float(np.mean([dose["benchmarks"][b]["slope_pp_per_pct"] for b in oth])),
+                                      "ci95": ci(bs["kmmlu"] - np.mean([bs[b] for b in oth], axis=0))}
+        rep["D"] = dose
+    else:
+        rep["D"] = "미측정 또는 dose_dropped_share.json 없음"
+
     # S3 (나)
     rs = {n: runs[n] for n in ("R1", "R2", "R3") if runs[n] is not None}
     if rs:
@@ -218,7 +319,7 @@ def main():
         rep["S4"] = {b: contrast(a5[0][b], a5[1][b], f"S4/{b}") for b in BENCH}
 
     # S5, 전문가 수별 곡선
-    rep["S5"] = {r: collapse(r) for r in [*A5, *map(rid, CONFIGS), *CURVE] if (RAW / r / "scores.json").exists()}
+    rep["S5"] = {r: collapse(r) for r in [*A5, *map(rid, CONFIGS), *map(rid, DOSE), *CURVE] if (RAW / r / "scores.json").exists()}
     rep["curve"] = {r: {b: float(v[b][1].mean()) for b in BENCH} for r in CURVE if (v := load(r)) is not None}
 
     out = ROOT / a.out

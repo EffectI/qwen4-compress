@@ -15,6 +15,7 @@ PLAN=(
   "paper_K192_A5_run1 $A5"
   "paper_K192_Le PP_Q2_K192_Le" "paper_K192_Lk PP_Q2_K192_Lk" "paper_K192_Lc PP_Q2_K192_Lc"
   "paper_K192_Lq PP_Q2_K192_Lq" "paper_K192_Lcq PP_Q2_K192_Lcq" "paper_K192_Lm PP_Q2_K192_Lm"
+  "paper_K192_Dk15 PP_Q2_K192_Dk15" "paper_K192_Dk25 PP_Q2_K192_Dk25" "paper_K192_Dk35 PP_Q2_K192_Dk35"
   "paper_K192_Se PP_Q2_K192_Se" "paper_K192_Sk PP_Q2_K192_Sk" "paper_K192_Sc PP_Q2_K192_Sc"
   "paper_K192_Sq PP_Q2_K192_Sq" "paper_K192_Sm PP_Q2_K192_Sm"
   "paper_K192_R1 PP_Q2_K192_R1" "paper_K192_R2 PP_Q2_K192_R2" "paper_K192_R3 PP_Q2_K192_R3"
