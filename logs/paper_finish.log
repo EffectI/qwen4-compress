@@ -1,0 +1,127 @@
+R1_e 128 262144 256s True True True
+R1_k 128 262144 254s True True True
+R1_c 128 262144 258s True True True
+R1_qc 750 262001 295s True True True
+R1_mc 698 261819 280s True True True
+R2_e 128 262144 254s True True True
+R2_k 128 262144 252s True True True
+R2_c 128 262144 256s True True True
+R2_qc 777 262046 296s True True True
+R2_mc 686 261989 279s True True True
+R3_e 128 262144 253s True True True
+R3_k 128 262144 250s True True True
+R3_c 128 262144 255s True True True
+R3_qc 717 261872 292s True True True
+R3_mc 676 262079 280s True True True
+점검 통과
+썼다: results/expert_usage/selections/paper_R1_K192.json sha256 9752796b489b7453c8f94d57cde6529981e2d9a496b1e67c9093d8e1448499bf
+썼다: results/expert_usage/selections/paper_R1_e_K192.json sha256 39e0b5f8c6b116b79f3987531de886c49cef674322f9da4a82c61b9b71d2f9ae
+썼다: results/expert_usage/selections/paper_R1_k_K192.json sha256 8b6a06a29cac87dd99d9bc67ab9142e6e4de051fbb07d0b7ba1bba04c1de58c1
+썼다: results/expert_usage/selections/paper_R1_c_K192.json sha256 1b1b916de7964c9c7792c2fa82033b3defdf223a20ca43d404070ba79e255f36
+썼다: results/expert_usage/selections/paper_R1_q_K192.json sha256 cb00e566b4b55b34c9b406da06b86858abddaccbc8412f3c03d0f73d87677c2b
+썼다: results/expert_usage/selections/paper_R1_m_K192.json sha256 1e84ee2181b6dd91462a8827a0bb414224c84ae09d3407721bee50eabc07d00c
+썼다: results/expert_usage/selections/paper_R2_K192.json sha256 56fbdbc8c150c24355cef489f5fb0ae1377abc1a0aeb5ec88aeb9e8acfc205e1
+썼다: results/expert_usage/selections/paper_R2_e_K192.json sha256 eadedd0b6281a2fec313b210316b0adc7e0692df8948495fea3558c197d3b252
+썼다: results/expert_usage/selections/paper_R2_k_K192.json sha256 4ce97242d92996f61eee2fa19b25ca3bf8cb4569460d55c561bc352647bfa60b
+썼다: results/expert_usage/selections/paper_R2_c_K192.json sha256 df8590b0b07127c305a4406f0bfe6f11d349591973ee3cd57457bb3da892d4fd
+썼다: results/expert_usage/selections/paper_R2_q_K192.json sha256 bd3f40a3a723e457d7eead934a2f0d06296c4dd7f2363c4a209ce6810c37506f
+썼다: results/expert_usage/selections/paper_R2_m_K192.json sha256 872d0cd36232168bbb0d927e791707dd51d7950bc9af7fdafa4888c902754f44
+썼다: results/expert_usage/selections/paper_R3_K192.json sha256 1ef7ca2b1944b14bf2ecf7f87c96d62bf55777ea08a4eb3b5647640487bb249f
+썼다: results/expert_usage/selections/paper_R3_e_K192.json sha256 74c883c729a9dba336230b49ede17db147ab588cc64b9b27cf049ce9236f31bf
+썼다: results/expert_usage/selections/paper_R3_k_K192.json sha256 94a596436a88443244384b8b5c432cef3abbd884dfa3b8a75e9ce8ad15f0468f
+썼다: results/expert_usage/selections/paper_R3_c_K192.json sha256 a537ff44785c56bdae4b160a03318a2ddb43416c7e0c61d3f8d9ff2c59ce6625
+썼다: results/expert_usage/selections/paper_R3_q_K192.json sha256 dacc2e077afb483fa0258facfd174de9802c1089f2106c0548b00817d86d2580
+썼다: results/expert_usage/selections/paper_R3_m_K192.json sha256 76bc6a629a2618cfe95b1af5354a5d3e3ae9f7f9693d4eca2b1cb2039ba5e356
+[2026-12-21 18:08:54] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.7T  1.9T   48% /
+[2026-12-21 18:08:54] PP_Q2_K192_R1: 자르기 (UD-Q2_K_XL, paper_R1_K192)
+썼다: models/pruned/PP_Q2_K192_R1/PP_Q2_K192_R1.gguf.part 12336077952 B sha256 c2c6f8d6ced2e415fd98d6b9d99e8ae1a5122be781b17d24392297012dd88864 (14 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_R1/kept_experts.json
+PP_Q2_K192_R1	12336077952	c2c6f8d6ced2e415fd98d6b9d99e8ae1a5122be781b17d24392297012dd88864	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_R1: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 18:09:27] 끝
+MemAvailable:   120689952 kB
+Dirty:          11553728 kB
+Writeback:             0 kB
+PP_Q2_K192_R1: provenance.paper 기록 (통계 파일 5개 해시 대조 일치)
+[2026-12-21 18:09:27] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.7T  1.9T   48% /
+[2026-12-21 18:09:27] PP_Q2_K192_R2: 자르기 (UD-Q2_K_XL, paper_R2_K192)
+썼다: models/pruned/PP_Q2_K192_R2/PP_Q2_K192_R2.gguf.part 12336077952 B sha256 2f197dc0ecca06d8d5bd0bdbca463a9739cc2bb1c8a4f05e3da6d89a1e8756bc (13 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_R2/kept_experts.json
+PP_Q2_K192_R2	12336077952	2f197dc0ecca06d8d5bd0bdbca463a9739cc2bb1c8a4f05e3da6d89a1e8756bc	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_R2: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 18:10:00] 끝
+MemAvailable:   120155308 kB
+Dirty:          10602620 kB
+Writeback:             8 kB
+PP_Q2_K192_R2: provenance.paper 기록 (통계 파일 5개 해시 대조 일치)
+[2026-12-21 18:10:00] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.7T  1.9T   48% /
+[2026-12-21 18:10:00] PP_Q2_K192_R3: 자르기 (UD-Q2_K_XL, paper_R3_K192)
+썼다: models/pruned/PP_Q2_K192_R3/PP_Q2_K192_R3.gguf.part 12336077952 B sha256 4151528a48802100e19f3d65edf468ffd14898c1ffbe2442c01aab80ce063bce (14 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_R3/kept_experts.json
+PP_Q2_K192_R3	12336077952	4151528a48802100e19f3d65edf468ffd14898c1ffbe2442c01aab80ce063bce	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_R3: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 18:10:34] 끝
+MemAvailable:   121303188 kB
+Dirty:           7493564 kB
+Writeback:             0 kB
+PP_Q2_K192_R3: provenance.paper 기록 (통계 파일 5개 해시 대조 일치)
+[2026-12-21 18:10:34] 끝: R1 R2 R3
+# 선택 목록별로 버려지는 전문가의 분야별 점유율 (K192)
+
+- 1,048,576토큰 통계(UD-Q4_K_XL, R 목록도 같은 통계)에서 잰 값. 단위 %. 칸 = 층 평균 / 층 최대.
+- w = 가중치 합 점유율, r = reap_sum 점유율. q = 코드 문답(채팅 꼴), m = 수학(채팅 꼴).
+
+| 목록 | r e | r k | r c | r q | r m | w e | w k | w c | w q | w m |
+|---|---|---|---|---|---|---|---|---|---|---|
+| A5 | 4.89 / 10.71 | 6.77 / 14.29 | 3.60 / 5.37 | 4.92 / 7.58 | 4.36 / 7.95 | 5.88 / 13.41 | 7.52 / 16.77 | 5.24 / 8.67 | 6.73 / 9.57 | 6.24 / 10.54 |
+| Le | 14.34 / 25.53 | 6.47 / 12.28 | 3.12 / 5.30 | 3.95 / 6.15 | 4.08 / 6.82 | 15.88 / 33.23 | 7.18 / 14.27 | 4.69 / 8.20 | 5.62 / 8.59 | 5.93 / 9.74 |
+| Lk | 4.47 / 9.09 | 43.25 / 91.23 | 2.57 / 4.40 | 3.31 / 5.32 | 3.02 / 5.54 | 5.21 / 10.49 | 43.41 / 88.57 | 4.01 / 7.97 | 4.81 / 6.56 | 4.46 / 7.88 |
+| Lc | 4.29 / 9.10 | 5.75 / 12.93 | 7.53 / 14.15 | 5.78 / 8.71 | 4.02 / 6.79 | 5.25 / 11.18 | 6.44 / 15.24 | 9.25 / 16.07 | 7.67 / 10.23 | 5.94 / 9.77 |
+| Lq | 3.99 / 8.29 | 5.49 / 12.47 | 4.28 / 7.20 | 9.20 / 17.98 | 4.38 / 8.16 | 4.91 / 10.17 | 6.14 / 14.49 | 5.89 / 10.27 | 11.16 / 18.98 | 6.20 / 10.06 |
+| Lcq | 1.82 / 3.78 | 3.03 / 8.08 | 54.25 / 77.61 | 44.61 / 64.73 | 2.48 / 4.67 | 2.33 / 4.63 | 3.34 / 8.91 | 49.56 / 70.68 | 41.65 / 61.82 | 3.47 / 6.28 |
+| Lm | 3.92 / 7.43 | 4.90 / 11.20 | 3.25 / 5.11 | 5.09 / 7.76 | 25.17 / 52.85 | 4.81 / 9.93 | 5.58 / 13.41 | 4.77 / 7.89 | 6.76 / 9.38 | 24.25 / 52.65 |
+| Se | 0.44 / 1.10 | 15.72 / 60.22 | 48.97 / 76.76 | 46.89 / 71.40 | 27.54 / 57.29 | 0.56 / 1.52 | 15.58 / 56.68 | 44.03 / 69.48 | 42.74 / 68.16 | 23.98 / 51.27 |
+| Sk | 12.74 / 33.34 | 0.93 / 2.12 | 44.58 / 71.71 | 42.92 / 60.51 | 36.29 / 57.96 | 12.35 / 32.96 | 1.05 / 2.41 | 40.28 / 64.79 | 39.85 / 54.36 | 32.63 / 51.99 |
+| Sc | 21.27 / 39.44 | 37.57 / 75.27 | 1.00 / 2.75 | 7.16 / 14.38 | 20.85 / 39.71 | 22.50 / 39.17 | 37.77 / 73.44 | 1.63 / 4.78 | 7.77 / 14.70 | 20.87 / 38.67 |
+| Sq | 30.41 / 55.16 | 40.77 / 75.23 | 2.52 / 5.64 | 1.32 / 2.23 | 9.90 / 21.58 | 31.56 / 56.09 | 41.23 / 72.39 | 3.73 / 8.80 | 2.04 / 4.11 | 10.90 / 21.41 |
+| Sm | 9.44 / 28.51 | 27.21 / 68.59 | 46.23 / 68.95 | 35.19 / 55.75 | 0.64 / 1.58 | 9.96 / 27.50 | 27.36 / 66.70 | 42.12 / 63.59 | 32.49 / 50.49 | 0.93 / 2.55 |
+| R1 | 4.84 / 9.08 | 7.48 / 15.64 | 3.57 / 5.36 | 4.97 / 7.82 | 4.37 / 8.57 | 5.82 / 12.18 | 8.21 / 18.20 | 5.17 / 8.48 | 6.80 / 9.22 | 6.17 / 11.17 |
+| R2 | 4.87 / 9.56 | 7.38 / 15.54 | 3.59 / 5.57 | 4.84 / 7.51 | 4.43 / 8.07 | 5.84 / 12.48 | 8.12 / 17.96 | 5.23 / 8.51 | 6.62 / 9.26 | 6.28 / 10.62 |
+| R3 | 4.90 / 10.54 | 6.88 / 15.15 | 3.60 / 5.42 | 5.06 / 7.99 | 4.44 / 7.36 | 5.91 / 13.31 | 7.66 / 17.65 | 5.27 / 8.51 | 6.92 / 9.57 | 6.32 / 10.17 |
+
+목록 파일과 sha256: dropped_share.json 의 meta.lists_files
+# 선택 목록 사이 Jaccard (K192, 층별 값의 평균 / 최소 / 최대)
+
+## 요약 (쌍마다의 층 평균을 다시 요약)
+
+| 묶음 | 쌍 수 | 층 평균의 평균 | 층 평균의 최소 | 층 평균의 최대 | 층 값 최소 |
+|---|---|---|---|---|---|
+| a_resample_5domain | 3 | 0.9553 | 0.9527 | 0.9585 | 0.8916 |
+| b_within_set_domain_pairs | 30 | 0.6811 | 0.5788 | 0.7933 | 0.5059 |
+| c_same_domain_across_sets | 15 | 0.9514 | 0.9184 | 0.9769 | 0.8551 |
+
+## (가) R1~R3 5분야 목록 사이
+
+# 논문 통제 실험 모델 14개 (PP_Q2_K192_<이름>)
+
+| 이름 | 본체 바이트 | 본체 sha256 | 선택 목록 | 선택 목록 sha256 | 기록 점검 |
+|---|---|---|---|---|---|
+| Le | 12336077952 | 87c2b40d1154e53aa73b910e6a8954be4b3d4540d83f4eb134e76bc284c259a3 | results/expert_usage/selections/paper_Le_K192.json | 80c28b9788a15384990ca6f176ab6cb5729443383e72057b5484c139e2c3ac76 | 통과 |
+| Lk | 12336077952 | 1d36f34bac347e61c19e182c8704f4fc0c45f26b5bd247c3e64f6f45fe68f4de | results/expert_usage/selections/paper_Lk_K192.json | f431ecf33f3c5a7cf6890c4e93d0a788342623b26f21496b51d73b1bc2207588 | 통과 |
+| Lc | 12336077952 | bf58831910389189ef00d995edae0c6dd2c489167d5284128e00f52d240dc96c | results/expert_usage/selections/paper_Lc_K192.json | 0070f9393bdcc46f830063d51c973c7afd7e4a0745f91b41f4849628543e0dee | 통과 |
+| Lq | 12336077952 | 9d5cc88a273ba0bb278953faf4184fcd691b7643d3445a387c721e4d39a6f471 | results/expert_usage/selections/paper_Lq_K192.json | 80ce3ccdcc87f071e70c1666676e5c0606f4597a056378c9326236bec49082be | 통과 |
+| Lcq | 12336077952 | 00440b01b0bdac13241d7bbdffaf9ae13397e97b3aaa995b2cda6c5edba093d7 | results/expert_usage/selections/paper_Lcq_K192.json | ebcb95ab88ade20458f43ef577f8936c5376ae659d54060aa5fb65fdec73f497 | 통과 |
+| Lm | 12336077952 | dcd92a420637d2bcfb600fb4356bbb7a972783635bf14f771661f07140d527af | results/expert_usage/selections/paper_Lm_K192.json | eacd042f4fbc37ac6fbed9aa055b39659994df7bee8fa5bfaea654acf96a4f29 | 통과 |
+| Se | 12336077952 | 5e063eefde5c639c91545b12596f463e5be61e1d3414f2675e4ce7a76427d1ee | results/expert_usage/selections/paper_Se_K192.json | 59960c3d056560aeab5df7b83503c115b1e28b7d2f5180bbe3a38078f9ef879b | 통과 |
+| Sk | 12336077952 | 9541c60e5b28f799764cdd0e55a827db4daae25083fd1db217a24fb5eaefb15d | results/expert_usage/selections/paper_Sk_K192.json | d06978fc006958e7c55bb8bf325082bb5fc7ca1a0b00542263c8716261efa7d7 | 통과 |
+| Sc | 12336077952 | ec5550af8d9958c2f7ac4ddc8b46de7c5a537e5b8aedfddfa76776389e91b1ec | results/expert_usage/selections/paper_Sc_K192.json | 9bb809abf6fb59671600ecdc5562c6db063149c15e2c2cd49ed6f8614c2d5b73 | 통과 |
+| Sq | 12336077952 | e3652cdc323d3024e4472e9a9994fbfed017c799f737cf23c893fd22ea719913 | results/expert_usage/selections/paper_Sq_K192.json | 13ac2251036fc78b139a0748aa4aa97083886a67feeff8e8e1fbd5bb302e9ae2 | 통과 |
+| Sm | 12336077952 | cd6978e8e05a45f8e122e1a5713847f1550e27e758fdab1b30ffe904e83159df | results/expert_usage/selections/paper_Sm_K192.json | c2e12c3d3929ae4ddbc481abd9379138b9c08eba939e0a45392c8e869a67e9b5 | 통과 |
+| R1 | 12336077952 | c2c6f8d6ced2e415fd98d6b9d99e8ae1a5122be781b17d24392297012dd88864 | results/expert_usage/selections/paper_R1_K192.json | 9752796b489b7453c8f94d57cde6529981e2d9a496b1e67c9093d8e1448499bf | 통과 |
+| R2 | 12336077952 | 2f197dc0ecca06d8d5bd0bdbca463a9739cc2bb1c8a4f05e3da6d89a1e8756bc | results/expert_usage/selections/paper_R2_K192.json | 56fbdbc8c150c24355cef489f5fb0ae1377abc1a0aeb5ec88aeb9e8acfc205e1 | 통과 |
+| R3 | 12336077952 | 4151528a48802100e19f3d65edf468ffd14898c1ffbe2442c01aab80ce063bce | results/expert_usage/selections/paper_R3_K192.json | 1ef7ca2b1944b14bf2ecf7f87c96d62bf55777ea08a4eb3b5647640487bb249f | 통과 |
+14개 기록 확인 통과 (model_hashes.tsv 형식은 P5_Q2_K192_reap_pool5c 줄과 같음)
+rc=0

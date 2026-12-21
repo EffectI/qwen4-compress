@@ -85,3 +85,190 @@ P5_Q2_K128_reap_pool5c: KV {'expert_count': 128, 'expert_used_count': 8, 'block_
 MemAvailable:   122118596 kB
 Dirty:           5463608 kB
 Writeback:             0 kB
+[2026-12-21 16:53:33] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.5T  2.0T   43% /
+[2026-12-21 16:53:33] PP_Q2_K192_Le: 자르기 (UD-Q2_K_XL, paper_Le_K192)
+썼다: models/pruned/PP_Q2_K192_Le/PP_Q2_K192_Le.gguf.part 12336077952 B sha256 87c2b40d1154e53aa73b910e6a8954be4b3d4540d83f4eb134e76bc284c259a3 (13 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Le/kept_experts.json
+PP_Q2_K192_Le	12336077952	87c2b40d1154e53aa73b910e6a8954be4b3d4540d83f4eb134e76bc284c259a3	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_Le: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 16:54:05] 끝
+MemAvailable:   121047672 kB
+Dirty:          11551700 kB
+Writeback:             0 kB
+[2026-12-21 16:54:05] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.5T  2.0T   43% /
+[2026-12-21 16:54:05] PP_Q2_K192_Lk: 자르기 (UD-Q2_K_XL, paper_Lk_K192)
+썼다: models/pruned/PP_Q2_K192_Lk/PP_Q2_K192_Lk.gguf.part 12336077952 B sha256 1d36f34bac347e61c19e182c8704f4fc0c45f26b5bd247c3e64f6f45fe68f4de (13 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Lk/kept_experts.json
+PP_Q2_K192_Lk	12336077952	1d36f34bac347e61c19e182c8704f4fc0c45f26b5bd247c3e64f6f45fe68f4de	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_Lk: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 16:54:38] 끝
+MemAvailable:   120699728 kB
+Dirty:           9971856 kB
+Writeback:             0 kB
+[2026-12-21 16:54:38] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.6T  2.0T   44% /
+[2026-12-21 16:54:38] PP_Q2_K192_Lc: 자르기 (UD-Q2_K_XL, paper_Lc_K192)
+썼다: models/pruned/PP_Q2_K192_Lc/PP_Q2_K192_Lc.gguf.part 12336077952 B sha256 bf58831910389189ef00d995edae0c6dd2c489167d5284128e00f52d240dc96c (13 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Lc/kept_experts.json
+PP_Q2_K192_Lc	12336077952	bf58831910389189ef00d995edae0c6dd2c489167d5284128e00f52d240dc96c	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_Lc: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 16:55:11] 끝
+MemAvailable:   121347524 kB
+Dirty:           9651416 kB
+Writeback:          8036 kB
+[2026-12-21 16:55:11] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.6T  2.0T   44% /
+[2026-12-21 16:55:11] PP_Q2_K192_Lq: 자르기 (UD-Q2_K_XL, paper_Lq_K192)
+썼다: models/pruned/PP_Q2_K192_Lq/PP_Q2_K192_Lq.gguf.part 12336077952 B sha256 9d5cc88a273ba0bb278953faf4184fcd691b7643d3445a387c721e4d39a6f471 (14 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Lq/kept_experts.json
+PP_Q2_K192_Lq	12336077952	9d5cc88a273ba0bb278953faf4184fcd691b7643d3445a387c721e4d39a6f471	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_Lq: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 16:55:44] 끝
+MemAvailable:   121474360 kB
+Dirty:           9944304 kB
+Writeback:             0 kB
+[2026-12-21 16:55:44] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.6T  2.0T   44% /
+[2026-12-21 16:55:44] PP_Q2_K192_Lcq: 자르기 (UD-Q2_K_XL, paper_Lcq_K192)
+썼다: models/pruned/PP_Q2_K192_Lcq/PP_Q2_K192_Lcq.gguf.part 12336077952 B sha256 00440b01b0bdac13241d7bbdffaf9ae13397e97b3aaa995b2cda6c5edba093d7 (13 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Lcq/kept_experts.json
+PP_Q2_K192_Lcq	12336077952	00440b01b0bdac13241d7bbdffaf9ae13397e97b3aaa995b2cda6c5edba093d7	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_Lcq: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 16:56:17] 끝
+MemAvailable:   121005324 kB
+Dirty:           9646344 kB
+Writeback:             0 kB
+[2026-12-21 16:56:17] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.6T  2.0T   45% /
+[2026-12-21 16:56:17] PP_Q2_K192_Lm: 자르기 (UD-Q2_K_XL, paper_Lm_K192)
+썼다: models/pruned/PP_Q2_K192_Lm/PP_Q2_K192_Lm.gguf.part 12336077952 B sha256 dcd92a420637d2bcfb600fb4356bbb7a972783635bf14f771661f07140d527af (13 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Lm/kept_experts.json
+PP_Q2_K192_Lm	12336077952	dcd92a420637d2bcfb600fb4356bbb7a972783635bf14f771661f07140d527af	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_Lm: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 16:56:50] 끝
+MemAvailable:   121573720 kB
+Dirty:           9094256 kB
+Writeback:             0 kB
+[2026-12-21 16:56:50] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.6T  2.0T   45% /
+[2026-12-21 16:56:50] PP_Q2_K192_Se: 자르기 (UD-Q2_K_XL, paper_Se_K192)
+썼다: models/pruned/PP_Q2_K192_Se/PP_Q2_K192_Se.gguf.part 12336077952 B sha256 5e063eefde5c639c91545b12596f463e5be61e1d3414f2675e4ce7a76427d1ee (14 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Se/kept_experts.json
+PP_Q2_K192_Se	12336077952	5e063eefde5c639c91545b12596f463e5be61e1d3414f2675e4ce7a76427d1ee	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_Se: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 16:57:25] 끝
+MemAvailable:   97544476 kB
+Dirty:           5379136 kB
+Writeback:             0 kB
+[2026-12-21 16:57:25] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.6T  2.0T   45% /
+[2026-12-21 16:57:25] PP_Q2_K192_Sk: 자르기 (UD-Q2_K_XL, paper_Sk_K192)
+썼다: models/pruned/PP_Q2_K192_Sk/PP_Q2_K192_Sk.gguf.part 12336077952 B sha256 9541c60e5b28f799764cdd0e55a827db4daae25083fd1db217a24fb5eaefb15d (14 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Sk/kept_experts.json
+PP_Q2_K192_Sk	12336077952	9541c60e5b28f799764cdd0e55a827db4daae25083fd1db217a24fb5eaefb15d	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_Sk: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 16:58:14] 끝
+MemAvailable:   91470528 kB
+Dirty:              8724 kB
+Writeback:             0 kB
+[2026-12-21 16:58:14] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.6T  2.0T   46% /
+[2026-12-21 16:58:14] PP_Q2_K192_Sc: 자르기 (UD-Q2_K_XL, paper_Sc_K192)
+썼다: models/pruned/PP_Q2_K192_Sc/PP_Q2_K192_Sc.gguf.part 12336077952 B sha256 ec5550af8d9958c2f7ac4ddc8b46de7c5a537e5b8aedfddfa76776389e91b1ec (13 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Sc/kept_experts.json
+PP_Q2_K192_Sc	12336077952	ec5550af8d9958c2f7ac4ddc8b46de7c5a537e5b8aedfddfa76776389e91b1ec	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_Sc: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 16:58:47] 끝
+MemAvailable:   120944616 kB
+Dirty:           9505104 kB
+Writeback:             0 kB
+[2026-12-21 16:58:47] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.6T  1.9T   46% /
+[2026-12-21 16:58:47] PP_Q2_K192_Sq: 자르기 (UD-Q2_K_XL, paper_Sq_K192)
+썼다: models/pruned/PP_Q2_K192_Sq/PP_Q2_K192_Sq.gguf.part 12336077952 B sha256 e3652cdc323d3024e4472e9a9994fbfed017c799f737cf23c893fd22ea719913 (13 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Sq/kept_experts.json
+PP_Q2_K192_Sq	12336077952	e3652cdc323d3024e4472e9a9994fbfed017c799f737cf23c893fd22ea719913	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_Sq: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 16:59:29] 끝
+MemAvailable:   84051460 kB
+Dirty:              3528 kB
+Writeback:             0 kB
+[2026-12-21 16:59:29] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.6T  1.9T   46% /
+[2026-12-21 16:59:29] PP_Q2_K192_Sm: 자르기 (UD-Q2_K_XL, paper_Sm_K192)
+썼다: models/pruned/PP_Q2_K192_Sm/PP_Q2_K192_Sm.gguf.part 12336077952 B sha256 cd6978e8e05a45f8e122e1a5713847f1550e27e758fdab1b30ffe904e83159df (20 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Sm/kept_experts.json
+PP_Q2_K192_Sm	12336077952	cd6978e8e05a45f8e122e1a5713847f1550e27e758fdab1b30ffe904e83159df	합계 23856336192	(sha 재계산 7초)
+PP_Q2_K192_Sm: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 17:00:13] 끝
+MemAvailable:   83386372 kB
+Dirty:           6182636 kB
+Writeback:             0 kB
+[2026-12-21 17:49:41] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.7T  1.9T   47% /
+[2026-12-21 17:49:41] PP_Q2_K192_Dk15: 자르기 (UD-Q2_K_XL, paper_Dk15_K192)
+썼다: models/pruned/PP_Q2_K192_Dk15/PP_Q2_K192_Dk15.gguf.part 12336077952 B sha256 ba5f5cb53dd836ef9004de2dc2a7f135d5c3e4696b0c0793cf68cffb74312c2a (22 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Dk15/kept_experts.json
+PP_Q2_K192_Dk15	12336077952	ba5f5cb53dd836ef9004de2dc2a7f135d5c3e4696b0c0793cf68cffb74312c2a	합계 23856336192	(sha 재계산 7초)
+PP_Q2_K192_Dk15: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 17:50:28] 끝
+MemAvailable:   83123784 kB
+Dirty:           7623640 kB
+Writeback:             0 kB
+[2026-12-21 17:50:28] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.7T  1.9T   47% /
+[2026-12-21 17:50:28] PP_Q2_K192_Dk25: 자르기 (UD-Q2_K_XL, paper_Dk25_K192)
+썼다: models/pruned/PP_Q2_K192_Dk25/PP_Q2_K192_Dk25.gguf.part 12336077952 B sha256 df5913375dc7d361e061d885bc7ba54d87f9ade56fddf9bf3d2d843c6ce4bf0c (18 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Dk25/kept_experts.json
+PP_Q2_K192_Dk25	12336077952	df5913375dc7d361e061d885bc7ba54d87f9ade56fddf9bf3d2d843c6ce4bf0c	합계 23856336192	(sha 재계산 7초)
+PP_Q2_K192_Dk25: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 17:51:10] 끝
+MemAvailable:   83019876 kB
+Dirty:           7490332 kB
+Writeback:             0 kB
+[2026-12-21 17:51:10] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.7T  1.9T   47% /
+[2026-12-21 17:51:10] PP_Q2_K192_Dk35: 자르기 (UD-Q2_K_XL, paper_Dk35_K192)
+썼다: models/pruned/PP_Q2_K192_Dk35/PP_Q2_K192_Dk35.gguf.part 12336077952 B sha256 b40d20d49415a054daa3f84bb0666a72f0c3df30a76179dc43721247e0886a95 (18 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_Dk35/kept_experts.json
+PP_Q2_K192_Dk35	12336077952	b40d20d49415a054daa3f84bb0666a72f0c3df30a76179dc43721247e0886a95	합계 23856336192	(sha 재계산 7초)
+PP_Q2_K192_Dk35: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 17:51:52] 끝
+MemAvailable:   83017588 kB
+Dirty:              3620 kB
+Writeback:             0 kB
+[2026-12-21 18:08:54] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.7T  1.9T   48% /
+[2026-12-21 18:08:54] PP_Q2_K192_R1: 자르기 (UD-Q2_K_XL, paper_R1_K192)
+썼다: models/pruned/PP_Q2_K192_R1/PP_Q2_K192_R1.gguf.part 12336077952 B sha256 c2c6f8d6ced2e415fd98d6b9d99e8ae1a5122be781b17d24392297012dd88864 (14 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_R1/kept_experts.json
+PP_Q2_K192_R1	12336077952	c2c6f8d6ced2e415fd98d6b9d99e8ae1a5122be781b17d24392297012dd88864	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_R1: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 18:09:27] 끝
+MemAvailable:   120689952 kB
+Dirty:          11553728 kB
+Writeback:             0 kB
+[2026-12-21 18:09:27] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.7T  1.9T   48% /
+[2026-12-21 18:09:27] PP_Q2_K192_R2: 자르기 (UD-Q2_K_XL, paper_R2_K192)
+썼다: models/pruned/PP_Q2_K192_R2/PP_Q2_K192_R2.gguf.part 12336077952 B sha256 2f197dc0ecca06d8d5bd0bdbca463a9739cc2bb1c8a4f05e3da6d89a1e8756bc (13 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_R2/kept_experts.json
+PP_Q2_K192_R2	12336077952	2f197dc0ecca06d8d5bd0bdbca463a9739cc2bb1c8a4f05e3da6d89a1e8756bc	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_R2: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 18:10:00] 끝
+MemAvailable:   120155308 kB
+Dirty:          10602620 kB
+Writeback:             8 kB
+[2026-12-21 18:10:00] 디스크 가용
+/dev/nvme0n1p2  3.7T  1.7T  1.9T   48% /
+[2026-12-21 18:10:00] PP_Q2_K192_R3: 자르기 (UD-Q2_K_XL, paper_R3_K192)
+썼다: models/pruned/PP_Q2_K192_R3/PP_Q2_K192_R3.gguf.part 12336077952 B sha256 4151528a48802100e19f3d65edf468ffd14898c1ffbe2442c01aab80ce063bce (14 s)
+남긴 전문가 목록: models/pruned/PP_Q2_K192_R3/kept_experts.json
+PP_Q2_K192_R3	12336077952	4151528a48802100e19f3d65edf468ffd14898c1ffbe2442c01aab80ce063bce	합계 23856336192	(sha 재계산 6초)
+PP_Q2_K192_R3: KV {'expert_count': 192, 'expert_used_count': 8, 'block_count': 40, 'nextn_predict_layers': 0}, 전문가 텐서 160개·그 밖 721개 대조, 불일치 0개
+[2026-12-21 18:10:34] 끝
+MemAvailable:   121303188 kB
+Dirty:           7493564 kB
+Writeback:             0 kB

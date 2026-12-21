@@ -52772,5 +52772,169 @@
    ]
   }
  ],
- "updated": "2026-12-19"
+ "updated": "2026-12-21",
+ "paper_resample": [
+  {
+   "name": "paper_R1",
+   "use": "논문 재표집 통계 (PAPER_PROTOCOL.md 3장 R1~R3). 통계 수집에만 사용",
+   "manifest": "calib/resample/R1.json",
+   "manifest_sha256": "33b79aedf2fc2c4566cbbabf2e714e32d67b63740a4b481e51097219eac4ccb9",
+   "shuffle": "numpy.random.default_rng(1).permutation(n_units), once per domain; R1, R2, R3 filled in order",
+   "domains": {
+    "e": {
+     "calib_bundle": "wikitext2_train",
+     "source_file": "data/ppl/wikitext-2-raw/wiki.train.raw",
+     "unit": "2048-token chunk of the whole-file tokenization",
+     "n_units": 128,
+     "n_tokens": 262144,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 wikitext2_train 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "k": {
+     "calib_bundle": "ko_web_calib",
+     "source_file": "calib/data/ko_web_calib.txt",
+     "unit": "2048-token chunk of the whole-file tokenization",
+     "n_units": 128,
+     "n_tokens": 262144,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 ko_web_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "c": {
+     "calib_bundle": "code_py_calib",
+     "source_file": "calib/data/code_py_calib.txt",
+     "unit": "2048-token chunk of the whole-file tokenization",
+     "n_units": 128,
+     "n_tokens": 262144,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 code_py_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "qc": {
+     "calib_bundle": "codeqa_chat_calib",
+     "source_file": "calib/data/codeqa_chat_calib.jsonl",
+     "unit": "one jsonl line (conversation), truncated at 2048 tokens",
+     "n_units": 750,
+     "n_tokens": 262001,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 codeqa_chat_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "mc": {
+     "calib_bundle": "math_orca_chat_calib",
+     "source_file": "calib/data/math_orca_chat_calib.jsonl",
+     "unit": "one jsonl line (conversation), truncated at 2048 tokens",
+     "n_units": 698,
+     "n_tokens": 261819,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 math_orca_chat_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    }
+   }
+  },
+  {
+   "name": "paper_R2",
+   "use": "논문 재표집 통계 (PAPER_PROTOCOL.md 3장 R1~R3). 통계 수집에만 사용",
+   "manifest": "calib/resample/R2.json",
+   "manifest_sha256": "ded212d2c2a6dc21f60e83e2501cadf15982b23b71da45e9742e64ec2a1ad701",
+   "shuffle": "numpy.random.default_rng(1).permutation(n_units), once per domain; R1, R2, R3 filled in order",
+   "domains": {
+    "e": {
+     "calib_bundle": "wikitext2_train",
+     "source_file": "data/ppl/wikitext-2-raw/wiki.train.raw",
+     "unit": "2048-token chunk of the whole-file tokenization",
+     "n_units": 128,
+     "n_tokens": 262144,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 wikitext2_train 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "k": {
+     "calib_bundle": "ko_web_calib",
+     "source_file": "calib/data/ko_web_calib.txt",
+     "unit": "2048-token chunk of the whole-file tokenization",
+     "n_units": 128,
+     "n_tokens": 262144,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 ko_web_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "c": {
+     "calib_bundle": "code_py_calib",
+     "source_file": "calib/data/code_py_calib.txt",
+     "unit": "2048-token chunk of the whole-file tokenization",
+     "n_units": 128,
+     "n_tokens": 262144,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 code_py_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "qc": {
+     "calib_bundle": "codeqa_chat_calib",
+     "source_file": "calib/data/codeqa_chat_calib.jsonl",
+     "unit": "one jsonl line (conversation), truncated at 2048 tokens",
+     "n_units": 777,
+     "n_tokens": 262046,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 codeqa_chat_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "mc": {
+     "calib_bundle": "math_orca_chat_calib",
+     "source_file": "calib/data/math_orca_chat_calib.jsonl",
+     "unit": "one jsonl line (conversation), truncated at 2048 tokens",
+     "n_units": 686,
+     "n_tokens": 261989,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 math_orca_chat_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    }
+   }
+  },
+  {
+   "name": "paper_R3",
+   "use": "논문 재표집 통계 (PAPER_PROTOCOL.md 3장 R1~R3). 통계 수집에만 사용",
+   "manifest": "calib/resample/R3.json",
+   "manifest_sha256": "b63ceb4c6ea4a4a304bc9f5ed1e9de019c6cb9d9939ca215414b19846405bee8",
+   "shuffle": "numpy.random.default_rng(1).permutation(n_units), once per domain; R1, R2, R3 filled in order",
+   "domains": {
+    "e": {
+     "calib_bundle": "wikitext2_train",
+     "source_file": "data/ppl/wikitext-2-raw/wiki.train.raw",
+     "unit": "2048-token chunk of the whole-file tokenization",
+     "n_units": 128,
+     "n_tokens": 262144,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 wikitext2_train 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "k": {
+     "calib_bundle": "ko_web_calib",
+     "source_file": "calib/data/ko_web_calib.txt",
+     "unit": "2048-token chunk of the whole-file tokenization",
+     "n_units": 128,
+     "n_tokens": 262144,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 ko_web_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "c": {
+     "calib_bundle": "code_py_calib",
+     "source_file": "calib/data/code_py_calib.txt",
+     "unit": "2048-token chunk of the whole-file tokenization",
+     "n_units": 128,
+     "n_tokens": 262144,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 code_py_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "qc": {
+     "calib_bundle": "codeqa_chat_calib",
+     "source_file": "calib/data/codeqa_chat_calib.jsonl",
+     "unit": "one jsonl line (conversation), truncated at 2048 tokens",
+     "n_units": 717,
+     "n_tokens": 261872,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 codeqa_chat_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    },
+    "mc": {
+     "calib_bundle": "math_orca_chat_calib",
+     "source_file": "calib/data/math_orca_chat_calib.jsonl",
+     "unit": "one jsonl line (conversation), truncated at 2048 tokens",
+     "n_units": 676,
+     "n_tokens": 262079,
+     "unit_ids": "manifest 의 domains.<분야>.unit_ids",
+     "overlap_check": "묶음 math_orca_chat_calib 의 overlap_check 를 그대로 따름 (부분 집합, 새 글 없음)"
+    }
+   }
+  }
+ ]
 }

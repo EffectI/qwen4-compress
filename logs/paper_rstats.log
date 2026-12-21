@@ -1,0 +1,24 @@
+[2026-12-21 16:59:07] R1 chat (qc, mc) 시작
+[2026-12-21 17:08:49] R1 txt (e, k, c) 시작
+[2026-12-21 17:22:12] R2 chat (qc, mc) 시작
+[2026-12-21 17:31:56] R2 txt (e, k, c) 시작
+[2026-12-21 17:44:45] R3 chat (qc, mc) 시작
+[2026-12-21 17:54:23] R3 txt (e, k, c) 시작
+R1_e 128 262144 256s True True True
+R1_k 128 262144 254s True True True
+R1_c 128 262144 258s True True True
+R1_qc 750 262001 295s True True True
+R1_mc 698 261819 280s True True True
+R2_e 128 262144 254s True True True
+R2_k 128 262144 252s True True True
+R2_c 128 262144 256s True True True
+R2_qc 777 262046 296s True True True
+R2_mc 686 261989 279s True True True
+R3_e 128 262144 253s True True True
+R3_k 128 262144 250s True True True
+R3_c 128 262144 255s True True True
+R3_qc 717 261872 292s True True True
+R3_mc 676 262079 280s True True True
+점검 통과
+[2026-12-21 18:07:34] 끝
+rc=0

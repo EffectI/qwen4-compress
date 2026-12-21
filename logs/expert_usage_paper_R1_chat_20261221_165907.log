@@ -1,0 +1,138 @@
+# 2026-12-21 16:59:07 paper_R1_chat
+# model /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
+# /home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input qc:jsonl:calib/data/resample/R1_qc.jsonl --ms-input mc:jsonl:calib/data/resample/R1_mc.jsonl --ms-max-tokens 262144 --ms-chunk 2048
+0.00.649.738 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.649.745 W model has unused tensor blk.40.hc_attn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.649.755 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.649.782 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.649.785 W model has unused tensor blk.40.hc_ffn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.649.794 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.649.832 W model has unused tensor blk.40.attn_q.weight (size = 11534336 bytes) -- ignoring
+0.00.649.842 W model has unused tensor blk.40.attn_k.weight (size = 720896 bytes) -- ignoring
+0.00.649.851 W model has unused tensor blk.40.attn_v.weight (size = 720896 bytes) -- ignoring
+0.00.649.865 W model has unused tensor blk.40.attn_output.weight (size = 5767168 bytes) -- ignoring
+0.00.649.875 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.649.878 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.649.880 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.00.649.889 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.00.649.899 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.00.649.902 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.00.649.904 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.00.649.914 W model has unused tensor blk.40.ffn_down_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.649.932 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.649.942 W model has unused tensor blk.40.ffn_up_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.649.952 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.00.649.963 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.649.973 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.649.983 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.649.993 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 5767168 bytes) -- ignoring
+0.00.650.003 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.650.006 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.00.650.009 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.00.650.011 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 1441792 bytes) -- ignoring
+0.00.650.021 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 1441792 bytes) -- ignoring
+0.05.617.932 I cmn          init: llama threadpool init, n_threads = 20
+0.05.617.971 I moe-stats: arch=qwen4exp block_count=41 nextn=1 -> n_layer=40 n_expert=256 n_used=8 add_bos=0
+0.05.695.306 I moe-stats: group qc (calib/data/resample/R1_qc.jsonl) 750 sequences
+0.16.468.781 I moe-stats: qc 20/750 seq, 7691 tok, 10.8 s, 714 tok/s
+0.25.569.498 I moe-stats: qc 40/750 seq, 15076 tok, 19.9 s, 759 tok/s
+0.33.853.559 I moe-stats: qc 60/750 seq, 22149 tok, 28.2 s, 787 tok/s
+0.44.315.720 I moe-stats: qc 80/750 seq, 31188 tok, 38.6 s, 808 tok/s
+0.51.351.036 I moe-stats: qc 100/750 seq, 37446 tok, 45.7 s, 820 tok/s
+0.59.029.950 I moe-stats: qc 120/750 seq, 44418 tok, 53.3 s, 833 tok/s
+1.05.797.528 I moe-stats: qc 140/750 seq, 50379 tok, 60.1 s, 838 tok/s
+1.13.399.685 I moe-stats: qc 160/750 seq, 57276 tok, 67.7 s, 846 tok/s
+1.20.538.075 I moe-stats: qc 180/750 seq, 63612 tok, 74.8 s, 850 tok/s
+1.27.648.958 I moe-stats: qc 200/750 seq, 69913 tok, 82.0 s, 853 tok/s
+1.34.835.194 I moe-stats: qc 220/750 seq, 76442 tok, 89.1 s, 858 tok/s
+1.43.206.531 I moe-stats: qc 240/750 seq, 84163 tok, 97.5 s, 863 tok/s
+1.51.008.249 I moe-stats: qc 260/750 seq, 91307 tok, 105.3 s, 867 tok/s
+1.59.117.703 I moe-stats: qc 280/750 seq, 98647 tok, 113.4 s, 870 tok/s
+2.05.669.028 I moe-stats: qc 300/750 seq, 104421 tok, 120.0 s, 870 tok/s
+2.16.997.177 I moe-stats: qc 320/750 seq, 115066 tok, 131.3 s, 876 tok/s
+2.23.295.792 I moe-stats: qc 340/750 seq, 120523 tok, 137.6 s, 876 tok/s
+2.31.120.574 I moe-stats: qc 360/750 seq, 127655 tok, 145.4 s, 878 tok/s
+2.37.514.539 I moe-stats: qc 380/750 seq, 133224 tok, 151.8 s, 878 tok/s
+2.43.922.905 I moe-stats: qc 400/750 seq, 138781 tok, 158.2 s, 877 tok/s
+2.49.520.100 I moe-stats: qc 420/750 seq, 143414 tok, 163.8 s, 875 tok/s
+2.57.023.362 I moe-stats: qc 440/750 seq, 150122 tok, 171.3 s, 876 tok/s
+3.03.924.350 I moe-stats: qc 460/750 seq, 156138 tok, 178.2 s, 876 tok/s
+3.12.372.349 I moe-stats: qc 480/750 seq, 163949 tok, 186.7 s, 878 tok/s
+3.21.298.980 I moe-stats: qc 500/750 seq, 172119 tok, 195.6 s, 880 tok/s
+3.29.551.029 I moe-stats: qc 520/750 seq, 179613 tok, 203.9 s, 881 tok/s
+3.35.633.224 I moe-stats: qc 540/750 seq, 184973 tok, 209.9 s, 881 tok/s
+3.44.011.966 I moe-stats: qc 560/750 seq, 192671 tok, 218.3 s, 883 tok/s
+3.50.907.329 I moe-stats: qc 580/750 seq, 198740 tok, 225.2 s, 882 tok/s
+3.59.139.556 I moe-stats: qc 600/750 seq, 206182 tok, 233.4 s, 883 tok/s
+4.06.696.855 I moe-stats: qc 620/750 seq, 213132 tok, 241.0 s, 884 tok/s
+4.14.384.503 I moe-stats: qc 640/750 seq, 220068 tok, 248.7 s, 885 tok/s
+4.22.339.530 I moe-stats: qc 660/750 seq, 227213 tok, 256.6 s, 885 tok/s
+4.31.232.917 I moe-stats: qc 680/750 seq, 235314 tok, 265.5 s, 886 tok/s
+4.40.678.973 I moe-stats: qc 700/750 seq, 243891 tok, 275.0 s, 887 tok/s
+4.47.264.688 I moe-stats: qc 720/750 seq, 249625 tok, 281.6 s, 887 tok/s
+4.54.911.711 I moe-stats: qc 740/750 seq, 256530 tok, 289.2 s, 887 tok/s
+5.00.689.916 I moe-stats: qc 750/750 seq, 262001 tok, 295.0 s, 888 tok/s
+5.00.697.670 I moe-stats: group qc done: 262001 tokens in 295.0 s
+5.00.759.287 I moe-stats: group mc (calib/data/resample/R1_mc.jsonl) 698 sequences
+5.08.818.657 I moe-stats: mc 20/698 seq, 7588 tok, 8.1 s, 942 tok/s
+5.17.163.378 I moe-stats: mc 40/698 seq, 15387 tok, 16.4 s, 938 tok/s
+5.25.007.725 I moe-stats: mc 60/698 seq, 22631 tok, 24.2 s, 933 tok/s
+5.34.097.386 I moe-stats: mc 80/698 seq, 31128 tok, 33.3 s, 934 tok/s
+5.42.011.290 I moe-stats: mc 100/698 seq, 38486 tok, 41.3 s, 933 tok/s
+5.51.866.484 I moe-stats: mc 120/698 seq, 47726 tok, 51.1 s, 934 tok/s
+5.59.854.525 I moe-stats: mc 140/698 seq, 55106 tok, 59.1 s, 932 tok/s
+6.07.593.978 I moe-stats: mc 160/698 seq, 62382 tok, 66.8 s, 933 tok/s
+6.14.236.046 I moe-stats: mc 180/698 seq, 68384 tok, 73.5 s, 931 tok/s
+6.22.407.510 I moe-stats: mc 200/698 seq, 76090 tok, 81.6 s, 932 tok/s
+6.30.892.030 I moe-stats: mc 220/698 seq, 83854 tok, 90.1 s, 930 tok/s
+6.39.087.071 I moe-stats: mc 240/698 seq, 91498 tok, 98.3 s, 931 tok/s
+6.46.837.102 I moe-stats: mc 260/698 seq, 98635 tok, 106.1 s, 930 tok/s
+6.54.399.186 I moe-stats: mc 280/698 seq, 105654 tok, 113.6 s, 930 tok/s
+7.01.974.075 I moe-stats: mc 300/698 seq, 112753 tok, 121.2 s, 930 tok/s
+7.10.081.944 I moe-stats: mc 320/698 seq, 120380 tok, 129.3 s, 931 tok/s
+7.18.084.914 I moe-stats: mc 340/698 seq, 127887 tok, 137.3 s, 931 tok/s
+7.25.740.641 I moe-stats: mc 360/698 seq, 135081 tok, 145.0 s, 932 tok/s
+7.32.916.023 I moe-stats: mc 380/698 seq, 141846 tok, 152.2 s, 932 tok/s
+7.41.398.716 I moe-stats: mc 400/698 seq, 149675 tok, 160.6 s, 932 tok/s
+7.49.431.242 I moe-stats: mc 420/698 seq, 157126 tok, 168.7 s, 932 tok/s
+7.56.491.952 I moe-stats: mc 440/698 seq, 163567 tok, 175.7 s, 931 tok/s
+8.04.425.337 I moe-stats: mc 460/698 seq, 170985 tok, 183.7 s, 931 tok/s
+8.12.228.663 I moe-stats: mc 480/698 seq, 178167 tok, 191.5 s, 931 tok/s
+8.18.891.412 I moe-stats: mc 500/698 seq, 184354 tok, 198.1 s, 930 tok/s
+8.27.304.727 I moe-stats: mc 520/698 seq, 192368 tok, 206.5 s, 931 tok/s
+8.35.958.151 I moe-stats: mc 540/698 seq, 200563 tok, 215.2 s, 932 tok/s
+8.43.737.477 I moe-stats: mc 560/698 seq, 207962 tok, 223.0 s, 933 tok/s
+8.52.478.712 I moe-stats: mc 580/698 seq, 216266 tok, 231.7 s, 933 tok/s
+9.01.004.910 I moe-stats: mc 600/698 seq, 224354 tok, 240.2 s, 934 tok/s
+9.09.379.621 I moe-stats: mc 620/698 seq, 232396 tok, 248.6 s, 935 tok/s
+9.17.377.818 I moe-stats: mc 640/698 seq, 239964 tok, 256.6 s, 935 tok/s
+9.25.529.255 I moe-stats: mc 660/698 seq, 247650 tok, 264.8 s, 935 tok/s
+9.34.134.674 I moe-stats: mc 680/698 seq, 255886 tok, 273.4 s, 936 tok/s
+9.40.469.070 I moe-stats: mc 698/698 seq, 261819 tok, 279.7 s, 936 tok/s
+9.40.477.720 I moe-stats: group mc done: 261819 tokens in 279.7 s
+9.40.498.533 I moe-stats: wrote results/expert_usage/resample/R1_chat_UD-Q4_K_XL.json (bad_ids=0 max|wsum-1|=3.24e-07 mismatched=0)
+	Command being timed: "/home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input qc:jsonl:calib/data/resample/R1_qc.jsonl --ms-input mc:jsonl:calib/data/resample/R1_mc.jsonl --ms-out results/expert_usage/resample/R1_chat_UD-Q4_K_XL.json --ms-max-tokens 262144 --ms-chunk 2048 -m /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 2048 -b 2048 -ub 512"
+	User time (seconds): 589.91
+	System time (seconds): 10.67
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 9:41.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14576164
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 112
+	Minor (reclaiming a frame) page faults: 4744388
+	Voluntary context switches: 149291
+	Involuntary context switches: 5896
+	Swaps: 0
+	File system inputs: 37504
+	File system outputs: 5256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+끝: 2026-12-21 17:08:49 rc=0
+a559ba4af15bc79cf11367820c50f7663de15f3b84258759539559b0586a6a68  results/expert_usage/resample/R1_chat_UD-Q4_K_XL.json

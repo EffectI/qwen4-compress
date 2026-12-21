@@ -1,0 +1,32 @@
+{
+ "list": "results/expert_usage/selections/reap_pool5c_K192.json",
+ "list_sha256": "36a93aa51c0b3896cbce2fe6e08230ab329b79f3688772ccbccaa8f97f7dfe4f",
+ "list_domains": [
+  "e",
+  "k",
+  "c",
+  "qc",
+  "mc"
+ ],
+ "list_criterion": "reap_pool5c",
+ "list_K": 192,
+ "recomputed_domains": [
+  "e",
+  "k",
+  "c",
+  "qc",
+  "mc"
+ ],
+ "layers_identical": 40,
+ "n_layers": 40,
+ "symmetric_difference_total": 0,
+ "differences": {},
+ "stats_sha256_same_as_list_record": {
+  "e": true,
+  "k": true,
+  "c": true,
+  "qc": true,
+  "mc": true
+ },
+ "kept_experts_of_model_same": true
+}

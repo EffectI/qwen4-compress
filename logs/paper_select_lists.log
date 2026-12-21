@@ -1,0 +1,12 @@
+A5 대조: 층 40/40 같음, 차이 합 0, 통계 해시 같음 {'e': True, 'k': True, 'c': True, 'qc': True, 'mc': True}, 모델 kept_experts 같음 True
+썼다: results/expert_usage/selections/paper_Le_K192.json sha256 80c28b9788a15384990ca6f176ab6cb5729443383e72057b5484c139e2c3ac76
+썼다: results/expert_usage/selections/paper_Lk_K192.json sha256 f431ecf33f3c5a7cf6890c4e93d0a788342623b26f21496b51d73b1bc2207588
+썼다: results/expert_usage/selections/paper_Lc_K192.json sha256 0070f9393bdcc46f830063d51c973c7afd7e4a0745f91b41f4849628543e0dee
+썼다: results/expert_usage/selections/paper_Lq_K192.json sha256 80ce3ccdcc87f071e70c1666676e5c0606f4597a056378c9326236bec49082be
+썼다: results/expert_usage/selections/paper_Lcq_K192.json sha256 ebcb95ab88ade20458f43ef577f8936c5376ae659d54060aa5fb65fdec73f497
+썼다: results/expert_usage/selections/paper_Lm_K192.json sha256 eacd042f4fbc37ac6fbed9aa055b39659994df7bee8fa5bfaea654acf96a4f29
+썼다: results/expert_usage/selections/paper_Se_K192.json sha256 59960c3d056560aeab5df7b83503c115b1e28b7d2f5180bbe3a38078f9ef879b
+썼다: results/expert_usage/selections/paper_Sk_K192.json sha256 d06978fc006958e7c55bb8bf325082bb5fc7ca1a0b00542263c8716261efa7d7
+썼다: results/expert_usage/selections/paper_Sc_K192.json sha256 9bb809abf6fb59671600ecdc5562c6db063149c15e2c2cd49ed6f8614c2d5b73
+썼다: results/expert_usage/selections/paper_Sq_K192.json sha256 13ac2251036fc78b139a0748aa4aa97083886a67feeff8e8e1fbd5bb302e9ae2
+썼다: results/expert_usage/selections/paper_Sm_K192.json sha256 c2e12c3d3929ae4ddbc481abd9379138b9c08eba939e0a45392c8e869a67e9b5
