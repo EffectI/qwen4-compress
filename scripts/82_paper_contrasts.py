@@ -1,0 +1,240 @@
+#!/usr/bin/env python3
+"""논문용 보정 분야 통제 실험의 구성 간 대조 (PAPER_PROTOCOL.md 5장). 아무것도 고치지 않고 results/paper/ 에만 쓴다.
+
+  .venv/bin/python scripts/82_paper_contrasts.py [--out results/paper/contrasts.json]
+
+사전 등록한 내용만 계산한다. 측정이 끝나지 않은 구성은 "미측정"으로 두고 넘어간다(주 대조는 넷이 모두 있어야 Holm 판정을 낸다).
+  주 가설 P1~P4 : <빼기 구성> 대 A5(run1), 대응 벤치마크, 정확 McNemar(양측) + Holm, 전체 유의수준 0.05.
+                  McNemar 정확 검정과 Holm 절차는 scripts/56_compare_runs.py(EVAL_CRITERIA.md 3장)와 같은 식이다.
+                  효과 크기: 정확도 차이와 문항 단위 쌍체 부트스트랩 95% 구간(백분위수, 10,000회, 시드 20261206).
+                  민감도: 비교 상대를 A5(run2)로 바꾼 같은 계산.
+  S1 : 모든 구성 × 벤치마크의 A5(run1) 대비 차이, 95% 구간, 정확 p(보정 전)와 Holm 보정 p(부 대조 전체).
+  S2 : 버린 reap_sum 점유율(대응 분야, 층 평균) 대 가지치기 없는 UD-Q2_K_XL(2회 문항별 평균) 대비 정확도 차이의 Spearman.
+       벤치마크별(구성 15개)과 전체. 구간은 구성 단위 부트스트랩(백분위수, 10,000회).
+  S3나: R1~R3 의 벤치마크별 점수와 범위. (S3가의 Jaccard 는 scripts/29n_select_paper.py 가 results/paper/jaccard.json 에 계산한다.)
+  S4 : A5 두 실행의 문항 뒤집힘 수와 정확 p.
+  S5 : 8,000자를 넘는 응답 수, 출력 상한 도달 수(run.json), 빈 응답·추출 실패 수, KMMLU 응답의 한글 비율 중앙값.
+"""
+import argparse
+import json
+import sys
+import zlib
+from math import comb
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parent.parent
+RAW = ROOT / "results" / "raw"
+ALPHA = 0.05
+B = 10000
+SEED = 20261206
+BENCH = ("mmlu_pro", "gsm8k", "kmmlu", "humaneval")
+A5 = ("paper_K192_A5_run1", "paper_K192_A5_run2")
+Q2 = ("quant_UD-Q2_K_XL", "quant_UD-Q2_K_XL_run2")
+CONFIGS = ["Le", "Lk", "Lc", "Lq", "Lcq", "Lm", "Se", "Sk", "Sc", "Sq", "Sm", "R1", "R2", "R3"]
+PRIMARY = [("P1", "Lk", "kmmlu"), ("P2", "Lcq", "humaneval"), ("P3", "Lm", "gsm8k"), ("P4", "Le", "mmlu_pro")]
+# 벤치마크의 대응 분야 (PAPER_PROTOCOL.md 2장, S2에서 HumanEval 은 q)
+MATCH = {"mmlu_pro": "e", "kmmlu": "k", "humaneval": "q", "gsm8k": "m"}
+CURVE = ["paper_K128_A5", "paper_K160_A5", "paper_K224_A5"]
+
+
+def rid(name):
+    return f"paper_K192_{name}"
+
+
+def exact_p(b, c):
+    n, k = b + c, min(b, c)
+    if n == 0:
+        return 1.0
+    return min(1.0, 2 * sum(comb(n, i) for i in range(k + 1)) / 2 ** n)
+
+
+def load(run_id):
+    """벤치마크별 (문항 ID 목록, 정오 배열). 실패 문항은 오답(0)으로 채점돼 있다. 없으면 None."""
+    p = RAW / run_id / "scores.json"
+    if not p.exists():
+        return None
+    d = json.loads(p.read_text())["benchmarks"]
+    out = {}
+    for b in BENCH:
+        ids = sorted(d[b]["items"], key=int)
+        out[b] = (ids, np.array([d[b]["items"][i]["correct"] for i in ids], dtype=float))
+    return out
+
+
+def holm(pvals):
+    """{이름: p} → {이름: (보정 p, 기각 여부)}. 작은 p부터 (m-순위)배, 단조 증가로 맞춤."""
+    order = sorted(pvals, key=pvals.get)
+    m, out, prev, stopped = len(order), {}, 0.0, False
+    for rank, k in enumerate(order):
+        adj = max(prev, min(1.0, (m - rank) * pvals[k]))
+        prev = adj
+        rej = (not stopped) and pvals[k] < ALPHA / (m - rank)
+        if not rej:
+            stopped = True
+        out[k] = (adj, rej)
+    return out
+
+
+def contrast(x, y, key):
+    """y - x (같은 문항). 차이, 쌍체 부트스트랩 95% 구간, 한쪽만 정답 수, 정확 p.
+    난수는 대조 이름(key)에서 정한 시드로 따로 만든다. 같은 대조는 언제 어디서 계산해도 구간이 같다."""
+    rng = np.random.default_rng([SEED, zlib.crc32(key.encode())])
+    (ix, vx), (iy, vy) = x, y
+    if ix != iy:
+        sys.exit("문항이 다름")
+    d = vy - vx
+    idx = rng.integers(0, len(d), size=(B, len(d)))
+    boot = d[idx].mean(axis=1)
+    only_x, only_y = int(((vx == 1) & (vy == 0)).sum()), int(((vx == 0) & (vy == 1)).sum())
+    return {"n": len(d), "score_ref": float(vx.mean()), "score_cfg": float(vy.mean()), "diff": float(d.mean()),
+            "ci95": [float(np.percentile(boot, 2.5)), float(np.percentile(boot, 97.5))],
+            "only_ref_correct": only_x, "only_cfg_correct": only_y, "p_exact": exact_p(only_x, only_y)}
+
+
+def spearman(x, y):
+    def rank(v):
+        v = np.asarray(v, dtype=float)
+        o = np.argsort(v, kind="mergesort")
+        r = np.empty(len(v))
+        r[o] = np.arange(1, len(v) + 1)
+        for u in np.unique(v):
+            m = v == u
+            r[m] = r[m].mean()
+        return r
+    rx, ry = rank(x), rank(y)
+    if rx.std() == 0 or ry.std() == 0:
+        return float("nan")
+    return float(np.corrcoef(rx, ry)[0, 1])
+
+
+def hangul_ratio(s):
+    letters = [ch for ch in s if ch.isalpha()]
+    return (sum("가" <= ch <= "힣" for ch in letters) / len(letters)) if letters else 0.0
+
+
+def collapse(run_id):
+    p = RAW / run_id
+    sc = json.loads((p / "scores.json").read_text())["benchmarks"]
+    out = {"over_8000_chars": {}, "empty": {}, "no_match": {}}
+    for b in BENCH:
+        rs = [json.loads(l)["resps"][0][0] for l in open(ROOT / sc[b]["samples"], encoding="utf-8")]
+        out["over_8000_chars"][b] = sum(len(r) > 8000 for r in rs)
+        out["empty"][b], out["no_match"][b] = sc[b].get("empty"), sc[b].get("no_match")
+        if b == "kmmlu":
+            out["kmmlu_hangul_ratio_median"] = float(np.median([hangul_ratio(r) for r in rs]))
+    run = json.loads((p / "run.json").read_text())
+    out["hit_max_gen_toks"] = (run.get("speed") or {}).get("hit_max_gen_toks")
+    return out
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default="results/paper/contrasts.json")
+    ap.add_argument("--final", action="store_true", help="모든 측정이 끝난 뒤의 최종 계산. 실패한 주 대조를 p=1 로 넣어 Holm 판정을 낸다")
+    a = ap.parse_args()
+    if not (ROOT / a.out).resolve().is_relative_to(ROOT / "results" / "paper") and not a.out.startswith("/tmp/"):
+        sys.exit("--out 은 results/paper/ 아래(시험은 /tmp/ 아래)만")
+    rng = np.random.default_rng(SEED)
+    rep = {"alpha": ALPHA, "bootstrap": {"B": B, "seed": SEED, "interval": "percentile", "paired": True}, "missing": []}
+    runs = {n: load(rid(n)) for n in CONFIGS}
+    a5 = [load(r) for r in A5]
+    q2 = [load(r) for r in Q2]
+    rep["missing"] = [rid(n) for n in CONFIGS if runs[n] is None] + [r for r, v in zip(A5, a5) if v is None]
+
+    # 주 가설
+    for ref_i, key in ((0, "primary"), (1, "primary_sensitivity_vs_run2")):
+        if a5[ref_i] is None:
+            rep[key] = "미측정"
+            continue
+        res = {}
+        for pid, cfg, bench in PRIMARY:
+            if runs[cfg] is not None:
+                res[pid] = {"config": cfg, "benchmark": bench, **contrast(a5[ref_i][bench], runs[cfg][bench], f"{A5[ref_i]}|{cfg}/{bench}")}
+        # Holm 묶음은 항상 4개다. --final 에서 측정에 실패한 주 대조는 검정하지 못한 것으로 두고 p=1 로 넣는다
+        if len(res) == len(PRIMARY) or a.final:
+            ps = {pid: (res[pid]["p_exact"] if pid in res else 1.0) for pid, _, _ in PRIMARY}
+            for pid, (adj, rej) in holm(ps).items():
+                if pid in res:
+                    res[pid]["p_holm"], res[pid]["reject"] = adj, rej
+                    res[pid]["direction"] = "예상 방향(구성이 낮음)" if res[pid]["diff"] < 0 else "예상과 반대 또는 차이 0"
+            for pid, cfg, bench in PRIMARY:
+                res.setdefault(pid, {"config": cfg, "benchmark": bench, "status": "측정 실패 또는 미측정 (Holm 에는 p=1 로 포함)"})
+        rep[key] = res
+
+    # S1
+    if a5[0] is not None:
+        s1 = {f"{n}/{b}": contrast(a5[0][b], runs[n][b], f"{A5[0]}|{n}/{b}") for n in CONFIGS if runs[n] is not None for b in BENCH}
+        prim = {f"{c}/{b}" for _, c, b in PRIMARY}
+        sec = {k: v["p_exact"] for k, v in s1.items() if k not in prim}
+        for k, (adj, _) in holm(sec).items():
+            s1[k]["p_holm_secondary"] = adj
+        rep["S1"] = s1
+
+    # S2
+    ds = ROOT / "results" / "paper" / "dropped_share.json"
+    if ds.exists() and all(v is not None for v in q2):
+        share = json.loads(ds.read_text())["lists"]  # {구성 이름: {분야: {"r_mean": %, ...}}}
+        allruns = {"A5": a5[0], **runs}
+        pts = []
+        for n, r in allruns.items():
+            if r is None:
+                continue
+            for b in BENCH:
+                base = np.mean([q[b][1] for q in q2], axis=0)
+                pts.append((n, b, share[n][MATCH[b]]["r_mean"], float(r[b][1].mean() - base.mean())))
+        s2 = {"points": [{"config": n, "benchmark": b, "dropped_r_share_pct": x, "diff_vs_q2": y} for n, b, x, y in pts]}
+        names = sorted({p[0] for p in pts})
+
+        def rho(sel, bench=None):
+            q = [p for p in pts if p[0] in sel and (bench is None or p[1] == bench)]
+            return spearman([p[2] for p in q], [p[3] for p in q])
+        for key, bench in [("all", None)] + [(b, b) for b in BENCH]:
+            boot = []
+            for _ in range(B):
+                pick = rng.choice(names, size=len(names), replace=True)
+                # 같은 구성이 여러 번 뽑히면 그 횟수만큼 넣는다
+                q = [p for nm in pick for p in pts if p[0] == nm and (bench is None or p[1] == bench)]
+                boot.append(spearman([p[2] for p in q], [p[3] for p in q]))
+            boot = np.array(boot)
+            n_nan = int(np.isnan(boot).sum())
+            boot = boot[~np.isnan(boot)]
+            s2[key] = {"n_configs": len(names), "spearman": rho(set(names), bench), "bootstrap_nan_dropped": n_nan,
+                       "ci95": [float(np.percentile(boot, 2.5)), float(np.percentile(boot, 97.5))] if len(boot) else None}
+        rep["S2"] = s2
+    else:
+        rep["S2"] = "미측정 또는 dropped_share.json 없음"
+
+    # S3 (나)
+    rs = {n: runs[n] for n in ("R1", "R2", "R3") if runs[n] is not None}
+    if rs:
+        rep["S3b"] = {b: {"scores": {n: float(r[b][1].mean()) for n, r in rs.items()},
+                          "range": float(max(r[b][1].mean() for r in rs.values()) - min(r[b][1].mean() for r in rs.values()))}
+                      for b in BENCH}
+
+    # S4
+    if all(v is not None for v in a5):
+        rep["S4"] = {b: contrast(a5[0][b], a5[1][b], f"S4/{b}") for b in BENCH}
+
+    # S5, 전문가 수별 곡선
+    rep["S5"] = {r: collapse(r) for r in [*A5, *map(rid, CONFIGS), *CURVE] if (RAW / r / "scores.json").exists()}
+    rep["curve"] = {r: {b: float(v[b][1].mean()) for b in BENCH} for r in CURVE if (v := load(r)) is not None}
+
+    out = ROOT / a.out
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps(rep, ensure_ascii=False, indent=1))
+    print(f"쓴 파일: {out}  (미측정 {len(rep['missing'])}개)")
+    if isinstance(rep.get("primary"), dict):
+        for pid, v in rep["primary"].items():
+            if "diff" not in v:
+                print(f"{pid} {v['config']:4s} {v['benchmark']:10s} {v['status']}")
+                continue
+            print(f"{pid} {v['config']:4s} {v['benchmark']:10s} A5={v['score_ref']:.4f} 구성={v['score_cfg']:.4f} "
+                  f"차이={v['diff']:+.4f} [{v['ci95'][0]:+.4f}, {v['ci95'][1]:+.4f}] 한쪽만 정답 "
+                  f"{v['only_ref_correct']}/{v['only_cfg_correct']} 정확 p={v['p_exact']:.4g}"
+                  + (f" Holm p={v['p_holm']:.4g}" + (f"  ← 기각, {v['direction']}" if v["reject"] else "") if "p_holm" in v else "  (Holm 판정은 넷이 모두 측정된 뒤)"))
+
+
+if __name__ == "__main__":
+    main()
