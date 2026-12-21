@@ -23,3 +23,6 @@ data/
 # lm-eval 응답 캐시 (끊긴 실행을 잇는 용도), 가지치기 보정 데이터 원문 (ID 목록은 calib/items.json)
 results/raw/*/cache/
 calib/data/
+
+# 논문 초안 (사용자 지시 2026-12-21: 저장소에 올리지 않는다)
+paper/
