@@ -1,0 +1,667 @@
+{
+ "samples_file": "/home/data/qwen4-compression/results/raw/paper_K192_Lcq/paper_K192_Lcq/samples_q4_humaneval_2026-12-21T23-27-55.328075.jsonl",
+ "sandbox_image": "spark-llm-sandbox:latest",
+ "sandbox_image_id": "sha256:933a9b549a0f8cdaaef945624d84e454d14ffc711d1cee1658391623f9b2060d",
+ "timeout_s": 3.0,
+ "n": 164,
+ "passed": 1,
+ "pass_at_1": 0.006097560975609756,
+ "items": {
+  "humaneval/HumanEval/0": {
+   "passed": false,
+   "error": "t call last):\n  File \"/tmp/tmpjb4oc73i/prog.py\", line 50, in <module>\n    check(has_close_elements)\n  File \"/tmp/tmpjb4oc73i/prog.py\", line 41, in check\n    assert candidate([1.0, 2.0, 3.9, 4.0, 5.0, 2.2], 0.3) == True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/1": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp9nrzdq3b/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/2": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpy993phsk/prog.py\", line 45, in <module>\n    check(truncate_number)\n  File \"/tmp/tmpy993phsk/prog.py\", line 41, in check\n    assert candidate(3.5) == 0.5\n           ^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/3": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpo7ovyqap/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/4": {
+   "passed": false,
+   "error": "  File \"/tmp/tmplu7n82p1/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/5": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpnqrswfhe/prog.py\", line 219\n    def(intersperse(List, delimeter) -> List:\n                   ^\nSyntaxError: too many nested parentheses\n"
+  },
+  "humaneval/HumanEval/6": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpov3z2z5h/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/7": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpkuqg6cx7/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/8": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpv1ks6yoa/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/9": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpgm_rrx6z/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/10": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpdm1zuzmd/prog.py\", line 33\n    return string + string[::-1] if string[::-1] != string else:\n                                                               ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/11": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpo3wrjl9z/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/12": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpup9yqgdo/prog.py\", line 427\n    \"\"\" Out of list of strings, return the longest one. Return the first one in case of multiple\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 446)\n"
+  },
+  "humaneval/HumanEval/13": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpaeuqpzlh/prog.py\", line 40, in <module>\n    check(greatest_common_divisor)\n  File \"/tmp/tmpaeuqpzlh/prog.py\", line 35, in check\n    assert candidate(3, 7) == 1\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/14": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp3yb6r98o/prog.py\", line 18\n    return all_prefixes(string: str)\n                              ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/15": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpei03ull4/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/16": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpb2kx75fx/prog.py\", line 95\n    METADATA = {\nIndentationError: expected an indented block after function definition on line 90\n"
+  },
+  "humaneval/HumanEval/17": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpd4och5dt/prog.py\", line 334\n    \"\"\" Input to this function is a string representing musical notes in a special ASCII format.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 350)\n"
+  },
+  "humaneval/HumanEval/18": {
+   "passed": false,
+   "error": "  File \"/tmp/tmppzmzseo_/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/19": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpn0_61lwn/prog.py\", line 22\n    def zero: 0\n            ^\nSyntaxError: expected '('\n"
+  },
+  "humaneval/HumanEval/20": {
+   "passed": false,
+   "error": "  File \"/tmp/tmph2ww4f5l/prog.py\", line 217\n    \"\"\" From a supplied list of numbers (of length at least two) select and return two that are the closest to each\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 236)\n"
+  },
+  "humaneval/HumanEval/21": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpcw1ia0lo/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/22": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpxgp1k6lj/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/23": {
+   "passed": false,
+   "error": "  File \"/tmp/tmps9kcyvfa/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/24": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpr5pvu4_6/prog.py\", line 35, in <module>\n    check(largest_divisor)\n  File \"/tmp/tmpr5pvu4_6/prog.py\", line 29, in check\n    assert candidate(3) == 1\n           ^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/25": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpa5e6xo00/prog.py\", line 16\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/26": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp85u2vhnv/prog.py\", line 331\n    \"\"\" From a list of integers, remove all elements that occur more than once.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 348)\n"
+  },
+  "humaneval/HumanEval/27": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpv0e2239l/prog.py\", line 9\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/28": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpj5zfz_aa/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/29": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpuxi657yy/prog.py\", line 16\n    def filter_by_prefix(strings, prefix)\n                                         ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/30": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpqxu1juwd/prog.py\", line 19\n    return only numbers > 0 from l\n                ^^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/31": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpom_516lo/prog.py\", line 38\n    def is_prime(n)\n                   ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/32": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpg3hoc7gq/prog.py\", line 72, in <module>\n    check(find_zero)\n  File \"/tmp/tmpg3hoc7gq/prog.py\", line 69, in check\n    assert math.fabs(poly(coeffs, solution)) < 1e-4\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/33": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpylfna9f6/prog.py\", line 24\n    This function takes a list l and returns a list l' such that\n                                                     ^\nSyntaxError: unterminated string literal (detected at line 24)\n"
+  },
+  "humaneval/HumanEval/34": {
+   "passed": false,
+   "error": "ast):\n  File \"/tmp/tmp3goybrwq/prog.py\", line 29, in <module>\n    check(unique)\n  File \"/tmp/tmp3goybrwq/prog.py\", line 26, in check\n    assert candidate([5, 3, 5, 2, 3, 3, 9, 0, 123]) == [0, 2, 3, 5, 9, 123]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/35": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpfqnpmb5j/prog.py\", line 19\n    return max_element(l: list)\n                        ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/36": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpvje8sezd/prog.py\", line 420\n    \"\"\"Return the number of times the digit 7 appears in integers less than n which are divisible by 11 or 13.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 442)\n"
+  },
+  "humaneval/HumanEval/37": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpkhrg784_/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/38": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpe155_npz/prog.py\", line 55, in <module>\n    check(decode_cyclic)\n  File \"/tmp/tmpe155_npz/prog.py\", line 52, in check\n    assert candidate(encoded_str) == str\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/39": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp8_ldjy96/prog.py\", line 65, in <module>\n    check(prime_fib)\n  File \"/tmp/tmp8_ldjy96/prog.py\", line 53, in check\n    assert candidate(1) == 2\n           ^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/40": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpm3961jvw/prog.py\", line 431\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 463)\n"
+  },
+  "humaneval/HumanEval/41": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpawyd6q4u/prog.py\", line 47, in <module>\n    check(car_race_collision)\n  File \"/tmp/tmpawyd6q4u/prog.py\", line 40, in check\n    assert candidate(2) == 4\n           ^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/42": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpw8nf3zea/prog.py\", line 11\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/43": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpmfmswe_5/prog.py\", line 20\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/44": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpx95tc3k8/prog.py\", line 51\n    def change_base(x: int, base: int):\n                                       ^\nIndentationError: unindent does not match any outer indentation level\n"
+  },
+  "humaneval/HumanEval/45": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp7gp5vbdi/prog.py\", line 26, in <module>\n    check(triangle_area)\n  File \"/tmp/tmp7gp5vbdi/prog.py\", line 21, in check\n    assert candidate(5, 3) == 7.5\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/46": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp40haz3i4/prog.py\", line 19\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/47": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpe446f7cq/prog.py\", line 363\n    \"\"\"Return median of elements in the list l.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 380)\n"
+  },
+  "humaneval/HumanEval/48": {
+   "passed": false,
+   "error": "  File \"/tmp/tmposr790eg/prog.py\", line 34\n    METADATA = {}\nIndentationError: expected an indented block after function definition on line 30\n"
+  },
+  "humaneval/HumanEval/49": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpn60v1o25/prog.py\", line 17\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/50": {
+   "passed": true,
+   "error": ""
+  },
+  "humaneval/HumanEval/51": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpsa7cte8x/prog.py\", line 20\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/52": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpuu_ly2gi/prog.py\", line 46\n    METADATA = {}\nIndentationError: expected an indented block after function definition on line 42\n"
+  },
+  "humaneval/HumanEval/53": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmp1ubp_2by/prog.py\", line 38, in <module>\n    check(add)\n  File \"/tmp/tmp1ubp_2by/prog.py\", line 27, in check\n    assert candidate(0, 1) == 1\n           ^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/54": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpfvvrr8jq/prog.py\", line 20\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/55": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpq47xl5f6/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/56": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpjmdzl49i/prog.py\", line 17\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/57": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpj62ef8sr/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/58": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2ty9sh9_/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/59": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpla22dvga/prog.py\", line 398\n    \"\"\"Return the largest prime factor of n. Assume n > 1 and is not a prime.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 416)\n"
+  },
+  "humaneval/HumanEval/60": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp5p1ix7k5/prog.py\", line 487\n    \"\"\"sum_to_n is a function that sums numbers from 1 to n.\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 508)\n"
+  },
+  "humaneval/HumanEval/61": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2kx84kj9/prog.py\", line 35\n    def import(brackets)\n        ^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/62": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp9lwj3dp3/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/63": {
+   "passed": false,
+   "error": "  File \"/tmp/tmphiwboehz/prog.py\", line 18\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/64": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpuen62vs6/prog.py\", line 56\n    def vowels_count(s):\n    ^^^\nIndentationError: expected an indented block after function definition on line 55\n"
+  },
+  "humaneval/HumanEval/65": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpx6gupqem/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/66": {
+   "passed": false,
+   "error": "y: `digitSum(\"abAB\")` → uppercase A(1) + B(2) = 3... but the answer is 131. So it must be summing ASCII values where each letter's value is its position (a=1, b=2, etc.) but the examples suggest something different.\n                                      ^\nSyntaxError: invalid character '→' (U+2192)\n"
+  },
+  "humaneval/HumanEval/67": {
+   "passed": false,
+   "error": "  File \"/tmp/tmptndku1fl/prog.py\", line 16\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/68": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpddnz2q1o/prog.py\", line 96, in <module>\n    check(pluck)\n  File \"/tmp/tmpddnz2q1o/prog.py\", line 83, in check\n    assert candidate([4,2,3]) == [2, 1], \"Error\"\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Error\n"
+  },
+  "humaneval/HumanEval/69": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp89fvtluq/prog.py\", line 26\n    return -1 if no value else:\n           ^^^^^^^^\nSyntaxError: expected 'else' after 'if' expression\n"
+  },
+  "humaneval/HumanEval/70": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp3hyfulv9/prog.py\", line 163\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 158\n"
+  },
+  "humaneval/HumanEval/71": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpvvit671n/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/72": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpcqwv0d9v/prog.py\", line 21\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/73": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp957_h8cs/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/74": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpm6cuxrzt/prog.py\", line 17\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/75": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpdt59yso5/prog.py\", line 12\n    def(isMultiplyPrime(a)\n       ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/76": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp81aic1vn/prog.py\", line 15\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/77": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpq0pihw85/prog.py\", line 37\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 35\n"
+  },
+  "humaneval/HumanEval/78": {
+   "passed": false,
+   "error": "ule>\n    check(hex_key)\n  File \"/tmp/tmphepiieio/prog.py\", line 29, in check\n    assert candidate(\"AB\") == 1, \"First test error: \" + str(candidate(\"AB\"))      \n           ^^^^^^^^^^^^^^^\n  File \"/tmp/tmphepiieio/prog.py\", line 22, in hex_key\n    import num\nModuleNotFoundError: No module named 'num'\n"
+  },
+  "humaneval/HumanEval/79": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2jiyoycc/prog.py\", line 15\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/80": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp4dxnpmcn/prog.py\", line 27\n    def is_happy(s)\n                   ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/81": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpb9d2pdmp/prog.py\", line 79\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 77\n"
+  },
+  "humaneval/HumanEval/82": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp91dfmj25/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/83": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpb3suzaxk/prog.py\", line 8\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/84": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpmouv4vxh/prog.py\", line 19\n    2. Sum the binary digits (count of 1s in binary representation)\n                                       ^\nSyntaxError: invalid decimal literal\n"
+  },
+  "humaneval/HumanEval/85": {
+   "passed": false,
+   "error": "  File \"/tmp/tmppe8p0wnw/prog.py\", line 474\n    \"\"\"Given a non-empty list\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 486)\n"
+  },
+  "humaneval/HumanEval/86": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpzf2eyya5/prog.py\", line 408\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 427)\n"
+  },
+  "humaneval/HumanEval/87": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpm6d_p47s/prog.py\", line 23\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/88": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2p9hyd29/prog.py\", line 33\n    def import(array)\n        ^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/89": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpqwsdjl3l/prog.py\", line 25\n    def encrypt(s)\n                  ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/90": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpobyu0bji/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/91": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpui70y6p8/prog.py\", line 35\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 27\n"
+  },
+  "humaneval/HumanEval/92": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpkhsi9jou/prog.py\", line 22\n    import any_int(x, y, z)\n                  ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/93": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpdf3mqa6o/prog.py\", line 17\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/94": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpxe2u2aq9/prog.py\", line 17\n    import\n          ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/95": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpjzsskqf5/prog.py\", line 15\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/96": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp5no_wpqg/prog.py\", line 291\n    \"\"\"Implement a function that takes an non-negative integer and returns an array of the first n\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 311)\n"
+  },
+  "humaneval/HumanEval/97": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpuvt2ntpl/prog.py\", line 14\n    def(a, b) = abs(a) % 10\n       ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/98": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpe059_vza/prog.py\", line 36\n    def count_upper(s):\nIndentationError: expected an indented block after function definition on line 35\n"
+  },
+  "humaneval/HumanEval/99": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpii598hze/prog.py\", line 45\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 43\n"
+  },
+  "humaneval/HumanEval/100": {
+   "passed": false,
+   "error": "  File \"/tmp/tmphhksyovu/prog.py\", line 31\n    def(n)\n       ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/101": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp_l1w0lv4/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/102": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp3xfk48tb/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/103": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpbfo0ai0e/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/104": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpenqw796a/prog.py\", line 28\n    return sorted list of elements with no even digits\n                  ^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/105": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp6raxw286/prog.py\", line 39\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 37\n"
+  },
+  "humaneval/HumanEval/106": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpzhahojzk/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/107": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp8qtqsawj/prog.py\", line 26\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/108": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpn08tfjn0/prog.py\", line 24\n    def count_nums(arr)\n                       ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/109": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpy4r6gs05/prog.py\", line 30\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/110": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpc142kvr5/prog.py\", line 16\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/111": {
+   "passed": false,
+   "error": "  File \"/tmp/tmppen2g52r/prog.py\", line 66\n    def histogram(test):\n                        ^\nIndentationError: unindent does not match any outer indentation level\n"
+  },
+  "humaneval/HumanEval/112": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpmhm700tv/prog.py\", line 25\n    def = tuple(s, c)\n        ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/113": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpqie2siz7/prog.py\", line 49\n    def odd_count(lst):\n    ^^^\nIndentationError: expected an indented block after function definition on line 48\n"
+  },
+  "humaneval/HumanEval/114": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpuc0eqayu/prog.py\", line 122\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 248)\n"
+  },
+  "humaneval/HumanEval/115": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp35nctxj1/prog.py\", line 38\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/116": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp9js8fjqa/prog.py\", line 15\n    def(arr):\n       ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/117": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp8klicj83/prog.py\", line 29\n    def import_words(s)\n                       ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/118": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpfbbc3b5l/prog.py\", line 235\n    def import(word,  # Return the result\n              ^\nSyntaxError: too many nested parentheses\n"
+  },
+  "humaneval/HumanEval/119": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpj6_ac0s8/prog.py\", line 18\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/120": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp6ops3l_8/prog.py\", line 58\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 55\n"
+  },
+  "humaneval/HumanEval/121": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp3qgemobk/prog.py\", line 59\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 57\n"
+  },
+  "humaneval/HumanEval/122": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpjpckc1tq/prog.py\", line 31\n    def import(arr, k)\n        ^^^^^^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/123": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp3vwzhsz0/prog.py\", line 20\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/124": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpcf8wf7b8/prog.py\", line 23\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/125": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp0cfhqs51/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/126": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp7k6jrl0z/prog.py\", line 26\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 22\n"
+  },
+  "humaneval/HumanEval/127": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpobqow24f/prog.py\", line 23\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/128": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpk25k92ta/prog.py\", line 401\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 423)\n"
+  },
+  "humaneval/HumanEval/129": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp4_lcuy05/prog.py\", line 80\n    through (let's call them lst_A and lst_B), lst_A is lexicographically less\n                ^\nSyntaxError: unterminated string literal (detected at line 80)\n"
+  },
+  "humaneval/HumanEval/130": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpkxj4bott/prog.py\", line 329\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 353)\n"
+  },
+  "humaneval/HumanEval/131": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpkypx1b6z/prog.py\", line 19\n    def digits(n)\n                 ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/132": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2wpm8h8t/prog.py\", line 24\n    def check(candidate):\n    ^^^\nIndentationError: expected an indented block after function definition on line 16\n"
+  },
+  "humaneval/HumanEval/133": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpv3wk3x_h/prog.py\", line 17\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/134": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp59938gjf/prog.py\", line 16\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/135": {
+   "passed": false,
+   "error": "                                                                                                                                                                                                                                           ^\nSyntaxError: unterminated string literal (detected at line 71)\n"
+  },
+  "humaneval/HumanEval/136": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpef7d5gkd/prog.py\", line 634\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 654)\n"
+  },
+  "humaneval/HumanEval/137": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpfo2wmltg/prog.py\", line 15\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/138": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2wr05z7j/prog.py\", line 11\n    import {\n           ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/139": {
+   "passed": false,
+   "error": "q7/prog.py\", line 44, in <module>\n    check(special_factorial)\n  File \"/tmp/tmptrzdkkq7/prog.py\", line 36, in check\n    assert candidate(4) == 288, \"Test 4\"\n           ^^^^^^^^^^^^\n  File \"/tmp/tmptrzdkkq7/prog.py\", line 27, in special_factorial\n    import n\nModuleNotFoundError: No module named 'n'\n"
+  },
+  "humaneval/HumanEval/140": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpgl6iy9ys/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/141": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpabzp4_oc/prog.py\", line 20\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 18\n"
+  },
+  "humaneval/HumanEval/142": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmplj474f_n/prog.py\", line 66, in <module>\n    check(sum_squares)\n  File \"/tmp/tmplj474f_n/prog.py\", line 51, in check\n    assert candidate([1,2,3]) == 6\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/143": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpsukcts_m/prog.py\", line 23\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/144": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpg35xqvkk/prog.py\", line 18\n    def check(candidate):\nIndentationError: expected an indented block after function definition on line 16\n"
+  },
+  "humaneval/HumanEval/145": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpz7vi1y7k/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/146": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp2bb3ag6b/prog.py\", line 12\n    def nums = \"def specialFilter(nums)\"\n             ^\nSyntaxError: expected '('\n"
+  },
+  "humaneval/HumanEval/147": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpeo7mebwg/prog.py\", line 43\n    For each i (1 ≤ i ≤ n), the value of a[i] = i * i - i + 1.\n                  ^\nSyntaxError: invalid character '≤' (U+2264)\n"
+  },
+  "humaneval/HumanEval/148": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpurh5uysi/prog.py\", line 20\n    def bf(planet1, planet2) =\n                             ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/149": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpz5y8af6_/prog.py\", line 58, in <module>\n    check(sorted_list_sum)\n  File \"/tmp/tmpz5y8af6_/prog.py\", line 47, in check\n    assert candidate([\"aa\", \"a\", \"aaa\"]) == [\"aa\"]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/150": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpvseng05u/prog.py\", line 12\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/151": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpquxd3s78/prog.py\", line 16\n    def double_the_difference(lst)\n                                  ^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/152": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpbyz_q3n3/prog.py\", line 434\n    def compare(game, guess):\n               ^\nSyntaxError: too many nested parentheses\n"
+  },
+  "humaneval/HumanEval/153": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp0cn5zi98/prog.py\", line 20\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/154": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp1ru2pgc9/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/155": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpejhgnrde/prog.py\", line 10\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/156": {
+   "passed": false,
+   "error": "Traceback (most recent call last):\n  File \"/tmp/tmpdiww7uzy/prog.py\", line 59, in <module>\n    check(int_to_mini_roman)\n  File \"/tmp/tmpdiww7uzy/prog.py\", line 40, in check\n    assert candidate(19) == 'xix'\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+  },
+  "humaneval/HumanEval/157": {
+   "passed": false,
+   "error": "  File \"/tmp/tmp83jup6nc/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/158": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpm_c_80m3/prog.py\", line 13\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/159": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpjmle2ig7/prog.py\", line 33\n    def eat(number, need, remaining) ->\n                                     ^^\nSyntaxError: expected ':'\n"
+  },
+  "humaneval/HumanEval/160": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpjxtt1pmo/prog.py\", line 486\n    \"\"\"\n    ^\nSyntaxError: unterminated triple-quoted string literal (detected at line 499)\n"
+  },
+  "humaneval/HumanEval/161": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpovynkhqa/prog.py\", line 14\n    ```python\n    ^\nSyntaxError: invalid syntax\n"
+  },
+  "humaneval/HumanEval/162": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpl6zh_p8f/prog.py\", line 11\n    def(\"\n        ^\nSyntaxError: unterminated string literal (detected at line 11)\n"
+  },
+  "humaneval/HumanEval/163": {
+   "passed": false,
+   "error": "  File \"/tmp/tmpz5esdgn_/prog.py\", line 23\n    def import(module, a, b):\n        ^^^^^^\nSyntaxError: invalid syntax\n"
+  }
+ }
+}
