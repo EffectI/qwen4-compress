@@ -197,3 +197,25 @@ gsm8k      n= 300 점수=0.9700 빈응답=0 추출실패=0
 kmmlu      n= 300 점수=0.4433 빈응답=0 추출실패=73
 humaneval  n= 164 점수=0.9329 빈응답=0 추출실패=0
 평균=0.7682  출력 상한 도달=75  tok/s(슬롯당)=39.85  최대 메모리=41422MiB  최고 온도=60°C
+Timeout, server ssh.github.com not responding.
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+[2026-12-22 02:46:14] 끝 (FAIL=0)
+[2026-12-22 02:46:14] 끝: paper_K192_Dk35
+[2026-12-22 02:46:14] == 측정 paper_K192_Se (PP_Q2_K192_Se)
+[2026-12-22 02:46:14] == 측정 paper_K192_Se (추론 off, 동시 4, 횟수 1)
+[2026-12-22 02:46:14] 서버 구동 (paper_K192_Se)
+로딩 대기..... 준비됨
+로그: /home/data/qwen4-compression/logs/server_paper_K192_Se_20261222_024614.log
+[2026-12-22 02:46:29] == 평가 paper_K192_Se
+lm-eval 소요: 5550초
+mmlu_pro   n= 300 점수=0.6033 빈응답=0 추출실패=20
+gsm8k      n= 300 점수=0.6267 빈응답=0 추출실패=26
+kmmlu      n= 300 점수=0.4967 빈응답=0 추출실패=23
+humaneval  n= 164 점수=0.0061 빈응답=0 추출실패=0
+평균=0.4332  (채점 규칙 v3)
+mmlu_pro   n= 300 점수=0.6033 빈응답=0 추출실패=20
+gsm8k      n= 300 점수=0.6267 빈응답=0 추출실패=26
+kmmlu      n= 300 점수=0.4967 빈응답=0 추출실패=23
+humaneval  n= 164 점수=0.0061 빈응답=0 추출실패=0
+평균=0.4332  출력 상한 도달=149  tok/s(슬롯당)=38.86  최대 메모리=41135MiB  최고 온도=70°C
