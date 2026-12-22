@@ -98,7 +98,7 @@ def load_run(run):
             SKIPPED[run] = "scores.json 없음(측정 중이거나 끊김)"
         return None
     vr = ROOT / "results" / "verify" / f"{run}.md"
-    if not vr.exists() or not re.search(r"^- \*\*판정: 통과", vr.read_text(encoding="utf-8"), re.M):
+    if not vr.exists() or not re.search(r"^- \*\*판정: 통과(?: \(단서 있음\))?\*\*", vr.read_text(encoding="utf-8"), re.M):
         SKIPPED[run] = "검증 통과 기록 없음"
         return None
     sc = json.loads((RAW / run / "scores.json").read_text())["benchmarks"]

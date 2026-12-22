@@ -14,3 +14,7 @@ gsm8k      n= 300 점수=0.9633 빈응답=0 추출실패=0
 kmmlu      n= 300 점수=0.5633 빈응답=0 추출실패=4
 humaneval  n= 164 점수=0.9329 빈응답=0 추출실패=0
 평균=0.7874  출력 상한 도달=7  tok/s(슬롯당)=38.25  최대 메모리=43052MiB  최고 온도=63°C
+Timeout, server ssh.github.com not responding.
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+[2026-12-22 19:02:29] 끝 (FAIL=0)
