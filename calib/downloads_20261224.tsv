@@ -1,0 +1,2 @@
+repo	revision	path	local_path	bytes	sha256	sha256_published	match	license	downloaded_at
+dl.fbaipublicfiles.com/nllb	last-modified Thu, 14 Jul 2022 04:18:34 GMT; etag b6580e4f865a6cad1bb83cdbbc5f662d-4	flores200_dataset.tar.gz	calib/data/flores200/flores200_dataset.tar.gz	25585843	b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6	공개값 없음	크기만 일치	cc-by-sa-4.0 (작업 지시에 적힌 값, 받은 파일 안에는 라이선스 문구가 없음)	2026-12-24T15:48:04Z

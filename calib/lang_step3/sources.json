@@ -1,0 +1,29 @@
+{
+ "common_crawl": {
+  "url": "https://commoncrawl.github.io/cc-crawl-statistics/plots/languages.csv",
+  "sha256": "b1e0f5a9abdbf000eb8e09384a06ec547475a4299110a83268eb56f4f8d5adeb",
+  "fetched": "2026-12-24",
+  "kept": "12 crawls CC-MAIN-2025-*",
+  "crawls": [
+   "CC-MAIN-2025-05",
+   "CC-MAIN-2025-08",
+   "CC-MAIN-2025-13",
+   "CC-MAIN-2025-18",
+   "CC-MAIN-2025-21",
+   "CC-MAIN-2025-26",
+   "CC-MAIN-2025-30",
+   "CC-MAIN-2025-33",
+   "CC-MAIN-2025-38",
+   "CC-MAIN-2025-43",
+   "CC-MAIN-2025-47",
+   "CC-MAIN-2025-51"
+  ],
+  "language_id": "CLD2 primary language per page"
+ },
+ "fineweb2": {
+  "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md",
+  "sha256": "08d38a7e5cb7aae4b6fcc284fec4dd636ea653e4e5e74ef66a60d9616005b090",
+  "fetched": "2026-12-24",
+  "kept": "language table (80 rows), UTF-8 bytes column"
+ }
+}

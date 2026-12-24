@@ -1,0 +1,36 @@
+== 서버: size=25585843 etag=b6580e4f865a6cad1bb83cdbbc5f662d-4 last-modified=Thu, 14 Jul 2022 04:18:34 GMT
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  2 24.4M    2  644k    0     0   557k      0  0:00:44  0:00:01  0:00:43  557k
+ 42 24.4M   42 10.3M    0     0  5060k      0  0:00:04  0:00:02  0:00:02 5059k
+ 87 24.4M   87 21.3M    0     0  7061k      0  0:00:03  0:00:03 --:--:-- 7060k
+100 24.4M  100 24.4M    0     0  7455k      0  0:00:03  0:00:03 --:--:-- 7454k
+calib/data/flores200/flores200_dataset.tar.gz size=25585843 sha256=b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6 match=크기만 일치
+== 목록: 항목 414 (파일 411, 폴더 3), 푼 크기 79710076 bytes
+   맨 위 이름: {'flores200_dataset': 414}
+   폴더별 파일 수: {'flores200_dataset': 3, 'flores200_dataset/devtest': 204, 'flores200_dataset/dev': 204}
+   실행 권한이 있는 파일: 0 []
+풀었음: /home/data/qwen4-compression/calib/data/flores200/flores200_dataset
+걸린 시간: 3 초
+repo	revision	path	local_path	bytes	sha256	sha256_published	match	license	downloaded_at
+dl.fbaipublicfiles.com/nllb	last-modified Thu, 14 Jul 2022 04:18:34 GMT; etag b6580e4f865a6cad1bb83cdbbc5f662d-4	flores200_dataset.tar.gz	calib/data/flores200/flores200_dataset.tar.gz	25585843	b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6	공개값 없음	크기만 일치	cc-by-sa-4.0	2026-12-24T15:48:04Z
+
+# 다시 실행: 받은 파일·기록·푼 폴더가 있을 때의 동작 확인
+== 서버: size=25585843 etag=b6580e4f865a6cad1bb83cdbbc5f662d-4 last-modified=Thu, 14 Jul 2022 04:18:34 GMT
+이미 있음: /home/data/qwen4-compression/calib/data/flores200/flores200_dataset.tar.gz
+calib/data/flores200/flores200_dataset.tar.gz size=25585843 sha256=b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6 match=크기만 일치
+ETag 대조 (8MiB 조각): 계산 b6580e4f865a6cad1bb83cdbbc5f662d-4, 서버 b6580e4f865a6cad1bb83cdbbc5f662d-4, 일치
+이미 기록됨: /home/data/qwen4-compression/calib/downloads_20261224.tsv
+이미 기록됨: /home/data/qwen4-compression/calib/sources.tsv
+== 목록: 항목 414 (파일 411, 폴더 3), 푼 크기 79710076 bytes
+   맨 위 이름: {'flores200_dataset': 414}
+   폴더별 파일 수: {'flores200_dataset': 3, 'flores200_dataset/devtest': 204, 'flores200_dataset/dev': 204}
+   실행 권한이 있는 파일: 0 []
+이미 풀려 있음: ['flores200_dataset'], 크기가 다르거나 없는 파일 0개 []
+걸린 시간: 1 초
+repo	revision	path	local_path	bytes	sha256	sha256_published	match	license	downloaded_at
+dl.fbaipublicfiles.com/nllb	last-modified Thu, 14 Jul 2022 04:18:34 GMT; etag b6580e4f865a6cad1bb83cdbbc5f662d-4	flores200_dataset.tar.gz	calib/data/flores200/flores200_dataset.tar.gz	25585843	b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6	공개값 없음	크기만 일치	cc-by-sa-4.0 (작업 지시에 적힌 값, 받은 파일 안에는 라이선스 문구가 없음)	2026-12-24T15:48:04Z
+exit=0
