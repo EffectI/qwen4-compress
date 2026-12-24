@@ -1,0 +1,156 @@
+{
+ "script": "scripts/87d_lang_step3_token_types.py",
+ "definition": "exp(entropy) of the token-id distribution over all 281 articles",
+ "languages": {
+  "ces_Latn": {
+   "n_tokens_joined": 41374,
+   "n_distinct": 5166,
+   "exp_entropy": 1290.9558394969251
+  },
+  "sag_Latn": {
+   "n_tokens_joined": 51582,
+   "n_distinct": 3273,
+   "exp_entropy": 274.5799653297487
+  },
+  "afr_Latn": {
+   "n_tokens_joined": 41038,
+   "n_distinct": 4886,
+   "exp_entropy": 876.8816157036443
+  },
+  "isl_Latn": {
+   "n_tokens_joined": 49406,
+   "n_distinct": 3730,
+   "exp_entropy": 638.5745781591704
+  },
+  "eus_Latn": {
+   "n_tokens_joined": 47197,
+   "n_distinct": 4147,
+   "exp_entropy": 736.6664469706895
+  },
+  "eng_Latn": {
+   "n_tokens_joined": 27164,
+   "n_distinct": 6505,
+   "exp_entropy": 984.0912938422791
+  },
+  "slk_Latn": {
+   "n_tokens_joined": 43983,
+   "n_distinct": 5152,
+   "exp_entropy": 1237.142470595791
+  },
+  "san_Deva": {
+   "n_tokens_joined": 69725,
+   "n_distinct": 1073,
+   "exp_entropy": 229.46008982292747
+  },
+  "nob_Latn": {
+   "n_tokens_joined": 37311,
+   "n_distinct": 5241,
+   "exp_entropy": 1071.0307888474613
+  },
+  "mal_Mlym": {
+   "n_tokens_joined": 80731,
+   "n_distinct": 372,
+   "exp_entropy": 167.72505905206356
+  },
+  "tgk_Cyrl": {
+   "n_tokens_joined": 64289,
+   "n_distinct": 2273,
+   "exp_entropy": 385.6453681033741
+  },
+  "jpn_Jpan": {
+   "n_tokens_joined": 31184,
+   "n_distinct": 5652,
+   "exp_entropy": 1320.954012042799
+  },
+  "khk_Cyrl": {
+   "n_tokens_joined": 65118,
+   "n_distinct": 1833,
+   "exp_entropy": 302.9426358430053
+  },
+  "fra_Latn": {
+   "n_tokens_joined": 36887,
+   "n_distinct": 6704,
+   "exp_entropy": 1076.594534305855
+  },
+  "lit_Latn": {
+   "n_tokens_joined": 45696,
+   "n_distinct": 4394,
+   "exp_entropy": 964.3025945603532
+  },
+  "kan_Knda": {
+   "n_tokens_joined": 83474,
+   "n_distinct": 345,
+   "exp_entropy": 127.2102305816326
+  },
+  "pol_Latn": {
+   "n_tokens_joined": 40513,
+   "n_distinct": 5789,
+   "exp_entropy": 1465.1457616530768
+  },
+  "hye_Armn": {
+   "n_tokens_joined": 97031,
+   "n_distinct": 277,
+   "exp_entropy": 92.47508979031555
+  },
+  "srp_Cyrl": {
+   "n_tokens_joined": 48210,
+   "n_distinct": 3468,
+   "exp_entropy": 729.5981508631737
+  },
+  "zsm_Latn": {
+   "n_tokens_joined": 31982,
+   "n_distinct": 5296,
+   "exp_entropy": 1206.0216763514622
+  },
+  "tha_Thai": {
+   "n_tokens_joined": 32286,
+   "n_distinct": 4441,
+   "exp_entropy": 1628.8442395757236
+  },
+  "yor_Latn": {
+   "n_tokens_joined": 69542,
+   "n_distinct": 3096,
+   "exp_entropy": 250.12998729208346
+  },
+  "rus_Cyrl": {
+   "n_tokens_joined": 37230,
+   "n_distinct": 6960,
+   "exp_entropy": 1622.3530652340462
+  },
+  "war_Latn": {
+   "n_tokens_joined": 49134,
+   "n_distinct": 4622,
+   "exp_entropy": 514.731842922808
+  },
+  "lao_Laoo": {
+   "n_tokens_joined": 127044,
+   "n_distinct": 1490,
+   "exp_entropy": 61.574288871469044
+  },
+  "est_Latn": {
+   "n_tokens_joined": 43640,
+   "n_distinct": 4492,
+   "exp_entropy": 1014.3540895407947
+  },
+  "nno_Latn": {
+   "n_tokens_joined": 39371,
+   "n_distinct": 5007,
+   "exp_entropy": 998.3082185973744
+  },
+  "kor_Hang": {
+   "n_tokens_joined": 33090,
+   "n_distinct": 4969,
+   "exp_entropy": 1446.8534061237156
+  },
+  "ukr_Cyrl": {
+   "n_tokens_joined": 46941,
+   "n_distinct": 3982,
+   "exp_entropy": 967.5409071838054
+  },
+  "zho_Hans": {
+   "n_tokens_joined": 25304,
+   "n_distinct": 7775,
+   "exp_entropy": 1889.8578627599675
+  }
+ }
+}

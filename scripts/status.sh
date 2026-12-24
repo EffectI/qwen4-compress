@@ -7,6 +7,14 @@ SESS="$(tmux ls -F '#S' 2>/dev/null | grep -E '^q4' | tr '\n' ' ')"
 echo "[파이프라인]  $([ -n "$SESS" ] && echo "실행 중 (tmux $SESS)" || echo '실행 중 아님')"
 grep -hE '^\[20' "$(ls -t logs/*_pipeline.log 2>/dev/null | head -1)" 2>/dev/null | tail -8
 echo
+# 전문가 사용량 수집 (llama-moe-stats): 도는 동안만 보인다
+if pgrep -f 'bin/llama-moe-stats' >/dev/null; then
+  M_LOG="$(ls -t logs/expert_usage_*.log 2>/dev/null | head -1)"
+  M_TOT=$(grep -oE "입력 [0-9]+개" "$M_LOG" | grep -oE "[0-9]+" | head -1)
+  echo "[전문가 사용량]  $M_LOG"
+  echo "  끝난 입력 $(grep -c 'moe-stats: group .* done' "$M_LOG") / ${M_TOT:-?}   $(grep 'tok/s' "$M_LOG" | tail -1 | sed -E 's/^.*moe-stats: //' | cut -c1-90)"
+  echo
+fi
 echo "[다운로드]"
 if pgrep -f "hf download unsloth" >/dev/null; then
   Q="$(pgrep -af "bin/hf download unsloth" | sed -nE "s/.*--include ([^/ ]+).*/\1/p" | head -1)"   # 받는 중인 양자화본
