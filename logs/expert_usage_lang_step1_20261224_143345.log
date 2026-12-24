@@ -1,0 +1,638 @@
+# 2026-12-24 14:33:45 lang_step1
+# model /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
+# /home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats-ids, 입력 192개 (calib/data/lang_step1), --ms-chunk 2048
+0.00.658.170 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.658.178 W model has unused tensor blk.40.hc_attn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.658.187 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.658.214 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.658.216 W model has unused tensor blk.40.hc_ffn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.658.226 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.658.263 W model has unused tensor blk.40.attn_q.weight (size = 11534336 bytes) -- ignoring
+0.00.658.272 W model has unused tensor blk.40.attn_k.weight (size = 720896 bytes) -- ignoring
+0.00.658.281 W model has unused tensor blk.40.attn_v.weight (size = 720896 bytes) -- ignoring
+0.00.658.294 W model has unused tensor blk.40.attn_output.weight (size = 5767168 bytes) -- ignoring
+0.00.658.303 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.658.305 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.658.307 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.00.658.316 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.00.658.326 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.00.658.328 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.00.658.331 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.00.658.341 W model has unused tensor blk.40.ffn_down_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.658.360 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.658.370 W model has unused tensor blk.40.ffn_up_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.658.381 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.00.658.392 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.658.404 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.658.415 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.658.427 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 5767168 bytes) -- ignoring
+0.00.658.438 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.658.442 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.00.658.444 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.00.658.447 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 1441792 bytes) -- ignoring
+0.00.658.457 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 1441792 bytes) -- ignoring
+0.32.468.508 I cmn          init: llama threadpool init, n_threads = 20
+0.32.468.553 I moe-stats: arch=qwen4exp block_count=41 nextn=1 -> n_layer=40 n_expert=256 n_used=8 add_bos=0
+0.32.468.690 I moe-stats: group KW_000 (calib/data/lang_step1/KW_000.jsonl) 1 sequences
+0.33.931.128 I moe-stats: KW_000 1/1 seq, 892 tok, 1.5 s, 610 tok/s
+0.33.943.037 I moe-stats: group KW_000 done: 892 tokens in 1.5 s
+0.33.944.673 I moe-stats: group KW_001 (calib/data/lang_step1/KW_001.jsonl) 1 sequences
+0.34.171.576 I moe-stats: KW_001 1/1 seq, 198 tok, 0.2 s, 873 tok/s
+0.34.179.478 I moe-stats: group KW_001 done: 198 tokens in 0.2 s
+0.34.181.153 I moe-stats: group KW_002 (calib/data/lang_step1/KW_002.jsonl) 1 sequences
+0.35.045.256 I moe-stats: KW_002 1/1 seq, 885 tok, 0.9 s, 1024 tok/s
+0.35.055.902 I moe-stats: group KW_002 done: 885 tokens in 0.9 s
+0.35.057.622 I moe-stats: group KW_003 (calib/data/lang_step1/KW_003.jsonl) 1 sequences
+0.37.787.423 I moe-stats: KW_003 1/1 seq, 2048 tok, 2.7 s, 750 tok/s
+0.37.800.576 I moe-stats: group KW_003 done: 2048 tokens in 2.7 s
+0.37.802.181 I moe-stats: group KW_004 (calib/data/lang_step1/KW_004.jsonl) 1 sequences
+0.38.038.195 I moe-stats: KW_004 1/1 seq, 206 tok, 0.2 s, 873 tok/s
+0.38.045.989 I moe-stats: group KW_004 done: 206 tokens in 0.2 s
+0.38.047.627 I moe-stats: group KW_005 (calib/data/lang_step1/KW_005.jsonl) 1 sequences
+0.38.278.277 I moe-stats: KW_005 1/1 seq, 199 tok, 0.2 s, 863 tok/s
+0.38.286.539 I moe-stats: group KW_005 done: 199 tokens in 0.2 s
+0.38.288.250 I moe-stats: group KW_006 (calib/data/lang_step1/KW_006.jsonl) 1 sequences
+0.40.006.055 I moe-stats: KW_006 1/1 seq, 1778 tok, 1.7 s, 1035 tok/s
+0.40.014.501 I moe-stats: group KW_006 done: 1778 tokens in 1.7 s
+0.40.016.133 I moe-stats: group KW_007 (calib/data/lang_step1/KW_007.jsonl) 1 sequences
+0.40.390.259 I moe-stats: KW_007 1/1 seq, 383 tok, 0.4 s, 1024 tok/s
+0.40.400.995 I moe-stats: group KW_007 done: 383 tokens in 0.4 s
+0.40.402.627 I moe-stats: group KW_008 (calib/data/lang_step1/KW_008.jsonl) 1 sequences
+0.40.709.635 I moe-stats: KW_008 1/1 seq, 300 tok, 0.3 s, 977 tok/s
+0.40.719.074 I moe-stats: group KW_008 done: 300 tokens in 0.3 s
+0.40.720.736 I moe-stats: group KW_009 (calib/data/lang_step1/KW_009.jsonl) 1 sequences
+0.41.341.155 I moe-stats: KW_009 1/1 seq, 616 tok, 0.6 s, 993 tok/s
+0.41.347.256 I moe-stats: group KW_009 done: 616 tokens in 0.6 s
+0.41.348.979 I moe-stats: group KW_010 (calib/data/lang_step1/KW_010.jsonl) 1 sequences
+0.43.274.961 I moe-stats: KW_010 1/1 seq, 2048 tok, 1.9 s, 1063 tok/s
+0.43.288.000 I moe-stats: group KW_010 done: 2048 tokens in 1.9 s
+0.43.289.631 I moe-stats: group KW_011 (calib/data/lang_step1/KW_011.jsonl) 1 sequences
+0.43.656.795 I moe-stats: KW_011 1/1 seq, 373 tok, 0.4 s, 1016 tok/s
+0.43.668.232 I moe-stats: group KW_011 done: 373 tokens in 0.4 s
+0.43.669.887 I moe-stats: group KW_012 (calib/data/lang_step1/KW_012.jsonl) 1 sequences
+0.44.252.569 I moe-stats: KW_012 1/1 seq, 564 tok, 0.6 s, 968 tok/s
+0.44.258.055 I moe-stats: group KW_012 done: 564 tokens in 0.6 s
+0.44.259.700 I moe-stats: group KW_013 (calib/data/lang_step1/KW_013.jsonl) 1 sequences
+0.45.073.065 I moe-stats: KW_013 1/1 seq, 840 tok, 0.8 s, 1033 tok/s
+0.45.083.386 I moe-stats: group KW_013 done: 840 tokens in 0.8 s
+0.45.085.114 I moe-stats: group KW_014 (calib/data/lang_step1/KW_014.jsonl) 1 sequences
+0.45.374.526 I moe-stats: KW_014 1/1 seq, 281 tok, 0.3 s, 971 tok/s
+0.45.384.347 I moe-stats: group KW_014 done: 281 tokens in 0.3 s
+0.45.385.981 I moe-stats: group KW_015 (calib/data/lang_step1/KW_015.jsonl) 1 sequences
+0.45.641.127 I moe-stats: KW_015 1/1 seq, 232 tok, 0.3 s, 909 tok/s
+0.45.649.497 I moe-stats: group KW_015 done: 232 tokens in 0.3 s
+0.45.651.163 I moe-stats: group KW_016 (calib/data/lang_step1/KW_016.jsonl) 1 sequences
+0.46.011.716 I moe-stats: KW_016 1/1 seq, 378 tok, 0.4 s, 1048 tok/s
+0.46.022.421 I moe-stats: group KW_016 done: 378 tokens in 0.4 s
+0.46.024.151 I moe-stats: group KW_017 (calib/data/lang_step1/KW_017.jsonl) 1 sequences
+0.48.481.618 I moe-stats: KW_017 1/1 seq, 2048 tok, 2.5 s, 833 tok/s
+0.48.494.643 I moe-stats: group KW_017 done: 2048 tokens in 2.5 s
+0.48.496.274 I moe-stats: group KW_018 (calib/data/lang_step1/KW_018.jsonl) 1 sequences
+0.48.738.056 I moe-stats: KW_018 1/1 seq, 216 tok, 0.2 s, 893 tok/s
+0.48.746.044 I moe-stats: group KW_018 done: 216 tokens in 0.2 s
+0.48.747.682 I moe-stats: group KW_019 (calib/data/lang_step1/KW_019.jsonl) 1 sequences
+0.49.022.703 I moe-stats: KW_019 1/1 seq, 254 tok, 0.3 s, 924 tok/s
+0.49.032.829 I moe-stats: group KW_019 done: 254 tokens in 0.3 s
+0.49.034.458 I moe-stats: group KW_020 (calib/data/lang_step1/KW_020.jsonl) 1 sequences
+0.49.306.411 I moe-stats: KW_020 1/1 seq, 255 tok, 0.3 s, 938 tok/s
+0.49.315.074 I moe-stats: group KW_020 done: 255 tokens in 0.3 s
+0.49.316.813 I moe-stats: group KW_021 (calib/data/lang_step1/KW_021.jsonl) 1 sequences
+0.51.247.094 I moe-stats: KW_021 1/1 seq, 2048 tok, 1.9 s, 1061 tok/s
+0.51.260.299 I moe-stats: group KW_021 done: 2048 tokens in 1.9 s
+0.51.262.017 I moe-stats: group KW_022 (calib/data/lang_step1/KW_022.jsonl) 1 sequences
+0.53.224.716 I moe-stats: KW_022 1/1 seq, 2048 tok, 2.0 s, 1043 tok/s
+0.53.238.302 I moe-stats: group KW_022 done: 2048 tokens in 2.0 s
+0.53.239.985 I moe-stats: group KW_023 (calib/data/lang_step1/KW_023.jsonl) 1 sequences
+0.54.526.416 I moe-stats: KW_023 1/1 seq, 1340 tok, 1.3 s, 1042 tok/s
+0.54.536.047 I moe-stats: group KW_023 done: 1340 tokens in 1.3 s
+0.54.537.784 I moe-stats: group KW_024 (calib/data/lang_step1/KW_024.jsonl) 1 sequences
+0.55.391.739 I moe-stats: KW_024 1/1 seq, 854 tok, 0.9 s, 1000 tok/s
+0.55.401.860 I moe-stats: group KW_024 done: 854 tokens in 0.9 s
+0.55.403.486 I moe-stats: group KW_025 (calib/data/lang_step1/KW_025.jsonl) 1 sequences
+0.55.676.585 I moe-stats: KW_025 1/1 seq, 273 tok, 0.3 s, 1000 tok/s
+0.55.686.418 I moe-stats: group KW_025 done: 273 tokens in 0.3 s
+0.55.688.136 I moe-stats: group KW_026 (calib/data/lang_step1/KW_026.jsonl) 1 sequences
+0.56.462.363 I moe-stats: KW_026 1/1 seq, 794 tok, 0.8 s, 1026 tok/s
+0.56.471.481 I moe-stats: group KW_026 done: 794 tokens in 0.8 s
+0.56.473.111 I moe-stats: group KW_027 (calib/data/lang_step1/KW_027.jsonl) 1 sequences
+0.56.863.015 I moe-stats: KW_027 1/1 seq, 401 tok, 0.4 s, 1028 tok/s
+0.56.874.806 I moe-stats: group KW_027 done: 401 tokens in 0.4 s
+0.56.876.423 I moe-stats: group KW_028 (calib/data/lang_step1/KW_028.jsonl) 1 sequences
+0.57.073.039 I moe-stats: KW_028 1/1 seq, 156 tok, 0.2 s, 793 tok/s
+0.57.080.163 I moe-stats: group KW_028 done: 156 tokens in 0.2 s
+0.57.081.867 I moe-stats: group KW_029 (calib/data/lang_step1/KW_029.jsonl) 1 sequences
+0.58.253.483 I moe-stats: KW_029 1/1 seq, 1210 tok, 1.2 s, 1033 tok/s
+0.58.261.045 I moe-stats: group KW_029 done: 1210 tokens in 1.2 s
+0.58.262.667 I moe-stats: group KW_030 (calib/data/lang_step1/KW_030.jsonl) 1 sequences
+0.58.482.204 I moe-stats: KW_030 1/1 seq, 195 tok, 0.2 s, 888 tok/s
+0.58.489.914 I moe-stats: group KW_030 done: 195 tokens in 0.2 s
+0.58.491.675 I moe-stats: group KW_031 (calib/data/lang_step1/KW_031.jsonl) 1 sequences
+1.00.411.874 I moe-stats: KW_031 1/1 seq, 2048 tok, 1.9 s, 1067 tok/s
+1.00.425.876 I moe-stats: group KW_031 done: 2048 tokens in 1.9 s
+1.00.427.496 I moe-stats: group KW_032 (calib/data/lang_step1/KW_032.jsonl) 1 sequences
+1.00.741.393 I moe-stats: KW_032 1/1 seq, 309 tok, 0.3 s, 984 tok/s
+1.00.750.946 I moe-stats: group KW_032 done: 309 tokens in 0.3 s
+1.00.752.610 I moe-stats: group KW_033 (calib/data/lang_step1/KW_033.jsonl) 1 sequences
+1.01.162.438 I moe-stats: KW_033 1/1 seq, 419 tok, 0.4 s, 1022 tok/s
+1.01.173.883 I moe-stats: group KW_033 done: 419 tokens in 0.4 s
+1.01.175.512 I moe-stats: group KW_034 (calib/data/lang_step1/KW_034.jsonl) 1 sequences
+1.01.416.846 I moe-stats: KW_034 1/1 seq, 210 tok, 0.2 s, 870 tok/s
+1.01.425.643 I moe-stats: group KW_034 done: 210 tokens in 0.2 s
+1.01.427.316 I moe-stats: group KW_035 (calib/data/lang_step1/KW_035.jsonl) 1 sequences
+1.02.284.266 I moe-stats: KW_035 1/1 seq, 861 tok, 0.9 s, 1005 tok/s
+1.02.294.539 I moe-stats: group KW_035 done: 861 tokens in 0.9 s
+1.02.296.221 I moe-stats: group KW_036 (calib/data/lang_step1/KW_036.jsonl) 1 sequences
+1.03.475.090 I moe-stats: KW_036 1/1 seq, 1231 tok, 1.2 s, 1044 tok/s
+1.03.482.986 I moe-stats: group KW_036 done: 1231 tokens in 1.2 s
+1.03.484.618 I moe-stats: group KW_037 (calib/data/lang_step1/KW_037.jsonl) 1 sequences
+1.03.761.186 I moe-stats: KW_037 1/1 seq, 272 tok, 0.3 s, 984 tok/s
+1.03.770.123 I moe-stats: group KW_037 done: 272 tokens in 0.3 s
+1.03.771.737 I moe-stats: group KW_038 (calib/data/lang_step1/KW_038.jsonl) 1 sequences
+1.04.176.270 I moe-stats: KW_038 1/1 seq, 423 tok, 0.4 s, 1046 tok/s
+1.04.189.662 I moe-stats: group KW_038 done: 423 tokens in 0.4 s
+1.04.191.266 I moe-stats: group KW_039 (calib/data/lang_step1/KW_039.jsonl) 1 sequences
+1.04.432.170 I moe-stats: KW_039 1/1 seq, 221 tok, 0.2 s, 917 tok/s
+1.04.440.155 I moe-stats: group KW_039 done: 221 tokens in 0.2 s
+1.04.441.763 I moe-stats: group KW_040 (calib/data/lang_step1/KW_040.jsonl) 1 sequences
+1.04.652.462 I moe-stats: KW_040 1/1 seq, 181 tok, 0.2 s, 859 tok/s
+1.04.659.842 I moe-stats: group KW_040 done: 181 tokens in 0.2 s
+1.04.661.461 I moe-stats: group KW_041 (calib/data/lang_step1/KW_041.jsonl) 1 sequences
+1.04.896.293 I moe-stats: KW_041 1/1 seq, 201 tok, 0.2 s, 856 tok/s
+1.04.904.010 I moe-stats: group KW_041 done: 201 tokens in 0.2 s
+1.04.905.638 I moe-stats: group KW_042 (calib/data/lang_step1/KW_042.jsonl) 1 sequences
+1.05.151.738 I moe-stats: KW_042 1/1 seq, 219 tok, 0.2 s, 890 tok/s
+1.05.159.674 I moe-stats: group KW_042 done: 219 tokens in 0.2 s
+1.05.161.395 I moe-stats: group KW_043 (calib/data/lang_step1/KW_043.jsonl) 1 sequences
+1.07.088.557 I moe-stats: KW_043 1/1 seq, 2048 tok, 1.9 s, 1063 tok/s
+1.07.101.539 I moe-stats: group KW_043 done: 2048 tokens in 1.9 s
+1.07.103.243 I moe-stats: group KW_044 (calib/data/lang_step1/KW_044.jsonl) 1 sequences
+1.09.024.881 I moe-stats: KW_044 1/1 seq, 2048 tok, 1.9 s, 1066 tok/s
+1.09.037.860 I moe-stats: group KW_044 done: 2048 tokens in 1.9 s
+1.09.039.474 I moe-stats: group KW_045 (calib/data/lang_step1/KW_045.jsonl) 1 sequences
+1.09.310.970 I moe-stats: KW_045 1/1 seq, 252 tok, 0.3 s, 928 tok/s
+1.09.319.466 I moe-stats: group KW_045 done: 252 tokens in 0.3 s
+1.09.321.130 I moe-stats: group KW_046 (calib/data/lang_step1/KW_046.jsonl) 1 sequences
+1.10.556.486 I moe-stats: KW_046 1/1 seq, 1260 tok, 1.2 s, 1020 tok/s
+1.10.564.843 I moe-stats: group KW_046 done: 1260 tokens in 1.2 s
+1.10.566.553 I moe-stats: group KW_047 (calib/data/lang_step1/KW_047.jsonl) 1 sequences
+1.12.499.150 I moe-stats: KW_047 1/1 seq, 2048 tok, 1.9 s, 1060 tok/s
+1.12.515.401 I moe-stats: group KW_047 done: 2048 tokens in 1.9 s
+1.12.516.999 I moe-stats: group KW_048 (calib/data/lang_step1/KW_048.jsonl) 1 sequences
+1.12.733.655 I moe-stats: KW_048 1/1 seq, 181 tok, 0.2 s, 835 tok/s
+1.12.741.043 I moe-stats: group KW_048 done: 181 tokens in 0.2 s
+1.12.742.697 I moe-stats: group KW_049 (calib/data/lang_step1/KW_049.jsonl) 1 sequences
+1.13.127.543 I moe-stats: KW_049 1/1 seq, 389 tok, 0.4 s, 1011 tok/s
+1.13.139.134 I moe-stats: group KW_049 done: 389 tokens in 0.4 s
+1.13.140.879 I moe-stats: group KW_050 (calib/data/lang_step1/KW_050.jsonl) 1 sequences
+1.15.065.492 I moe-stats: KW_050 1/1 seq, 2048 tok, 1.9 s, 1064 tok/s
+1.15.078.624 I moe-stats: group KW_050 done: 2048 tokens in 1.9 s
+1.15.080.252 I moe-stats: group KW_051 (calib/data/lang_step1/KW_051.jsonl) 1 sequences
+1.15.386.212 I moe-stats: KW_051 1/1 seq, 302 tok, 0.3 s, 987 tok/s
+1.15.395.683 I moe-stats: group KW_051 done: 302 tokens in 0.3 s
+1.15.397.316 I moe-stats: group KW_052 (calib/data/lang_step1/KW_052.jsonl) 1 sequences
+1.15.563.654 I moe-stats: KW_052 1/1 seq, 126 tok, 0.2 s, 758 tok/s
+1.15.570.124 I moe-stats: group KW_052 done: 126 tokens in 0.2 s
+1.15.571.789 I moe-stats: group KW_053 (calib/data/lang_step1/KW_053.jsonl) 1 sequences
+1.16.034.251 I moe-stats: KW_053 1/1 seq, 483 tok, 0.5 s, 1044 tok/s
+1.16.047.585 I moe-stats: group KW_053 done: 483 tokens in 0.5 s
+1.16.049.216 I moe-stats: group KW_054 (calib/data/lang_step1/KW_054.jsonl) 1 sequences
+1.16.303.266 I moe-stats: KW_054 1/1 seq, 229 tok, 0.3 s, 901 tok/s
+1.16.311.583 I moe-stats: group KW_054 done: 229 tokens in 0.3 s
+1.16.313.246 I moe-stats: group KW_055 (calib/data/lang_step1/KW_055.jsonl) 1 sequences
+1.16.972.333 I moe-stats: KW_055 1/1 seq, 646 tok, 0.7 s, 980 tok/s
+1.16.978.984 I moe-stats: group KW_055 done: 646 tokens in 0.7 s
+1.16.980.625 I moe-stats: group KW_056 (calib/data/lang_step1/KW_056.jsonl) 1 sequences
+1.17.302.061 I moe-stats: KW_056 1/1 seq, 329 tok, 0.3 s, 1024 tok/s
+1.17.312.043 I moe-stats: group KW_056 done: 329 tokens in 0.3 s
+1.17.313.687 I moe-stats: group KW_057 (calib/data/lang_step1/KW_057.jsonl) 1 sequences
+1.17.637.377 I moe-stats: KW_057 1/1 seq, 313 tok, 0.3 s, 967 tok/s
+1.17.647.904 I moe-stats: group KW_057 done: 313 tokens in 0.3 s
+1.17.649.558 I moe-stats: group KW_058 (calib/data/lang_step1/KW_058.jsonl) 1 sequences
+1.18.216.128 I moe-stats: KW_058 1/1 seq, 542 tok, 0.6 s, 957 tok/s
+1.18.221.201 I moe-stats: group KW_058 done: 542 tokens in 0.6 s
+1.18.222.904 I moe-stats: group KW_059 (calib/data/lang_step1/KW_059.jsonl) 1 sequences
+1.20.151.566 I moe-stats: KW_059 1/1 seq, 2048 tok, 1.9 s, 1062 tok/s
+1.20.165.306 I moe-stats: group KW_059 done: 2048 tokens in 1.9 s
+1.20.166.930 I moe-stats: group KW_060 (calib/data/lang_step1/KW_060.jsonl) 1 sequences
+1.21.408.459 I moe-stats: KW_060 1/1 seq, 1261 tok, 1.2 s, 1016 tok/s
+1.21.416.789 I moe-stats: group KW_060 done: 1261 tokens in 1.2 s
+1.21.418.428 I moe-stats: group KW_061 (calib/data/lang_step1/KW_061.jsonl) 1 sequences
+1.21.690.251 I moe-stats: KW_061 1/1 seq, 258 tok, 0.3 s, 949 tok/s
+1.21.698.997 I moe-stats: group KW_061 done: 258 tokens in 0.3 s
+1.21.700.643 I moe-stats: group KW_062 (calib/data/lang_step1/KW_062.jsonl) 1 sequences
+1.21.974.712 I moe-stats: KW_062 1/1 seq, 247 tok, 0.3 s, 901 tok/s
+1.21.983.355 I moe-stats: group KW_062 done: 247 tokens in 0.3 s
+1.21.985.052 I moe-stats: group KW_063 (calib/data/lang_step1/KW_063.jsonl) 1 sequences
+1.22.911.493 I moe-stats: KW_063 1/1 seq, 955 tok, 0.9 s, 1031 tok/s
+1.22.923.326 I moe-stats: group KW_063 done: 955 tokens in 0.9 s
+1.22.924.973 I moe-stats: group KN_000 (calib/data/lang_step1/KN_000.jsonl) 1 sequences
+1.23.771.944 I moe-stats: KN_000 1/1 seq, 892 tok, 0.8 s, 1053 tok/s
+1.23.783.051 I moe-stats: group KN_000 done: 892 tokens in 0.9 s
+1.23.784.681 I moe-stats: group KN_001 (calib/data/lang_step1/KN_001.jsonl) 1 sequences
+1.24.017.316 I moe-stats: KN_001 1/1 seq, 198 tok, 0.2 s, 851 tok/s
+1.24.025.049 I moe-stats: group KN_001 done: 198 tokens in 0.2 s
+1.24.026.852 I moe-stats: group KN_002 (calib/data/lang_step1/KN_002.jsonl) 1 sequences
+1.24.873.083 I moe-stats: KN_002 1/1 seq, 885 tok, 0.8 s, 1046 tok/s
+1.24.883.691 I moe-stats: group KN_002 done: 885 tokens in 0.9 s
+1.24.885.416 I moe-stats: group KN_003 (calib/data/lang_step1/KN_003.jsonl) 1 sequences
+1.26.812.780 I moe-stats: KN_003 1/1 seq, 2048 tok, 1.9 s, 1063 tok/s
+1.26.826.637 I moe-stats: group KN_003 done: 2048 tokens in 1.9 s
+1.26.828.229 I moe-stats: group KN_004 (calib/data/lang_step1/KN_004.jsonl) 1 sequences
+1.27.064.820 I moe-stats: KN_004 1/1 seq, 206 tok, 0.2 s, 871 tok/s
+1.27.072.602 I moe-stats: group KN_004 done: 206 tokens in 0.2 s
+1.27.074.223 I moe-stats: group KN_005 (calib/data/lang_step1/KN_005.jsonl) 1 sequences
+1.27.300.652 I moe-stats: KN_005 1/1 seq, 199 tok, 0.2 s, 879 tok/s
+1.27.308.422 I moe-stats: group KN_005 done: 199 tokens in 0.2 s
+1.27.310.154 I moe-stats: group KN_006 (calib/data/lang_step1/KN_006.jsonl) 1 sequences
+1.29.041.604 I moe-stats: KN_006 1/1 seq, 1778 tok, 1.7 s, 1027 tok/s
+1.29.050.121 I moe-stats: group KN_006 done: 1778 tokens in 1.7 s
+1.29.051.757 I moe-stats: group KN_007 (calib/data/lang_step1/KN_007.jsonl) 1 sequences
+1.29.428.389 I moe-stats: KN_007 1/1 seq, 383 tok, 0.4 s, 1017 tok/s
+1.29.439.241 I moe-stats: group KN_007 done: 383 tokens in 0.4 s
+1.29.440.883 I moe-stats: group KN_008 (calib/data/lang_step1/KN_008.jsonl) 1 sequences
+1.29.741.317 I moe-stats: KN_008 1/1 seq, 300 tok, 0.3 s, 999 tok/s
+1.29.750.850 I moe-stats: group KN_008 done: 300 tokens in 0.3 s
+1.29.752.530 I moe-stats: group KN_009 (calib/data/lang_step1/KN_009.jsonl) 1 sequences
+1.30.395.672 I moe-stats: KN_009 1/1 seq, 616 tok, 0.6 s, 958 tok/s
+1.30.401.800 I moe-stats: group KN_009 done: 616 tokens in 0.6 s
+1.30.403.527 I moe-stats: group KN_010 (calib/data/lang_step1/KN_010.jsonl) 1 sequences
+1.32.351.473 I moe-stats: KN_010 1/1 seq, 2048 tok, 1.9 s, 1051 tok/s
+1.32.364.459 I moe-stats: group KN_010 done: 2048 tokens in 2.0 s
+1.32.366.076 I moe-stats: group KN_011 (calib/data/lang_step1/KN_011.jsonl) 1 sequences
+1.32.725.100 I moe-stats: KN_011 1/1 seq, 373 tok, 0.4 s, 1039 tok/s
+1.32.735.722 I moe-stats: group KN_011 done: 373 tokens in 0.4 s
+1.32.737.392 I moe-stats: group KN_012 (calib/data/lang_step1/KN_012.jsonl) 1 sequences
+1.33.328.111 I moe-stats: KN_012 1/1 seq, 564 tok, 0.6 s, 955 tok/s
+1.33.333.291 I moe-stats: group KN_012 done: 564 tokens in 0.6 s
+1.33.334.963 I moe-stats: group KN_013 (calib/data/lang_step1/KN_013.jsonl) 1 sequences
+1.34.162.432 I moe-stats: KN_013 1/1 seq, 840 tok, 0.8 s, 1015 tok/s
+1.34.172.241 I moe-stats: group KN_013 done: 840 tokens in 0.8 s
+1.34.173.857 I moe-stats: group KN_014 (calib/data/lang_step1/KN_014.jsonl) 1 sequences
+1.34.461.135 I moe-stats: KN_014 1/1 seq, 281 tok, 0.3 s, 978 tok/s
+1.34.470.155 I moe-stats: group KN_014 done: 281 tokens in 0.3 s
+1.34.471.779 I moe-stats: group KN_015 (calib/data/lang_step1/KN_015.jsonl) 1 sequences
+1.34.723.676 I moe-stats: KN_015 1/1 seq, 232 tok, 0.3 s, 921 tok/s
+1.34.731.909 I moe-stats: group KN_015 done: 232 tokens in 0.3 s
+1.34.733.542 I moe-stats: group KN_016 (calib/data/lang_step1/KN_016.jsonl) 1 sequences
+1.35.096.412 I moe-stats: KN_016 1/1 seq, 378 tok, 0.4 s, 1042 tok/s
+1.35.107.109 I moe-stats: group KN_016 done: 378 tokens in 0.4 s
+1.35.108.825 I moe-stats: group KN_017 (calib/data/lang_step1/KN_017.jsonl) 1 sequences
+1.37.053.472 I moe-stats: KN_017 1/1 seq, 2048 tok, 1.9 s, 1053 tok/s
+1.37.067.289 I moe-stats: group KN_017 done: 2048 tokens in 2.0 s
+1.37.068.883 I moe-stats: group KN_018 (calib/data/lang_step1/KN_018.jsonl) 1 sequences
+1.37.305.578 I moe-stats: KN_018 1/1 seq, 216 tok, 0.2 s, 913 tok/s
+1.37.313.552 I moe-stats: group KN_018 done: 216 tokens in 0.2 s
+1.37.315.206 I moe-stats: group KN_019 (calib/data/lang_step1/KN_019.jsonl) 1 sequences
+1.37.594.369 I moe-stats: KN_019 1/1 seq, 254 tok, 0.3 s, 910 tok/s
+1.37.603.318 I moe-stats: group KN_019 done: 254 tokens in 0.3 s
+1.37.604.969 I moe-stats: group KN_020 (calib/data/lang_step1/KN_020.jsonl) 1 sequences
+1.37.877.372 I moe-stats: KN_020 1/1 seq, 255 tok, 0.3 s, 936 tok/s
+1.37.886.077 I moe-stats: group KN_020 done: 255 tokens in 0.3 s
+1.37.887.834 I moe-stats: group KN_021 (calib/data/lang_step1/KN_021.jsonl) 1 sequences
+1.39.863.244 I moe-stats: KN_021 1/1 seq, 2048 tok, 2.0 s, 1037 tok/s
+1.39.876.229 I moe-stats: group KN_021 done: 2048 tokens in 2.0 s
+1.39.877.954 I moe-stats: group KN_022 (calib/data/lang_step1/KN_022.jsonl) 1 sequences
+1.41.800.450 I moe-stats: KN_022 1/1 seq, 2048 tok, 1.9 s, 1065 tok/s
+1.41.814.103 I moe-stats: group KN_022 done: 2048 tokens in 1.9 s
+1.41.815.788 I moe-stats: group KN_023 (calib/data/lang_step1/KN_023.jsonl) 1 sequences
+1.43.116.500 I moe-stats: KN_023 1/1 seq, 1340 tok, 1.3 s, 1030 tok/s
+1.43.126.133 I moe-stats: group KN_023 done: 1340 tokens in 1.3 s
+1.43.127.798 I moe-stats: group KN_024 (calib/data/lang_step1/KN_024.jsonl) 1 sequences
+1.43.959.733 I moe-stats: KN_024 1/1 seq, 854 tok, 0.8 s, 1027 tok/s
+1.43.970.165 I moe-stats: group KN_024 done: 854 tokens in 0.8 s
+1.43.971.800 I moe-stats: group KN_025 (calib/data/lang_step1/KN_025.jsonl) 1 sequences
+1.44.259.809 I moe-stats: KN_025 1/1 seq, 273 tok, 0.3 s, 948 tok/s
+1.44.269.172 I moe-stats: group KN_025 done: 273 tokens in 0.3 s
+1.44.270.853 I moe-stats: group KN_026 (calib/data/lang_step1/KN_026.jsonl) 1 sequences
+1.45.041.788 I moe-stats: KN_026 1/1 seq, 794 tok, 0.8 s, 1030 tok/s
+1.45.050.923 I moe-stats: group KN_026 done: 794 tokens in 0.8 s
+1.45.052.558 I moe-stats: group KN_027 (calib/data/lang_step1/KN_027.jsonl) 1 sequences
+1.45.445.373 I moe-stats: KN_027 1/1 seq, 401 tok, 0.4 s, 1021 tok/s
+1.45.456.476 I moe-stats: group KN_027 done: 401 tokens in 0.4 s
+1.45.458.109 I moe-stats: group KN_028 (calib/data/lang_step1/KN_028.jsonl) 1 sequences
+1.45.645.395 I moe-stats: KN_028 1/1 seq, 156 tok, 0.2 s, 833 tok/s
+1.45.652.554 I moe-stats: group KN_028 done: 156 tokens in 0.2 s
+1.45.654.258 I moe-stats: group KN_029 (calib/data/lang_step1/KN_029.jsonl) 1 sequences
+1.46.859.613 I moe-stats: KN_029 1/1 seq, 1210 tok, 1.2 s, 1004 tok/s
+1.46.867.149 I moe-stats: group KN_029 done: 1210 tokens in 1.2 s
+1.46.868.771 I moe-stats: group KN_030 (calib/data/lang_step1/KN_030.jsonl) 1 sequences
+1.47.093.741 I moe-stats: KN_030 1/1 seq, 195 tok, 0.2 s, 867 tok/s
+1.47.101.452 I moe-stats: group KN_030 done: 195 tokens in 0.2 s
+1.47.103.203 I moe-stats: group KN_031 (calib/data/lang_step1/KN_031.jsonl) 1 sequences
+1.49.033.116 I moe-stats: KN_031 1/1 seq, 2048 tok, 1.9 s, 1061 tok/s
+1.49.047.033 I moe-stats: group KN_031 done: 2048 tokens in 1.9 s
+1.49.048.667 I moe-stats: group KN_032 (calib/data/lang_step1/KN_032.jsonl) 1 sequences
+1.49.355.721 I moe-stats: KN_032 1/1 seq, 309 tok, 0.3 s, 1006 tok/s
+1.49.365.351 I moe-stats: group KN_032 done: 309 tokens in 0.3 s
+1.49.367.010 I moe-stats: group KN_033 (calib/data/lang_step1/KN_033.jsonl) 1 sequences
+1.49.765.682 I moe-stats: KN_033 1/1 seq, 419 tok, 0.4 s, 1051 tok/s
+1.49.777.163 I moe-stats: group KN_033 done: 419 tokens in 0.4 s
+1.49.778.814 I moe-stats: group KN_034 (calib/data/lang_step1/KN_034.jsonl) 1 sequences
+1.50.017.662 I moe-stats: KN_034 1/1 seq, 210 tok, 0.2 s, 879 tok/s
+1.50.026.756 I moe-stats: group KN_034 done: 210 tokens in 0.2 s
+1.50.028.442 I moe-stats: group KN_035 (calib/data/lang_step1/KN_035.jsonl) 1 sequences
+1.50.854.839 I moe-stats: KN_035 1/1 seq, 861 tok, 0.8 s, 1042 tok/s
+1.50.865.829 I moe-stats: group KN_035 done: 861 tokens in 0.8 s
+1.50.867.486 I moe-stats: group KN_036 (calib/data/lang_step1/KN_036.jsonl) 1 sequences
+1.52.047.841 I moe-stats: KN_036 1/1 seq, 1231 tok, 1.2 s, 1043 tok/s
+1.52.055.630 I moe-stats: group KN_036 done: 1231 tokens in 1.2 s
+1.52.057.239 I moe-stats: group KN_037 (calib/data/lang_step1/KN_037.jsonl) 1 sequences
+1.52.343.736 I moe-stats: KN_037 1/1 seq, 272 tok, 0.3 s, 949 tok/s
+1.52.352.591 I moe-stats: group KN_037 done: 272 tokens in 0.3 s
+1.52.354.216 I moe-stats: group KN_038 (calib/data/lang_step1/KN_038.jsonl) 1 sequences
+1.52.762.001 I moe-stats: KN_038 1/1 seq, 423 tok, 0.4 s, 1037 tok/s
+1.52.773.401 I moe-stats: group KN_038 done: 423 tokens in 0.4 s
+1.52.775.025 I moe-stats: group KN_039 (calib/data/lang_step1/KN_039.jsonl) 1 sequences
+1.53.019.466 I moe-stats: KN_039 1/1 seq, 221 tok, 0.2 s, 904 tok/s
+1.53.027.408 I moe-stats: group KN_039 done: 221 tokens in 0.2 s
+1.53.029.036 I moe-stats: group KN_040 (calib/data/lang_step1/KN_040.jsonl) 1 sequences
+1.53.240.954 I moe-stats: KN_040 1/1 seq, 181 tok, 0.2 s, 854 tok/s
+1.53.248.380 I moe-stats: group KN_040 done: 181 tokens in 0.2 s
+1.53.250.017 I moe-stats: group KN_041 (calib/data/lang_step1/KN_041.jsonl) 1 sequences
+1.53.479.402 I moe-stats: KN_041 1/1 seq, 201 tok, 0.2 s, 876 tok/s
+1.53.487.065 I moe-stats: group KN_041 done: 201 tokens in 0.2 s
+1.53.488.677 I moe-stats: group KN_042 (calib/data/lang_step1/KN_042.jsonl) 1 sequences
+1.53.727.701 I moe-stats: KN_042 1/1 seq, 219 tok, 0.2 s, 916 tok/s
+1.53.735.636 I moe-stats: group KN_042 done: 219 tokens in 0.2 s
+1.53.737.353 I moe-stats: group KN_043 (calib/data/lang_step1/KN_043.jsonl) 1 sequences
+1.55.661.047 I moe-stats: KN_043 1/1 seq, 2048 tok, 1.9 s, 1065 tok/s
+1.55.674.023 I moe-stats: group KN_043 done: 2048 tokens in 1.9 s
+1.55.675.727 I moe-stats: group KN_044 (calib/data/lang_step1/KN_044.jsonl) 1 sequences
+1.57.616.835 I moe-stats: KN_044 1/1 seq, 2048 tok, 1.9 s, 1055 tok/s
+1.57.630.596 I moe-stats: group KN_044 done: 2048 tokens in 2.0 s
+1.57.632.191 I moe-stats: group KN_045 (calib/data/lang_step1/KN_045.jsonl) 1 sequences
+1.57.902.388 I moe-stats: KN_045 1/1 seq, 252 tok, 0.3 s, 933 tok/s
+1.57.910.920 I moe-stats: group KN_045 done: 252 tokens in 0.3 s
+1.57.912.594 I moe-stats: group KN_046 (calib/data/lang_step1/KN_046.jsonl) 1 sequences
+1.59.128.062 I moe-stats: KN_046 1/1 seq, 1260 tok, 1.2 s, 1037 tok/s
+1.59.136.376 I moe-stats: group KN_046 done: 1260 tokens in 1.2 s
+1.59.138.094 I moe-stats: group KN_047 (calib/data/lang_step1/KN_047.jsonl) 1 sequences
+2.01.095.660 I moe-stats: KN_047 1/1 seq, 2048 tok, 2.0 s, 1046 tok/s
+2.01.108.578 I moe-stats: group KN_047 done: 2048 tokens in 2.0 s
+2.01.110.175 I moe-stats: group KN_048 (calib/data/lang_step1/KN_048.jsonl) 1 sequences
+2.01.317.763 I moe-stats: KN_048 1/1 seq, 181 tok, 0.2 s, 872 tok/s
+2.01.325.005 I moe-stats: group KN_048 done: 181 tokens in 0.2 s
+2.01.326.640 I moe-stats: group KN_049 (calib/data/lang_step1/KN_049.jsonl) 1 sequences
+2.01.706.165 I moe-stats: KN_049 1/1 seq, 389 tok, 0.4 s, 1025 tok/s
+2.01.717.000 I moe-stats: group KN_049 done: 389 tokens in 0.4 s
+2.01.718.719 I moe-stats: group KN_050 (calib/data/lang_step1/KN_050.jsonl) 1 sequences
+2.03.643.048 I moe-stats: KN_050 1/1 seq, 2048 tok, 1.9 s, 1064 tok/s
+2.03.655.964 I moe-stats: group KN_050 done: 2048 tokens in 1.9 s
+2.03.657.559 I moe-stats: group KN_051 (calib/data/lang_step1/KN_051.jsonl) 1 sequences
+2.03.959.457 I moe-stats: KN_051 1/1 seq, 302 tok, 0.3 s, 1000 tok/s
+2.03.968.762 I moe-stats: group KN_051 done: 302 tokens in 0.3 s
+2.03.970.371 I moe-stats: group KN_052 (calib/data/lang_step1/KN_052.jsonl) 1 sequences
+2.04.132.391 I moe-stats: KN_052 1/1 seq, 126 tok, 0.2 s, 778 tok/s
+2.04.138.822 I moe-stats: group KN_052 done: 126 tokens in 0.2 s
+2.04.140.465 I moe-stats: group KN_053 (calib/data/lang_step1/KN_053.jsonl) 1 sequences
+2.04.599.961 I moe-stats: KN_053 1/1 seq, 483 tok, 0.5 s, 1051 tok/s
+2.04.613.119 I moe-stats: group KN_053 done: 483 tokens in 0.5 s
+2.04.614.813 I moe-stats: group KN_054 (calib/data/lang_step1/KN_054.jsonl) 1 sequences
+2.04.867.535 I moe-stats: KN_054 1/1 seq, 229 tok, 0.3 s, 906 tok/s
+2.04.875.747 I moe-stats: group KN_054 done: 229 tokens in 0.3 s
+2.04.877.396 I moe-stats: group KN_055 (calib/data/lang_step1/KN_055.jsonl) 1 sequences
+2.05.524.815 I moe-stats: KN_055 1/1 seq, 646 tok, 0.6 s, 998 tok/s
+2.05.531.500 I moe-stats: group KN_055 done: 646 tokens in 0.6 s
+2.05.533.106 I moe-stats: group KN_056 (calib/data/lang_step1/KN_056.jsonl) 1 sequences
+2.05.862.660 I moe-stats: KN_056 1/1 seq, 329 tok, 0.3 s, 998 tok/s
+2.05.872.588 I moe-stats: group KN_056 done: 329 tokens in 0.3 s
+2.05.874.212 I moe-stats: group KN_057 (calib/data/lang_step1/KN_057.jsonl) 1 sequences
+2.06.185.919 I moe-stats: KN_057 1/1 seq, 313 tok, 0.3 s, 1004 tok/s
+2.06.195.568 I moe-stats: group KN_057 done: 313 tokens in 0.3 s
+2.06.197.224 I moe-stats: group KN_058 (calib/data/lang_step1/KN_058.jsonl) 1 sequences
+2.06.766.060 I moe-stats: KN_058 1/1 seq, 542 tok, 0.6 s, 953 tok/s
+2.06.770.903 I moe-stats: group KN_058 done: 542 tokens in 0.6 s
+2.06.772.632 I moe-stats: group KN_059 (calib/data/lang_step1/KN_059.jsonl) 1 sequences
+2.08.740.080 I moe-stats: KN_059 1/1 seq, 2048 tok, 2.0 s, 1041 tok/s
+2.08.753.073 I moe-stats: group KN_059 done: 2048 tokens in 2.0 s
+2.08.754.751 I moe-stats: group KN_060 (calib/data/lang_step1/KN_060.jsonl) 1 sequences
+2.09.991.004 I moe-stats: KN_060 1/1 seq, 1261 tok, 1.2 s, 1020 tok/s
+2.09.999.383 I moe-stats: group KN_060 done: 1261 tokens in 1.2 s
+2.10.001.031 I moe-stats: group KN_061 (calib/data/lang_step1/KN_061.jsonl) 1 sequences
+2.10.269.746 I moe-stats: KN_061 1/1 seq, 258 tok, 0.3 s, 960 tok/s
+2.10.278.542 I moe-stats: group KN_061 done: 258 tokens in 0.3 s
+2.10.280.172 I moe-stats: group KN_062 (calib/data/lang_step1/KN_062.jsonl) 1 sequences
+2.10.547.521 I moe-stats: KN_062 1/1 seq, 247 tok, 0.3 s, 924 tok/s
+2.10.556.184 I moe-stats: group KN_062 done: 247 tokens in 0.3 s
+2.10.557.864 I moe-stats: group KN_063 (calib/data/lang_step1/KN_063.jsonl) 1 sequences
+2.11.469.130 I moe-stats: KN_063 1/1 seq, 955 tok, 0.9 s, 1048 tok/s
+2.11.480.942 I moe-stats: group KN_063 done: 955 tokens in 0.9 s
+2.11.482.578 I moe-stats: group EW_000 (calib/data/lang_step1/EW_000.jsonl) 1 sequences
+2.12.754.261 I moe-stats: EW_000 1/1 seq, 892 tok, 1.3 s, 701 tok/s
+2.12.765.766 I moe-stats: group EW_000 done: 892 tokens in 1.3 s
+2.12.767.387 I moe-stats: group EW_001 (calib/data/lang_step1/EW_001.jsonl) 1 sequences
+2.13.070.933 I moe-stats: EW_001 1/1 seq, 198 tok, 0.3 s, 652 tok/s
+2.13.081.401 I moe-stats: group EW_001 done: 198 tokens in 0.3 s
+2.13.083.044 I moe-stats: group EW_002 (calib/data/lang_step1/EW_002.jsonl) 1 sequences
+2.13.990.068 I moe-stats: EW_002 1/1 seq, 885 tok, 0.9 s, 976 tok/s
+2.14.002.086 I moe-stats: group EW_002 done: 885 tokens in 0.9 s
+2.14.003.784 I moe-stats: group EW_003 (calib/data/lang_step1/EW_003.jsonl) 1 sequences
+2.15.969.103 I moe-stats: EW_003 1/1 seq, 2048 tok, 2.0 s, 1042 tok/s
+2.15.982.153 I moe-stats: group EW_003 done: 2048 tokens in 2.0 s
+2.15.983.774 I moe-stats: group EW_004 (calib/data/lang_step1/EW_004.jsonl) 1 sequences
+2.16.228.224 I moe-stats: EW_004 1/1 seq, 206 tok, 0.2 s, 843 tok/s
+2.16.236.040 I moe-stats: group EW_004 done: 206 tokens in 0.2 s
+2.16.237.669 I moe-stats: group EW_005 (calib/data/lang_step1/EW_005.jsonl) 1 sequences
+2.16.472.210 I moe-stats: EW_005 1/1 seq, 199 tok, 0.2 s, 848 tok/s
+2.16.479.959 I moe-stats: group EW_005 done: 199 tokens in 0.2 s
+2.16.481.663 I moe-stats: group EW_006 (calib/data/lang_step1/EW_006.jsonl) 1 sequences
+2.18.278.712 I moe-stats: EW_006 1/1 seq, 1778 tok, 1.8 s, 989 tok/s
+2.18.287.191 I moe-stats: group EW_006 done: 1778 tokens in 1.8 s
+2.18.288.816 I moe-stats: group EW_007 (calib/data/lang_step1/EW_007.jsonl) 1 sequences
+2.18.673.428 I moe-stats: EW_007 1/1 seq, 383 tok, 0.4 s, 996 tok/s
+2.18.684.978 I moe-stats: group EW_007 done: 383 tokens in 0.4 s
+2.18.686.595 I moe-stats: group EW_008 (calib/data/lang_step1/EW_008.jsonl) 1 sequences
+2.18.996.365 I moe-stats: EW_008 1/1 seq, 300 tok, 0.3 s, 968 tok/s
+2.19.006.709 I moe-stats: group EW_008 done: 300 tokens in 0.3 s
+2.19.008.365 I moe-stats: group EW_009 (calib/data/lang_step1/EW_009.jsonl) 1 sequences
+2.19.677.134 I moe-stats: EW_009 1/1 seq, 616 tok, 0.7 s, 921 tok/s
+2.19.683.282 I moe-stats: group EW_009 done: 616 tokens in 0.7 s
+2.19.685.022 I moe-stats: group EW_010 (calib/data/lang_step1/EW_010.jsonl) 1 sequences
+2.21.705.039 I moe-stats: EW_010 1/1 seq, 2048 tok, 2.0 s, 1014 tok/s
+2.21.718.037 I moe-stats: group EW_010 done: 2048 tokens in 2.0 s
+2.21.719.677 I moe-stats: group EW_011 (calib/data/lang_step1/EW_011.jsonl) 1 sequences
+2.22.098.559 I moe-stats: EW_011 1/1 seq, 373 tok, 0.4 s, 984 tok/s
+2.22.109.179 I moe-stats: group EW_011 done: 373 tokens in 0.4 s
+2.22.110.847 I moe-stats: group EW_012 (calib/data/lang_step1/EW_012.jsonl) 1 sequences
+2.22.724.726 I moe-stats: EW_012 1/1 seq, 564 tok, 0.6 s, 919 tok/s
+2.22.730.344 I moe-stats: group EW_012 done: 564 tokens in 0.6 s
+2.22.732.017 I moe-stats: group EW_013 (calib/data/lang_step1/EW_013.jsonl) 1 sequences
+2.23.592.959 I moe-stats: EW_013 1/1 seq, 840 tok, 0.9 s, 976 tok/s
+2.23.602.836 I moe-stats: group EW_013 done: 840 tokens in 0.9 s
+2.23.604.466 I moe-stats: group EW_014 (calib/data/lang_step1/EW_014.jsonl) 1 sequences
+2.23.905.797 I moe-stats: EW_014 1/1 seq, 281 tok, 0.3 s, 933 tok/s
+2.23.914.979 I moe-stats: group EW_014 done: 281 tokens in 0.3 s
+2.23.916.630 I moe-stats: group EW_015 (calib/data/lang_step1/EW_015.jsonl) 1 sequences
+2.24.181.312 I moe-stats: EW_015 1/1 seq, 232 tok, 0.3 s, 877 tok/s
+2.24.189.648 I moe-stats: group EW_015 done: 232 tokens in 0.3 s
+2.24.191.281 I moe-stats: group EW_016 (calib/data/lang_step1/EW_016.jsonl) 1 sequences
+2.24.573.613 I moe-stats: EW_016 1/1 seq, 378 tok, 0.4 s, 989 tok/s
+2.24.585.016 I moe-stats: group EW_016 done: 378 tokens in 0.4 s
+2.24.586.746 I moe-stats: group EW_017 (calib/data/lang_step1/EW_017.jsonl) 1 sequences
+2.26.587.858 I moe-stats: EW_017 1/1 seq, 2048 tok, 2.0 s, 1023 tok/s
+2.26.601.053 I moe-stats: group EW_017 done: 2048 tokens in 2.0 s
+2.26.602.643 I moe-stats: group EW_018 (calib/data/lang_step1/EW_018.jsonl) 1 sequences
+2.26.855.016 I moe-stats: EW_018 1/1 seq, 216 tok, 0.3 s, 856 tok/s
+2.26.862.994 I moe-stats: group EW_018 done: 216 tokens in 0.3 s
+2.26.864.619 I moe-stats: group EW_019 (calib/data/lang_step1/EW_019.jsonl) 1 sequences
+2.27.147.674 I moe-stats: EW_019 1/1 seq, 254 tok, 0.3 s, 897 tok/s
+2.27.156.412 I moe-stats: group EW_019 done: 254 tokens in 0.3 s
+2.27.158.040 I moe-stats: group EW_020 (calib/data/lang_step1/EW_020.jsonl) 1 sequences
+2.27.436.030 I moe-stats: EW_020 1/1 seq, 255 tok, 0.3 s, 917 tok/s
+2.27.444.710 I moe-stats: group EW_020 done: 255 tokens in 0.3 s
+2.27.446.436 I moe-stats: group EW_021 (calib/data/lang_step1/EW_021.jsonl) 1 sequences
+2.29.481.932 I moe-stats: EW_021 1/1 seq, 2048 tok, 2.0 s, 1006 tok/s
+2.29.494.874 I moe-stats: group EW_021 done: 2048 tokens in 2.0 s
+2.29.496.578 I moe-stats: group EW_022 (calib/data/lang_step1/EW_022.jsonl) 1 sequences
+2.31.654.242 I moe-stats: EW_022 1/1 seq, 2048 tok, 2.2 s, 949 tok/s
+2.31.667.930 I moe-stats: group EW_022 done: 2048 tokens in 2.2 s
+2.31.669.597 I moe-stats: group EW_023 (calib/data/lang_step1/EW_023.jsonl) 1 sequences
+2.32.995.329 I moe-stats: EW_023 1/1 seq, 1340 tok, 1.3 s, 1011 tok/s
+2.33.004.944 I moe-stats: group EW_023 done: 1340 tokens in 1.3 s
+2.33.006.653 I moe-stats: group EW_024 (calib/data/lang_step1/EW_024.jsonl) 1 sequences
+2.33.871.441 I moe-stats: EW_024 1/1 seq, 854 tok, 0.9 s, 988 tok/s
+2.33.881.610 I moe-stats: group EW_024 done: 854 tokens in 0.9 s
+2.33.883.246 I moe-stats: group EW_025 (calib/data/lang_step1/EW_025.jsonl) 1 sequences
+2.34.175.731 I moe-stats: EW_025 1/1 seq, 273 tok, 0.3 s, 933 tok/s
+2.34.185.568 I moe-stats: group EW_025 done: 273 tokens in 0.3 s
+2.34.187.244 I moe-stats: group EW_026 (calib/data/lang_step1/EW_026.jsonl) 1 sequences
+2.34.987.753 I moe-stats: EW_026 1/1 seq, 794 tok, 0.8 s, 992 tok/s
+2.34.996.884 I moe-stats: group EW_026 done: 794 tokens in 0.8 s
+2.34.998.508 I moe-stats: group EW_027 (calib/data/lang_step1/EW_027.jsonl) 1 sequences
+2.35.404.052 I moe-stats: EW_027 1/1 seq, 401 tok, 0.4 s, 989 tok/s
+2.35.415.187 I moe-stats: group EW_027 done: 401 tokens in 0.4 s
+2.35.416.822 I moe-stats: group EW_028 (calib/data/lang_step1/EW_028.jsonl) 1 sequences
+2.35.616.537 I moe-stats: EW_028 1/1 seq, 156 tok, 0.2 s, 781 tok/s
+2.35.623.528 I moe-stats: group EW_028 done: 156 tokens in 0.2 s
+2.35.625.225 I moe-stats: group EW_029 (calib/data/lang_step1/EW_029.jsonl) 1 sequences
+2.36.852.216 I moe-stats: EW_029 1/1 seq, 1210 tok, 1.2 s, 986 tok/s
+2.36.859.686 I moe-stats: group EW_029 done: 1210 tokens in 1.2 s
+2.36.861.287 I moe-stats: group EW_030 (calib/data/lang_step1/EW_030.jsonl) 1 sequences
+2.37.098.638 I moe-stats: EW_030 1/1 seq, 195 tok, 0.2 s, 822 tok/s
+2.37.106.293 I moe-stats: group EW_030 done: 195 tokens in 0.2 s
+2.37.108.028 I moe-stats: group EW_031 (calib/data/lang_step1/EW_031.jsonl) 1 sequences
+2.39.103.227 I moe-stats: EW_031 1/1 seq, 2048 tok, 2.0 s, 1026 tok/s
+2.39.116.190 I moe-stats: group EW_031 done: 2048 tokens in 2.0 s
+2.39.117.814 I moe-stats: group EW_032 (calib/data/lang_step1/EW_032.jsonl) 1 sequences
+2.39.441.403 I moe-stats: EW_032 1/1 seq, 309 tok, 0.3 s, 955 tok/s
+2.39.450.928 I moe-stats: group EW_032 done: 309 tokens in 0.3 s
+2.39.452.567 I moe-stats: group EW_033 (calib/data/lang_step1/EW_033.jsonl) 1 sequences
+2.39.866.306 I moe-stats: EW_033 1/1 seq, 419 tok, 0.4 s, 1013 tok/s
+2.39.877.717 I moe-stats: group EW_033 done: 419 tokens in 0.4 s
+2.39.879.333 I moe-stats: group EW_034 (calib/data/lang_step1/EW_034.jsonl) 1 sequences
+2.40.127.668 I moe-stats: EW_034 1/1 seq, 210 tok, 0.2 s, 846 tok/s
+2.40.135.646 I moe-stats: group EW_034 done: 210 tokens in 0.3 s
+2.40.137.319 I moe-stats: group EW_035 (calib/data/lang_step1/EW_035.jsonl) 1 sequences
+2.41.021.517 I moe-stats: EW_035 1/1 seq, 861 tok, 0.9 s, 974 tok/s
+2.41.032.549 I moe-stats: group EW_035 done: 861 tokens in 0.9 s
+2.41.034.221 I moe-stats: group EW_036 (calib/data/lang_step1/EW_036.jsonl) 1 sequences
+2.42.294.497 I moe-stats: EW_036 1/1 seq, 1231 tok, 1.3 s, 977 tok/s
+2.42.302.525 I moe-stats: group EW_036 done: 1231 tokens in 1.3 s
+2.42.304.154 I moe-stats: group EW_037 (calib/data/lang_step1/EW_037.jsonl) 1 sequences
+2.42.598.373 I moe-stats: EW_037 1/1 seq, 272 tok, 0.3 s, 925 tok/s
+2.42.607.395 I moe-stats: group EW_037 done: 272 tokens in 0.3 s
+2.42.609.074 I moe-stats: group EW_038 (calib/data/lang_step1/EW_038.jsonl) 1 sequences
+2.43.028.940 I moe-stats: EW_038 1/1 seq, 423 tok, 0.4 s, 1007 tok/s
+2.43.040.461 I moe-stats: group EW_038 done: 423 tokens in 0.4 s
+2.43.042.102 I moe-stats: group EW_039 (calib/data/lang_step1/EW_039.jsonl) 1 sequences
+2.43.303.025 I moe-stats: EW_039 1/1 seq, 221 tok, 0.3 s, 847 tok/s
+2.43.311.204 I moe-stats: group EW_039 done: 221 tokens in 0.3 s
+2.43.312.861 I moe-stats: group EW_040 (calib/data/lang_step1/EW_040.jsonl) 1 sequences
+2.43.533.000 I moe-stats: EW_040 1/1 seq, 181 tok, 0.2 s, 822 tok/s
+2.43.540.652 I moe-stats: group EW_040 done: 181 tokens in 0.2 s
+2.43.542.305 I moe-stats: group EW_041 (calib/data/lang_step1/EW_041.jsonl) 1 sequences
+2.43.783.693 I moe-stats: EW_041 1/1 seq, 201 tok, 0.2 s, 833 tok/s
+2.43.791.572 I moe-stats: group EW_041 done: 201 tokens in 0.2 s
+2.43.793.242 I moe-stats: group EW_042 (calib/data/lang_step1/EW_042.jsonl) 1 sequences
+2.44.047.132 I moe-stats: EW_042 1/1 seq, 219 tok, 0.3 s, 863 tok/s
+2.44.055.278 I moe-stats: group EW_042 done: 219 tokens in 0.3 s
+2.44.057.030 I moe-stats: group EW_043 (calib/data/lang_step1/EW_043.jsonl) 1 sequences
+2.46.291.168 I moe-stats: EW_043 1/1 seq, 2048 tok, 2.2 s, 917 tok/s
+2.46.304.863 I moe-stats: group EW_043 done: 2048 tokens in 2.2 s
+2.46.306.572 I moe-stats: group EW_044 (calib/data/lang_step1/EW_044.jsonl) 1 sequences
+2.48.309.372 I moe-stats: EW_044 1/1 seq, 2048 tok, 2.0 s, 1023 tok/s
+2.48.322.737 I moe-stats: group EW_044 done: 2048 tokens in 2.0 s
+2.48.324.408 I moe-stats: group EW_045 (calib/data/lang_step1/EW_045.jsonl) 1 sequences
+2.48.611.992 I moe-stats: EW_045 1/1 seq, 252 tok, 0.3 s, 876 tok/s
+2.48.620.577 I moe-stats: group EW_045 done: 252 tokens in 0.3 s
+2.48.622.256 I moe-stats: group EW_046 (calib/data/lang_step1/EW_046.jsonl) 1 sequences
+2.49.890.076 I moe-stats: EW_046 1/1 seq, 1260 tok, 1.3 s, 994 tok/s
+2.49.898.395 I moe-stats: group EW_046 done: 1260 tokens in 1.3 s
+2.49.900.100 I moe-stats: group EW_047 (calib/data/lang_step1/EW_047.jsonl) 1 sequences
+2.52.323.453 I moe-stats: EW_047 1/1 seq, 2048 tok, 2.4 s, 845 tok/s
+2.52.336.436 I moe-stats: group EW_047 done: 2048 tokens in 2.4 s
+2.52.338.067 I moe-stats: group EW_048 (calib/data/lang_step1/EW_048.jsonl) 1 sequences
+2.52.561.609 I moe-stats: EW_048 1/1 seq, 181 tok, 0.2 s, 810 tok/s
+2.52.569.040 I moe-stats: group EW_048 done: 181 tokens in 0.2 s
+2.52.570.730 I moe-stats: group EW_049 (calib/data/lang_step1/EW_049.jsonl) 1 sequences
+2.52.964.892 I moe-stats: EW_049 1/1 seq, 389 tok, 0.4 s, 987 tok/s
+2.52.975.805 I moe-stats: group EW_049 done: 389 tokens in 0.4 s
+2.52.977.508 I moe-stats: group EW_050 (calib/data/lang_step1/EW_050.jsonl) 1 sequences
+2.54.970.333 I moe-stats: EW_050 1/1 seq, 2048 tok, 2.0 s, 1028 tok/s
+2.54.983.771 I moe-stats: group EW_050 done: 2048 tokens in 2.0 s
+2.54.985.379 I moe-stats: group EW_051 (calib/data/lang_step1/EW_051.jsonl) 1 sequences
+2.55.298.663 I moe-stats: EW_051 1/1 seq, 302 tok, 0.3 s, 964 tok/s
+2.55.308.056 I moe-stats: group EW_051 done: 302 tokens in 0.3 s
+2.55.309.673 I moe-stats: group EW_052 (calib/data/lang_step1/EW_052.jsonl) 1 sequences
+2.55.479.797 I moe-stats: EW_052 1/1 seq, 126 tok, 0.2 s, 741 tok/s
+2.55.486.232 I moe-stats: group EW_052 done: 126 tokens in 0.2 s
+2.55.487.872 I moe-stats: group EW_053 (calib/data/lang_step1/EW_053.jsonl) 1 sequences
+2.55.963.562 I moe-stats: EW_053 1/1 seq, 483 tok, 0.5 s, 1015 tok/s
+2.55.976.015 I moe-stats: group EW_053 done: 483 tokens in 0.5 s
+2.55.977.636 I moe-stats: group EW_054 (calib/data/lang_step1/EW_054.jsonl) 1 sequences
+2.56.234.384 I moe-stats: EW_054 1/1 seq, 229 tok, 0.3 s, 892 tok/s
+2.56.242.543 I moe-stats: group EW_054 done: 229 tokens in 0.3 s
+2.56.244.177 I moe-stats: group EW_055 (calib/data/lang_step1/EW_055.jsonl) 1 sequences
+2.56.923.859 I moe-stats: EW_055 1/1 seq, 646 tok, 0.7 s, 950 tok/s
+2.56.930.540 I moe-stats: group EW_055 done: 646 tokens in 0.7 s
+2.56.932.161 I moe-stats: group EW_056 (calib/data/lang_step1/EW_056.jsonl) 1 sequences
+2.57.276.377 I moe-stats: EW_056 1/1 seq, 329 tok, 0.3 s, 956 tok/s
+2.57.287.102 I moe-stats: group EW_056 done: 329 tokens in 0.4 s
+2.57.288.731 I moe-stats: group EW_057 (calib/data/lang_step1/EW_057.jsonl) 1 sequences
+2.57.613.422 I moe-stats: EW_057 1/1 seq, 313 tok, 0.3 s, 964 tok/s
+2.57.623.548 I moe-stats: group EW_057 done: 313 tokens in 0.3 s
+2.57.625.187 I moe-stats: group EW_058 (calib/data/lang_step1/EW_058.jsonl) 1 sequences
+2.58.213.017 I moe-stats: EW_058 1/1 seq, 542 tok, 0.6 s, 922 tok/s
+2.58.218.106 I moe-stats: group EW_058 done: 542 tokens in 0.6 s
+2.58.219.815 I moe-stats: group EW_059 (calib/data/lang_step1/EW_059.jsonl) 1 sequences
+3.00.224.624 I moe-stats: EW_059 1/1 seq, 2048 tok, 2.0 s, 1022 tok/s
+3.00.237.609 I moe-stats: group EW_059 done: 2048 tokens in 2.0 s
+3.00.239.260 I moe-stats: group EW_060 (calib/data/lang_step1/EW_060.jsonl) 1 sequences
+3.01.504.300 I moe-stats: EW_060 1/1 seq, 1261 tok, 1.3 s, 997 tok/s
+3.01.512.639 I moe-stats: group EW_060 done: 1261 tokens in 1.3 s
+3.01.514.273 I moe-stats: group EW_061 (calib/data/lang_step1/EW_061.jsonl) 1 sequences
+3.01.803.050 I moe-stats: EW_061 1/1 seq, 258 tok, 0.3 s, 893 tok/s
+3.01.811.845 I moe-stats: group EW_061 done: 258 tokens in 0.3 s
+3.01.813.498 I moe-stats: group EW_062 (calib/data/lang_step1/EW_062.jsonl) 1 sequences
+3.02.101.997 I moe-stats: EW_062 1/1 seq, 247 tok, 0.3 s, 856 tok/s
+3.02.110.631 I moe-stats: group EW_062 done: 247 tokens in 0.3 s
+3.02.112.326 I moe-stats: group EW_063 (calib/data/lang_step1/EW_063.jsonl) 1 sequences
+3.03.061.522 I moe-stats: EW_063 1/1 seq, 955 tok, 0.9 s, 1006 tok/s
+3.03.073.313 I moe-stats: group EW_063 done: 955 tokens in 1.0 s
+3.03.442.518 I moe-stats: wrote calib/data/lang_step1/raw_stats.json (bad_ids=0 max|wsum-1|=2.93e-07 mismatched=0)
+	Command being timed: "/home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats-ids --ms-input KW_000:ids:calib/data/lang_step1/KW_000.jsonl --ms-input KW_001:ids:calib/data/lang_step1/KW_001.jsonl --ms-input KW_002:ids:calib/data/lang_step1/KW_002.jsonl --ms-input KW_003:ids:calib/data/lang_step1/KW_003.jsonl --ms-input KW_004:ids:calib/data/lang_step1/KW_004.jsonl --ms-input KW_005:ids:calib/data/lang_step1/KW_005.jsonl --ms-input KW_006:ids:calib/data/lang_step1/KW_006.jsonl --ms-input KW_007:ids:calib/data/lang_step1/KW_007.jsonl --ms-input KW_008:ids:calib/data/lang_step1/KW_008.jsonl --ms-input KW_009:ids:calib/data/lang_step1/KW_009.jsonl --ms-input KW_010:ids:calib/data/lang_step1/KW_010.jsonl --ms-input KW_011:ids:calib/data/lang_step1/KW_011.jsonl --ms-input KW_012:ids:calib/data/lang_step1/KW_012.jsonl --ms-input KW_013:ids:calib/data/lang_step1/KW_013.jsonl --ms-input KW_014:ids:calib/data/lang_step1/KW_014.jsonl --ms-input KW_015:ids:calib/data/lang_step1/KW_015.jsonl --ms-input KW_016:ids:calib/data/lang_step1/KW_016.jsonl --ms-input KW_017:ids:calib/data/lang_step1/KW_017.jsonl --ms-input KW_018:ids:calib/data/lang_step1/KW_018.jsonl --ms-input KW_019:ids:calib/data/lang_step1/KW_019.jsonl --ms-input KW_020:ids:calib/data/lang_step1/KW_020.jsonl --ms-input KW_021:ids:calib/data/lang_step1/KW_021.jsonl --ms-input KW_022:ids:calib/data/lang_step1/KW_022.jsonl --ms-input KW_023:ids:calib/data/lang_step1/KW_023.jsonl --ms-input KW_024:ids:calib/data/lang_step1/KW_024.jsonl --ms-input KW_025:ids:calib/data/lang_step1/KW_025.jsonl --ms-input KW_026:ids:calib/data/lang_step1/KW_026.jsonl --ms-input KW_027:ids:calib/data/lang_step1/KW_027.jsonl --ms-input KW_028:ids:calib/data/lang_step1/KW_028.jsonl --ms-input KW_029:ids:calib/data/lang_step1/KW_029.jsonl --ms-input KW_030:ids:calib/data/lang_step1/KW_030.jsonl --ms-input KW_031:ids:calib/data/lang_step1/KW_031.jsonl --ms-input KW_032:ids:calib/data/lang_step1/KW_032.jsonl --ms-input KW_033:ids:calib/data/lang_step1/KW_033.jsonl --ms-input KW_034:ids:calib/data/lang_step1/KW_034.jsonl --ms-input KW_035:ids:calib/data/lang_step1/KW_035.jsonl --ms-input KW_036:ids:calib/data/lang_step1/KW_036.jsonl --ms-input KW_037:ids:calib/data/lang_step1/KW_037.jsonl --ms-input KW_038:ids:calib/data/lang_step1/KW_038.jsonl --ms-input KW_039:ids:calib/data/lang_step1/KW_039.jsonl --ms-input KW_040:ids:calib/data/lang_step1/KW_040.jsonl --ms-input KW_041:ids:calib/data/lang_step1/KW_041.jsonl --ms-input KW_042:ids:calib/data/lang_step1/KW_042.jsonl --ms-input KW_043:ids:calib/data/lang_step1/KW_043.jsonl --ms-input KW_044:ids:calib/data/lang_step1/KW_044.jsonl --ms-input KW_045:ids:calib/data/lang_step1/KW_045.jsonl --ms-input KW_046:ids:calib/data/lang_step1/KW_046.jsonl --ms-input KW_047:ids:calib/data/lang_step1/KW_047.jsonl --ms-input KW_048:ids:calib/data/lang_step1/KW_048.jsonl --ms-input KW_049:ids:calib/data/lang_step1/KW_049.jsonl --ms-input KW_050:ids:calib/data/lang_step1/KW_050.jsonl --ms-input KW_051:ids:calib/data/lang_step1/KW_051.jsonl --ms-input KW_052:ids:calib/data/lang_step1/KW_052.jsonl --ms-input KW_053:ids:calib/data/lang_step1/KW_053.jsonl --ms-input KW_054:ids:calib/data/lang_step1/KW_054.jsonl --ms-input KW_055:ids:calib/data/lang_step1/KW_055.jsonl --ms-input KW_056:ids:calib/data/lang_step1/KW_056.jsonl --ms-input KW_057:ids:calib/data/lang_step1/KW_057.jsonl --ms-input KW_058:ids:calib/data/lang_step1/KW_058.jsonl --ms-input KW_059:ids:calib/data/lang_step1/KW_059.jsonl --ms-input KW_060:ids:calib/data/lang_step1/KW_060.jsonl --ms-input KW_061:ids:calib/data/lang_step1/KW_061.jsonl --ms-input KW_062:ids:calib/data/lang_step1/KW_062.jsonl --ms-input KW_063:ids:calib/data/lang_step1/KW_063.jsonl --ms-input KN_000:ids:calib/data/lang_step1/KN_000.jsonl --ms-input KN_001:ids:calib/data/lang_step1/KN_001.jsonl --ms-input KN_002:ids:calib/data/lang_step1/KN_002.jsonl --ms-input KN_003:ids:calib/data/lang_step1/KN_003.jsonl --ms-input KN_004:ids:calib/data/lang_step1/KN_004.jsonl --ms-input KN_005:ids:calib/data/lang_step1/KN_005.jsonl --ms-input KN_006:ids:calib/data/lang_step1/KN_006.jsonl --ms-input KN_007:ids:calib/data/lang_step1/KN_007.jsonl --ms-input KN_008:ids:calib/data/lang_step1/KN_008.jsonl --ms-input KN_009:ids:calib/data/lang_step1/KN_009.jsonl --ms-input KN_010:ids:calib/data/lang_step1/KN_010.jsonl --ms-input KN_011:ids:calib/data/lang_step1/KN_011.jsonl --ms-input KN_012:ids:calib/data/lang_step1/KN_012.jsonl --ms-input KN_013:ids:calib/data/lang_step1/KN_013.jsonl --ms-input KN_014:ids:calib/data/lang_step1/KN_014.jsonl --ms-input KN_015:ids:calib/data/lang_step1/KN_015.jsonl --ms-input KN_016:ids:calib/data/lang_step1/KN_016.jsonl --ms-input KN_017:ids:calib/data/lang_step1/KN_017.jsonl --ms-input KN_018:ids:calib/data/lang_step1/KN_018.jsonl --ms-input KN_019:ids:calib/data/lang_step1/KN_019.jsonl --ms-input KN_020:ids:calib/data/lang_step1/KN_020.jsonl --ms-input KN_021:ids:calib/data/lang_step1/KN_021.jsonl --ms-input KN_022:ids:calib/data/lang_step1/KN_022.jsonl --ms-input KN_023:ids:calib/data/lang_step1/KN_023.jsonl --ms-input KN_024:ids:calib/data/lang_step1/KN_024.jsonl --ms-input KN_025:ids:calib/data/lang_step1/KN_025.jsonl --ms-input KN_026:ids:calib/data/lang_step1/KN_026.jsonl --ms-input KN_027:ids:calib/data/lang_step1/KN_027.jsonl --ms-input KN_028:ids:calib/data/lang_step1/KN_028.jsonl --ms-input KN_029:ids:calib/data/lang_step1/KN_029.jsonl --ms-input KN_030:ids:calib/data/lang_step1/KN_030.jsonl --ms-input KN_031:ids:calib/data/lang_step1/KN_031.jsonl --ms-input KN_032:ids:calib/data/lang_step1/KN_032.jsonl --ms-input KN_033:ids:calib/data/lang_step1/KN_033.jsonl --ms-input KN_034:ids:calib/data/lang_step1/KN_034.jsonl --ms-input KN_035:ids:calib/data/lang_step1/KN_035.jsonl --ms-input KN_036:ids:calib/data/lang_step1/KN_036.jsonl --ms-input KN_037:ids:calib/data/lang_step1/KN_037.jsonl --ms-input KN_038:ids:calib/data/lang_step1/KN_038.jsonl --ms-input KN_039:ids:calib/data/lang_step1/KN_039.jsonl --ms-input KN_040:ids:calib/data/lang_step1/KN_040.jsonl --ms-input KN_041:ids:calib/data/lang_step1/KN_041.jsonl --ms-input KN_042:ids:calib/data/lang_step1/KN_042.jsonl --ms-input KN_043:ids:calib/data/lang_step1/KN_043.jsonl --ms-input KN_044:ids:calib/data/lang_step1/KN_044.jsonl --ms-input KN_045:ids:calib/data/lang_step1/KN_045.jsonl --ms-input KN_046:ids:calib/data/lang_step1/KN_046.jsonl --ms-input KN_047:ids:calib/data/lang_step1/KN_047.jsonl --ms-input KN_048:ids:calib/data/lang_step1/KN_048.jsonl --ms-input KN_049:ids:calib/data/lang_step1/KN_049.jsonl --ms-input KN_050:ids:calib/data/lang_step1/KN_050.jsonl --ms-input KN_051:ids:calib/data/lang_step1/KN_051.jsonl --ms-input KN_052:ids:calib/data/lang_step1/KN_052.jsonl --ms-input KN_053:ids:calib/data/lang_step1/KN_053.jsonl --ms-input KN_054:ids:calib/data/lang_step1/KN_054.jsonl --ms-input KN_055:ids:calib/data/lang_step1/KN_055.jsonl --ms-input KN_056:ids:calib/data/lang_step1/KN_056.jsonl --ms-input KN_057:ids:calib/data/lang_step1/KN_057.jsonl --ms-input KN_058:ids:calib/data/lang_step1/KN_058.jsonl --ms-input KN_059:ids:calib/data/lang_step1/KN_059.jsonl --ms-input KN_060:ids:calib/data/lang_step1/KN_060.jsonl --ms-input KN_061:ids:calib/data/lang_step1/KN_061.jsonl --ms-input KN_062:ids:calib/data/lang_step1/KN_062.jsonl --ms-input KN_063:ids:calib/data/lang_step1/KN_063.jsonl --ms-input EW_000:ids:calib/data/lang_step1/EW_000.jsonl --ms-input EW_001:ids:calib/data/lang_step1/EW_001.jsonl --ms-input EW_002:ids:calib/data/lang_step1/EW_002.jsonl --ms-input EW_003:ids:calib/data/lang_step1/EW_003.jsonl --ms-input EW_004:ids:calib/data/lang_step1/EW_004.jsonl --ms-input EW_005:ids:calib/data/lang_step1/EW_005.jsonl --ms-input EW_006:ids:calib/data/lang_step1/EW_006.jsonl --ms-input EW_007:ids:calib/data/lang_step1/EW_007.jsonl --ms-input EW_008:ids:calib/data/lang_step1/EW_008.jsonl --ms-input EW_009:ids:calib/data/lang_step1/EW_009.jsonl --ms-input EW_010:ids:calib/data/lang_step1/EW_010.jsonl --ms-input EW_011:ids:calib/data/lang_step1/EW_011.jsonl --ms-input EW_012:ids:calib/data/lang_step1/EW_012.jsonl --ms-input EW_013:ids:calib/data/lang_step1/EW_013.jsonl --ms-input EW_014:ids:calib/data/lang_step1/EW_014.jsonl --ms-input EW_015:ids:calib/data/lang_step1/EW_015.jsonl --ms-input EW_016:ids:calib/data/lang_step1/EW_016.jsonl --ms-input EW_017:ids:calib/data/lang_step1/EW_017.jsonl --ms-input EW_018:ids:calib/data/lang_step1/EW_018.jsonl --ms-input EW_019:ids:calib/data/lang_step1/EW_019.jsonl --ms-input EW_020:ids:calib/data/lang_step1/EW_020.jsonl --ms-input EW_021:ids:calib/data/lang_step1/EW_021.jsonl --ms-input EW_022:ids:calib/data/lang_step1/EW_022.jsonl --ms-input EW_023:ids:calib/data/lang_step1/EW_023.jsonl --ms-input EW_024:ids:calib/data/lang_step1/EW_024.jsonl --ms-input EW_025:ids:calib/data/lang_step1/EW_025.jsonl --ms-input EW_026:ids:calib/data/lang_step1/EW_026.jsonl --ms-input EW_027:ids:calib/data/lang_step1/EW_027.jsonl --ms-input EW_028:ids:calib/data/lang_step1/EW_028.jsonl --ms-input EW_029:ids:calib/data/lang_step1/EW_029.jsonl --ms-input EW_030:ids:calib/data/lang_step1/EW_030.jsonl --ms-input EW_031:ids:calib/data/lang_step1/EW_031.jsonl --ms-input EW_032:ids:calib/data/lang_step1/EW_032.jsonl --ms-input EW_033:ids:calib/data/lang_step1/EW_033.jsonl --ms-input EW_034:ids:calib/data/lang_step1/EW_034.jsonl --ms-input EW_035:ids:calib/data/lang_step1/EW_035.jsonl --ms-input EW_036:ids:calib/data/lang_step1/EW_036.jsonl --ms-input EW_037:ids:calib/data/lang_step1/EW_037.jsonl --ms-input EW_038:ids:calib/data/lang_step1/EW_038.jsonl --ms-input EW_039:ids:calib/data/lang_step1/EW_039.jsonl --ms-input EW_040:ids:calib/data/lang_step1/EW_040.jsonl --ms-input EW_041:ids:calib/data/lang_step1/EW_041.jsonl --ms-input EW_042:ids:calib/data/lang_step1/EW_042.jsonl --ms-input EW_043:ids:calib/data/lang_step1/EW_043.jsonl --ms-input EW_044:ids:calib/data/lang_step1/EW_044.jsonl --ms-input EW_045:ids:calib/data/lang_step1/EW_045.jsonl --ms-input EW_046:ids:calib/data/lang_step1/EW_046.jsonl --ms-input EW_047:ids:calib/data/lang_step1/EW_047.jsonl --ms-input EW_048:ids:calib/data/lang_step1/EW_048.jsonl --ms-input EW_049:ids:calib/data/lang_step1/EW_049.jsonl --ms-input EW_050:ids:calib/data/lang_step1/EW_050.jsonl --ms-input EW_051:ids:calib/data/lang_step1/EW_051.jsonl --ms-input EW_052:ids:calib/data/lang_step1/EW_052.jsonl --ms-input EW_053:ids:calib/data/lang_step1/EW_053.jsonl --ms-input EW_054:ids:calib/data/lang_step1/EW_054.jsonl --ms-input EW_055:ids:calib/data/lang_step1/EW_055.jsonl --ms-input EW_056:ids:calib/data/lang_step1/EW_056.jsonl --ms-input EW_057:ids:calib/data/lang_step1/EW_057.jsonl --ms-input EW_058:ids:calib/data/lang_step1/EW_058.jsonl --ms-input EW_059:ids:calib/data/lang_step1/EW_059.jsonl --ms-input EW_060:ids:calib/data/lang_step1/EW_060.jsonl --ms-input EW_061:ids:calib/data/lang_step1/EW_061.jsonl --ms-input EW_062:ids:calib/data/lang_step1/EW_062.jsonl --ms-input EW_063:ids:calib/data/lang_step1/EW_063.jsonl --ms-out calib/data/lang_step1/raw_stats.json --ms-chunk 2048 -m /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 2048 -b 2048 -ub 512"
+	User time (seconds): 152.89
+	System time (seconds): 13.72
+	Percent of CPU this job got: 90%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:04.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14870016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 3972351
+	Voluntary context switches: 157548
+	Involuntary context switches: 1504
+	Swaps: 0
+	File system inputs: 59545304
+	File system outputs: 227696
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+끝: 2026-12-24 14:36:50 rc=0
+7e2df7cf0535c6b29f97db2cf7baae3d1c100819f63ecdd1fc1cbedc27edb3c7  calib/data/lang_step1/raw_stats.json
+저장: results/lang/step1_counts.npz {'KW': (64, 40, 256), 'KN': (64, 40, 256), 'EW': (64, 40, 256)}

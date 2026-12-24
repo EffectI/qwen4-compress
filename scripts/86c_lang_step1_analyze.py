@@ -26,6 +26,7 @@ NAME = {"KW": "한국어 위키", "KN": "한국어 웹", "EW": "영어 위키"}
 NL, NE, TOP = 40, 256, 8
 LAST = list(range(34, 40))
 B, SEED = 10_000, 20261224
+FRAGMENT_PAIRS = (59, 62)  # EW 가 기사 중간에서 시작하는 조각인 짝 (LANG_PROTOCOL.md 7장, 결과를 보기 전에 정함)
 
 
 def pack(raw):
@@ -116,6 +117,18 @@ def main():
     res["primary"] = {**main_, "result": "글 종류를 위키로 맞춰도 한국어에서 더 몰린다" if lo > 0 else
                       "예상과 반대다" if hi < 0 else "이 자료로는 가리지 못했다"}
 
+    # 민감도 (LANG_PROTOCOL.md 7장): 조각이 든 두 짝을 뺀 값, 짝을 하나씩 뺄 때의 범위
+    last = {g: cnt[g][:, LAST] for g in ("KW", "EW")}                            # [글, 층 6, 전문가]
+    diff = lambda w: top_share(np.tensordot(w, last["KW"], 1)).mean(-1) - top_share(np.tensordot(w, last["EW"], 1)).mean(-1)  # noqa: E731
+    kept = np.array([i for i in range(n) if i not in FRAGMENT_PAIRS])
+    m2 = np.zeros((B, n))
+    np.add.at(m2, (np.arange(B)[:, None], kept[np.random.default_rng(SEED).integers(0, len(kept), size=(B, len(kept)))]), 1.0)
+    loo = [float(diff(np.where(np.arange(n) == i, 0.0, 1.0))) for i in range(n)]
+    res["sensitivity"] = {
+        "without_fragment_pairs": {"dropped": list(FRAGMENT_PAIRS), "point": float(diff(np.isin(np.arange(n), kept).astype(float))),
+                                   "ci95": ci(np.concatenate([diff(x) for x in np.array_split(m2, 20)]))},
+        "leave_one_pair_out": {"min": min(loo), "max": max(loo), "min_without": int(np.argmin(loo)), "max_without": int(np.argmax(loo))}}
+
     # D3 한쪽 절반에서 고른 상위 8개가 다른 절반에서 차지하는 몫
     def cross(v):
         h = [v[0::2].sum(0), v[1::2].sum(0)]
@@ -165,6 +178,11 @@ def main():
             q = r["remaining_ratio"]
             L.append(f"| {lab[m]} | {sl} | " + " | ".join(f3(r["value"][g]["point"]) for g in G) +
                      f" | {iv(r['KW_minus_EW'])} | {iv(r['KN_minus_KW'])} | {q['point']:.2f} [{q['ci95'][0]:.2f}, {q['ci95'][1]:.2f}] |")
+    sn, d3 = res["sensitivity"], res["D3_cross_half_top8"]
+    L += ["", "민감도 (주 비교의 값):", "",
+          f"- 영어 위키가 기사 중간에서 시작하는 두 짝({', '.join(map(str, FRAGMENT_PAIRS))}번)을 뺌: {iv(sn['without_fragment_pairs'])}",
+          f"- 짝을 하나씩 뺄 때의 범위: {sn['leave_one_pair_out']['min']:+.3f} ~ {sn['leave_one_pair_out']['max']:+.3f}",
+          f"- 절반에서 고른 상위 8개를 다른 절반에서 잰 차이(D3): {d3['KW']['layers34_39'] - d3['EW']['layers34_39']:+.3f}"]
     L += ["", "주 비교 말고는 모두 기술 통계다. 대괄호는 95% 구간이다.", "", "## 층별 상위 8개 몫 (선택 횟수)", "",
           "| 층 | " + " | ".join(NAME[g] for g in G) + " | 겹치는 수 KW·KN | 겹치는 수 KW·EW |", "|---|---|---|---|---|---|"]
     pl, sh = res["metrics"]["top8_count"]["per_layer"], res["D4_shared_top8"]

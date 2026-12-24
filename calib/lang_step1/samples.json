@@ -1,0 +1,1323 @@
+{
+ "protocol": "LANG_PROTOCOL.md 3장",
+ "script": "scripts/86_lang_step1_samples.py",
+ "seed": 20261224,
+ "chunk": 2048,
+ "use": "expert usage statistics only; not used for training or for choosing which experts to prune",
+ "eval_items_used": false,
+ "sources": {
+  "calib/data/fineweb2_kor_Hang_test/000_00000.parquet": "65097577414fce64b8aa722d1e223bd80961ad16f8c9f1a1941ce7d47af548a2",
+  "data/ppl/wikitext-2-raw/wiki.train.raw": "6707892fa3788b5ab9ed78ab5ff37d9fe825f6011a2ad4fcd6a6d467f0e7da57"
+ },
+ "overlap_check": "subset of documents already checked against evaluation items: calib/overlap_fineweb2_kor.*, calib/overlap_wikitext2_train.*",
+ "counts": {
+  "docs": 30074,
+  "wiki_pages": 93,
+  "wiki_filtered": 16,
+  "wiki_namespace": 13,
+  "wiki_duplicate_title": 0,
+  "kw": 64,
+  "kn_candidates": 26075,
+  "ew_candidates": 629
+ },
+ "groups": {
+  "KW": {
+   "n_docs": 64,
+   "n_tokens": 48921,
+   "docs": [
+    {
+     "i": 0,
+     "doc_id": "<urn:uuid:60a19029-0f3e-4a22-bade-769355d47cef>",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8F%90%EA%B8%B0%EB%AC%BC",
+     "n_tokens": 892,
+     "input_sha256": "50bd281283423444553b0a65cca12e9f1d07016369c830761b9928c598c43a70"
+    },
+    {
+     "i": 1,
+     "doc_id": "<urn:uuid:e8925370-64d4-4739-aa82-47f3c75e9bbe>",
+     "url": "http://ko.wikipedia.org/wiki/%EA%B4%80%EC%9D%B8_%ED%96%A5",
+     "n_tokens": 198,
+     "input_sha256": "17912a005a2cef70c07e7e7d6711603ad9b5dbdd25890b43bd735ca3f08faa62"
+    },
+    {
+     "i": 2,
+     "doc_id": "<urn:uuid:c12949eb-d9f5-4417-83a3-9e23d1394535>",
+     "url": "http://ko.wikipedia.org/wiki/%EB%B3%B4%EA%B7%B8_(%EC%8A%A4%ED%83%80_%ED%8A%B8%EB%A0%89)",
+     "n_tokens": 885,
+     "input_sha256": "61f9edf80280fdddc30d93d22c2c51e85802f8e29e45c3448e54b5f32488e68f"
+    },
+    {
+     "i": 3,
+     "doc_id": "<urn:uuid:cb31e8d3-60c8-4384-8943-0517f8adb488>",
+     "url": "https://ko.wikipedia.org/wiki/%EB%82%98%EC%B9%98_%EA%B0%95%EC%A0%9C_%EC%88%98%EC%9A%A9%EC%86%8C",
+     "n_tokens": 2048,
+     "input_sha256": "78940620402d12439422a1982931c8eac75c1c46f0b5df05cec7caad3057f7ec"
+    },
+    {
+     "i": 4,
+     "doc_id": "<urn:uuid:9f641df5-5190-436f-b599-b712e9fc907d>",
+     "url": "http://ko.wikipedia.org/wiki/%EB%AF%B8%ED%95%98%EC%9D%B4_%EC%B9%99%EC%84%BC%ED%8A%B8%EB%AF%B8%ED%95%98%EC%9D%B4",
+     "n_tokens": 206,
+     "input_sha256": "0d29eb280087014d9bb8b50d4d983fa99e94110b0d1849e5d25b089e285b86dc"
+    },
+    {
+     "i": 5,
+     "doc_id": "<urn:uuid:f8b767d2-2d1b-45da-985e-0fe1dc37456e>",
+     "url": "http://ko.wikipedia.org/wiki/%EB%AF%B8%EA%B5%AD_%EA%B5%AD%EB%A6%BD%EC%8B%A0%EA%B2%BD%EC%A7%88%ED%99%98%EB%87%8C%EC%A1%B8%EC%A4%91%EC%97%B0%EA%B5%AC%EC%86%8C",
+     "n_tokens": 199,
+     "input_sha256": "7bf15f29a5a9e1354828d79b8fce0a9a1d0bc012e8e17f3aa1276d1a1373503c"
+    },
+    {
+     "i": 6,
+     "doc_id": "<urn:uuid:859caf26-00ab-4d96-a6ea-bbdb7cc684a2>",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B8%B0%ED%83%80%ED%81%90%EC%8A%88_%EC%8B%9C",
+     "n_tokens": 1778,
+     "input_sha256": "56fb798e95ed739eb10673112b2f957c7d8c5ec33147ef305b50889f3cff588a"
+    },
+    {
+     "i": 7,
+     "doc_id": "<urn:uuid:57865c75-f4f7-49c5-9a8f-32c43b09fff4>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%B0%EC%95%BD%EA%B6%8C",
+     "n_tokens": 383,
+     "input_sha256": "37c36c2ef7f4597acec2ae637e07bb179bb9fbefef9488301210e39998b252ce"
+    },
+    {
+     "i": 8,
+     "doc_id": "<urn:uuid:4d4cae2d-fa65-4892-b664-20d0fc2c189a>",
+     "url": "http://ko.wikipedia.org/wiki/%EC%A0%90%EC%9C%A0%EC%9D%B4%ED%83%88%EB%AC%BC%ED%9A%A1%EB%A0%B9%EC%A3%84",
+     "n_tokens": 300,
+     "input_sha256": "185f1f4f9d36e9ce2dad94bba1786912771c31e6c3d56859d7382573e5042f00"
+    },
+    {
+     "i": 9,
+     "doc_id": "<urn:uuid:225f6aab-8780-4a65-b3b8-5ab45ef5ab40>",
+     "url": "http://ko.wikipedia.org/wiki/%EC%A7%84%EC%88%98_(%EC%84%9C%EC%A7%84)",
+     "n_tokens": 616,
+     "input_sha256": "58eab060a2d85ee21dbf4a4c9b61f417ac2f347ea75870067b45752ed5a4bd11"
+    },
+    {
+     "i": 10,
+     "doc_id": "<urn:uuid:8f0338ad-1e4c-4d62-bc82-d0c564943b71>",
+     "url": "http://ko.wikipedia.org/wiki/%EB%B6%84%EC%84%9D%EC%B2%A0%ED%95%99",
+     "n_tokens": 2048,
+     "input_sha256": "e294db7c7a2a647e83a53b9ca71d32625d2b042cf2de9588a3eaded134e87373"
+    },
+    {
+     "i": 11,
+     "doc_id": "<urn:uuid:2f023cab-b509-49f0-af91-787e5d93c887>",
+     "url": "http://ko.wikipedia.org/wiki/%EA%B7%A0%ED%98%95%EC%84%B1%EA%B3%BC%ED%91%9C",
+     "n_tokens": 373,
+     "input_sha256": "35a7eb7ab6afffae4df43ab12600fc5f17278e3cc06d68133e83c5ce3413e42f"
+    },
+    {
+     "i": 12,
+     "doc_id": "<urn:uuid:662d0b69-8c26-4fb4-a07e-0594e2810af8>",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%9C%EB%8B%AC_%EC%9E%A5%EC%95%A0",
+     "n_tokens": 564,
+     "input_sha256": "7628ac30221c73f03dd049118b551fc8e707efaf35ad548390f9bc674741cbd4"
+    },
+    {
+     "i": 13,
+     "doc_id": "<urn:uuid:ce969981-5c95-45e8-a8d5-d430009ca421>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9B%8C%EB%9F%B0_%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%86%A0%ED%8D%BC",
+     "n_tokens": 840,
+     "input_sha256": "f9a448f85026be169129dc4f27f09ef7ac1292daf8c66015786b68e1d7b1eee7"
+    },
+    {
+     "i": 14,
+     "doc_id": "<urn:uuid:50c38242-c549-4e92-a304-fe58ab86bd69>",
+     "url": "http://ko.wikipedia.org/wiki/%EC%9E%90%EA%B8%88%EC%8B%9C%EC%9E%A5",
+     "n_tokens": 281,
+     "input_sha256": "3a5984c642a13900dd7b669d411cf94871f801d2e91064a8fa51384e984ee43a"
+    },
+    {
+     "i": 15,
+     "doc_id": "<urn:uuid:2c07c6cf-99a8-4dfe-9d91-4b1a5a60c7aa>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A4%91%EC%9E%85%EC%9E%90",
+     "n_tokens": 232,
+     "input_sha256": "35372a71773b27f00aa9a1e5ae12b9f6a472223b4186796af75286d5b37c2eec"
+    },
+    {
+     "i": 16,
+     "doc_id": "<urn:uuid:cd99a850-9cc2-4c33-9673-1525001e40b8>",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD_%EB%AF%BC%EB%B2%95_%EC%A0%9C316%EC%A1%B0",
+     "n_tokens": 378,
+     "input_sha256": "dec33cb0c2a493aa74ca5153dee76028fe38e0aa5fd4515360f46bf853912153"
+    },
+    {
+     "i": 17,
+     "doc_id": "<urn:uuid:ee0fa576-72d7-470a-bbcb-394ea65b768a>",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AF%B8%EB%82%98%EB%A7%88%ED%83%80_%EB%B3%91",
+     "n_tokens": 2048,
+     "input_sha256": "7f56ef5f0f8f02a63afabfe83a038e2c3278344da8415b1d5c743e4468071b03"
+    },
+    {
+     "i": 18,
+     "doc_id": "<urn:uuid:90f0f77b-713a-4906-8fba-43935bc4c8a4>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8B%AC%EB%A6%AC_%ED%88%AC%EC%98%81",
+     "n_tokens": 216,
+     "input_sha256": "b1ef0168ce912c5a84506c687e1257e3bbe4d645b7c695608532faade4a911c2"
+    },
+    {
+     "i": 19,
+     "doc_id": "<urn:uuid:4668101b-8f52-43d0-a6e6-081a7adbd3f4>",
+     "url": "https://ko.wikipedia.org/wiki/%ED%99%94%EC%82%B4",
+     "n_tokens": 254,
+     "input_sha256": "27cfaafef9e1d6173a96d4b8b765bb4d99899f5d5ed5c66c1df27d4ab5c68848"
+    },
+    {
+     "i": 20,
+     "doc_id": "<urn:uuid:ef056e97-7e77-457a-8352-60c4871e3512>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%8A%A4%ED%8A%B8%EB%9D%BC%EB%94%94%EC%98%A4%ED%8A%B8",
+     "n_tokens": 255,
+     "input_sha256": "269274a0a060d27fc8059270590d2b80489dcc182471caf254c55aacbc850633"
+    },
+    {
+     "i": 21,
+     "doc_id": "<urn:uuid:f7631469-8510-4fe7-a275-55a469e2d69d>",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A5%B4%EB%84%A4%EC%83%81%EC%8A%A4_%EB%AF%B8%EC%88%A0",
+     "n_tokens": 2048,
+     "input_sha256": "71fd0dfbd2fd4434d31126e8d78c503260fd3797c5d813b9c39687a66963eb60"
+    },
+    {
+     "i": 22,
+     "doc_id": "<urn:uuid:da125c92-8ef3-4a7d-9355-c2869cadcabd>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EC%BC%80%ED%94%8C%EB%9F%AC_%EA%B6%A4%EB%8F%84",
+     "n_tokens": 2048,
+     "input_sha256": "ab863e216d8473e832db5eac4593e7b25678d053b8767aa5f340f9b2fd5b3754"
+    },
+    {
+     "i": 23,
+     "doc_id": "<urn:uuid:6b3e4fef-ecfc-42cb-8c68-69c1ce1f36d4>",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B0%88%EB%A3%A8%EC%95%84_%EC%9D%B4%EB%A1%A0",
+     "n_tokens": 1340,
+     "input_sha256": "5f0e9655dd7c0215a66f688ced5ecb198d4d1e819a632f2e7342d361e6e3791e"
+    },
+    {
+     "i": 24,
+     "doc_id": "<urn:uuid:9cc0ba47-f655-4c7a-ae65-290f379b5a70>",
+     "url": "http://ko.wikipedia.org/wiki/%EC%BD%94%EC%B9%B4%EC%BD%9C%EB%9D%BC",
+     "n_tokens": 854,
+     "input_sha256": "10fd15741f855d8d907d22d53702cf30ac571c06daac6a72343ac5e90a0f63eb"
+    },
+    {
+     "i": 25,
+     "doc_id": "<urn:uuid:0c9219d1-143f-468f-9c22-a6890b494a99>",
+     "url": "http://ko.wikipedia.org/wiki/%EC%98%A4_(%EC%84%B1%EC%94%A8)",
+     "n_tokens": 273,
+     "input_sha256": "a4e609a850af099cfa23915b673f1b15df7cc49ef7540cd80e5124a07bddfb1c"
+    },
+    {
+     "i": 26,
+     "doc_id": "<urn:uuid:126e75fe-41c8-4633-bbfa-dc2e72c849b5>",
+     "url": "https://ko.wikipedia.org/wiki/%EB%8F%99%EC%95%84%EC%8B%9C%EC%95%84%EC%9D%98_%EB%82%98%EC%9D%B4_%EA%B3%84%EC%82%B0%EB%B2%95",
+     "n_tokens": 794,
+     "input_sha256": "bd97626fca0d8b94ac921ef26b063f38179bc7bc6f10ed05b7b25068dcb62a2d"
+    },
+    {
+     "i": 27,
+     "doc_id": "<urn:uuid:6e8d2a3d-8d51-4954-ad69-17b9149ee0e3>",
+     "url": "https://ko.m.wikipedia.org/wiki/%ED%97%A4%EB%A5%B4%EB%B2%A0%EB%A5%B4%ED%8A%B8_%ED%8C%90%EB%8D%B8",
+     "n_tokens": 401,
+     "input_sha256": "56457386cb0c547ce05e9bddea8d7916b2c31208446e7f1d00f86f3a04e65c72"
+    },
+    {
+     "i": 28,
+     "doc_id": "<urn:uuid:21c65484-691f-4d28-ae27-a43ef50f8df9>",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%A0%9C_%ED%8F%89%ED%99%94%EA%B5%AD",
+     "n_tokens": 156,
+     "input_sha256": "5c3ea0aabfde1ec47d1400a399be35b37316eb67b696cd26769a23bb2f3ab011"
+    },
+    {
+     "i": 29,
+     "doc_id": "<urn:uuid:4215a757-b9c5-4562-89ca-bd0a5d6cace0>",
+     "url": "http://ko.wikipedia.org/wiki/%EC%9D%B4%EC%9D%98%EB%AF%BC",
+     "n_tokens": 1210,
+     "input_sha256": "8ef0f1a318925b29be3bb5c2a97719163c0de72b46a591cf9305ff80c05402ae"
+    },
+    {
+     "i": 30,
+     "doc_id": "<urn:uuid:a567769e-baf9-4ed6-9e47-eb2d98df4e60>",
+     "url": "https://ko.wikipedia.org/wiki/%ED%9B%84%EC%A7%80%EC%99%80%EB%9D%BC%EB%85%B8_%EB%AF%B8%EC%B9%98%EC%93%B0%EB%82%98%EC%9D%98_%EC%96%B4%EB%A8%B8%EB%8B%88",
+     "n_tokens": 195,
+     "input_sha256": "4cb1acf60ca5c3310a7e3d81f10f9402a82d6fe5d12487daf131d9264572323f"
+    },
+    {
+     "i": 31,
+     "doc_id": "<urn:uuid:8fd17027-b857-4103-a353-7735d608ec9d>",
+     "url": "https://ko.wikipedia.org/wiki/%EB%AA%BD%EC%97%BC",
+     "n_tokens": 2048,
+     "input_sha256": "da0c0eaedc05fb2957b5682ff5f5031e8f68104351b5c62cc78d772223e42141"
+    },
+    {
+     "i": 32,
+     "doc_id": "<urn:uuid:75f205ed-3d09-4d00-9e0f-fe926f26faba>",
+     "url": "https://ko.wikipedia.org/wiki/%EB%85%B8%EC%97%AC%EC%9B%80",
+     "n_tokens": 309,
+     "input_sha256": "48a038f8e4d90700fae12209e2ef9d5a737194a00923b6cc25fc7eaae95c16a7"
+    },
+    {
+     "i": 33,
+     "doc_id": "<urn:uuid:42d7969b-1652-4d22-b91e-f3d52a88474a>",
+     "url": "https://ko.wikipedia.org/wiki/SlayerS_(e%EC%8A%A4%ED%8F%AC%EC%B8%A0)",
+     "n_tokens": 419,
+     "input_sha256": "4934546ccdaacad303ace55ef073a6ab1c3f6dcb4300712720f00b601e366e5b"
+    },
+    {
+     "i": 34,
+     "doc_id": "<urn:uuid:bcc292c1-e677-40f7-aba9-85a08b027677>",
+     "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EB%AA%A8%EC%BB%A8",
+     "n_tokens": 210,
+     "input_sha256": "1aea92054a012347c48ca9af7ef860e93615d2b92f2a499d8e1c4b11cec50b08"
+    },
+    {
+     "i": 35,
+     "doc_id": "<urn:uuid:7bdde4ee-740a-4933-bf32-ed995bd867a8>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%84%B1_%ED%83%90%EB%8B%89",
+     "n_tokens": 861,
+     "input_sha256": "3b3f7b33e8eb578e562a391ce42f6af8bde79b6d993d5bf3279db8cc69b764ef"
+    },
+    {
+     "i": 36,
+     "doc_id": "<urn:uuid:a2650758-a1f3-4324-b479-e8b8ab9c3290>",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%9C%EC%99%95_%EC%8B%A0",
+     "n_tokens": 1231,
+     "input_sha256": "9f20cb8d085074e22f85f89de7d3bf5b156e6ae2975adb1e3f5570813b44be9a"
+    },
+    {
+     "i": 37,
+     "doc_id": "<urn:uuid:08924fad-6cd8-459b-af0f-4a6abd3525e6>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EB%B2%A0_%EB%B2%A0%EB%A3%B8_%EC%BD%94%EB%A5%B4%ED%91%B8%EC%8A%A4",
+     "n_tokens": 272,
+     "input_sha256": "62ac873b2f4ff550de48d4f4a0b7c6dff35161bb2ef2754b426a165edd3417e8"
+    },
+    {
+     "i": 38,
+     "doc_id": "<urn:uuid:338097bc-1711-483d-913e-28321966d4a7>",
+     "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%A6%B0%EC%9D%98_%EB%B0%94%EC%96%80",
+     "n_tokens": 423,
+     "input_sha256": "0fba92fc7b157ae862512158331e50187c30793e0f07cab20081d144b954a885"
+    },
+    {
+     "i": 39,
+     "doc_id": "<urn:uuid:b2ade002-5e02-4a79-958f-7c3dd62a8fdd>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EC%84%B8%EC%BB%A8%EB%93%9C_%EB%9D%BC%EC%9A%B4%EB%93%9C",
+     "n_tokens": 221,
+     "input_sha256": "47bd2bcf4b10b4aee8d14c9601bee85f4576025d75dec907b9b8af1c152de705"
+    },
+    {
+     "i": 40,
+     "doc_id": "<urn:uuid:cbf1b621-049c-4eaf-911e-d0ef78e1cd89>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%85%80%ED%8B%B0%EC%95%84%EB%A5%B4%EB%93%9C%EB%82%98%EB%A5%B4%EB%93%9C%EB%84%A4%EC%8A%A4",
+     "n_tokens": 181,
+     "input_sha256": "b38e1fba37c5e46b6e64ff53f1986385efc8f806915d9f82fac9e952f19ff512"
+    },
+    {
+     "i": 41,
+     "doc_id": "<urn:uuid:f5ad5bd9-a256-46db-87c7-230dc58d9298>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%BD%98%EC%B9%A9",
+     "n_tokens": 201,
+     "input_sha256": "78e5b418fa5d2857713189ba81c967de0a2066a16b213020e3decc120b03aced"
+    },
+    {
+     "i": 42,
+     "doc_id": "<urn:uuid:8a072ab3-7589-45df-abe1-49108a2faa7b>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A1%B4%EB%8D%94%EB%B6%84%ED%8A%B8",
+     "n_tokens": 219,
+     "input_sha256": "93a7bd80ae74833b7fa18cba7d98ac4d091164c95b16c316812b4443c90dec8c"
+    },
+    {
+     "i": 43,
+     "doc_id": "<urn:uuid:5cbabad5-bbb3-4cea-99ce-156ba93c70ec>",
+     "url": "https://ko.wikipedia.org/wiki/%ED%95%98%EC%8B%9C%EB%A7%88_%EC%84%AC",
+     "n_tokens": 2048,
+     "input_sha256": "e80ef137127eec9da2a1bf73121743bc24a80839ec7418191238b189204a2edd"
+    },
+    {
+     "i": 44,
+     "doc_id": "<urn:uuid:27588172-ec9c-4400-b83d-757bd566c746>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EC%82%AC%ED%9A%8C%EB%B3%B5%EB%AC%B4%EC%9A%94%EC%9B%90",
+     "n_tokens": 2048,
+     "input_sha256": "2d0dbccf92741d9d3d09b5d04566fd0bcae5354cf95352ab70e20082fe6a91f6"
+    },
+    {
+     "i": 45,
+     "doc_id": "<urn:uuid:e51d4e72-e6e4-4b4f-8ff3-dc31f8ffc007>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EB%B3%B4%EB%A6%AC%EC%8B%AC",
+     "n_tokens": 252,
+     "input_sha256": "72d9c08d1cee34e30bbbf2630eefb4192b994bf7508e8f6fcc8314ea5e4d5025"
+    },
+    {
+     "i": 46,
+     "doc_id": "<urn:uuid:2b6e789c-9a36-4dac-a545-67201018da78>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%BC%EC%82%AC%EB%B6%80%EC%9E%AC%EB%A6%AC",
+     "n_tokens": 1260,
+     "input_sha256": "fb2834cc897ee0803a3c19d5da4aeaf6dbd6e4e3dd2586b64740a9b4bac52693"
+    },
+    {
+     "i": 47,
+     "doc_id": "<urn:uuid:604673ca-a05f-460c-a236-a108853c8919>",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B5%AD%EC%A0%9C%EB%B3%B4%EA%B1%B4",
+     "n_tokens": 2048,
+     "input_sha256": "aae99108b3bdd5a399417c63382a17b2da79b0a89693dd5f20860718aaae6350"
+    },
+    {
+     "i": 48,
+     "doc_id": "<urn:uuid:98292f8b-63ce-430b-9a36-c3038a54942c>",
+     "url": "https://ko.wikipedia.org/wiki/%ED%8E%98%EC%95%84%EB%85%B8_%EA%B3%A1%EC%84%A0",
+     "n_tokens": 181,
+     "input_sha256": "7c25e101ead237bafac10832222590f0dd1b59a74ff2ec0187e22ccdda8bbed1"
+    },
+    {
+     "i": 49,
+     "doc_id": "<urn:uuid:871ce578-2358-42f2-82cb-77cf350c5443>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EB%B6%93%ED%8E%9C",
+     "n_tokens": 389,
+     "input_sha256": "0f50fa24686915c31ba1e8fa4339532b6722bb28ce573a75e33707508c849f37"
+    },
+    {
+     "i": 50,
+     "doc_id": "<urn:uuid:4242018a-bcb2-44c1-b357-27f2c2842670>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EC%A6%88%EB%AA%A8_(%EB%B9%84%EB%94%94%EC%98%A4_%EA%B2%8C%EC%9E%84)",
+     "n_tokens": 2048,
+     "input_sha256": "00f1ffb1b0cab9e95dd3f530439012541225a08851a66df87e1ffb492f1db26f"
+    },
+    {
+     "i": 51,
+     "doc_id": "<urn:uuid:7b4d3d31-eb05-4c06-820b-1d23eb543e72>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EC%9C%84%EC%A0%95",
+     "n_tokens": 302,
+     "input_sha256": "ab480bf4fae8f2fb05ece1869a831838ac9e5b058ed62ef0d54ad05ef7e335f7"
+    },
+    {
+     "i": 52,
+     "doc_id": "<urn:uuid:24788e15-21ad-4c8b-af31-5420e75dbaa2>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EC%97%B4%EC%A0%95",
+     "n_tokens": 126,
+     "input_sha256": "b5873970ade3110ba1abdb8cc9e7b851b4a1c9b3371c895f0109898d1aabba65"
+    },
+    {
+     "i": 53,
+     "doc_id": "<urn:uuid:5a190990-7e1c-4966-bbb9-bc8d58cd8ba6>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EC%95%8C%EB%A0%89%EC%82%B0%EB%93%9C%EB%A5%B4_%EB%B8%8C%EB%9D%BC%EC%9D%BC%EB%A1%9C%ED%94%84%EC%8A%A4%ED%82%A4",
+     "n_tokens": 483,
+     "input_sha256": "6c98d8f3844bce5039d2d4b1098cae6e7ccdadca45957b55a2b03aedb3c3039e"
+    },
+    {
+     "i": 54,
+     "doc_id": "<urn:uuid:5bba73b0-d691-4f8c-abfb-7a7bda4bd58d>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EC%9A%B0%EC%84%B8%EB%A5%B4%EC%B9%B4%EB%A0%88",
+     "n_tokens": 229,
+     "input_sha256": "6675a66b85c3b9236abe50bbba691d08275de39b924c9cc3dfa2d45cbd3e31b7"
+    },
+    {
+     "i": 55,
+     "doc_id": "<urn:uuid:a984717f-4c4f-4ada-9dc7-276f22fba888>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EB%82%B4%EC%95%88%EC%9D%98_%EA%B7%B8%EB%86%88",
+     "n_tokens": 646,
+     "input_sha256": "e848aca91f3e7dec1d3a446edc1d0df18147df614e6e8c6c63c5916ada1663fd"
+    },
+    {
+     "i": 56,
+     "doc_id": "<urn:uuid:83bb962e-7f48-4f7c-b159-3839c3bf9258>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%A1%B4_%EB%B0%9C%EB%A6%AC%EC%98%AC",
+     "n_tokens": 329,
+     "input_sha256": "7c018a9c11d4af20d3c25555e92f89b1f7544371bb7a92cdfaa13aeadd2205a7"
+    },
+    {
+     "i": 57,
+     "doc_id": "<urn:uuid:ca18bda8-4b5e-46a9-b6e6-726031d24bcc>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%97%B0",
+     "n_tokens": 313,
+     "input_sha256": "ec87a974324d60c2e4b5c67db1f3b7334ee0224aa7133e2c54258ebcb5240d01"
+    },
+    {
+     "i": 58,
+     "doc_id": "<urn:uuid:5f3bdbf1-4837-4877-aa33-7df43ab8ee4b>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%B2%9C%EB%B0%A9%EC%A7%80%EC%B6%95_%EB%9D%BC%EB%94%94%EC%98%A4",
+     "n_tokens": 542,
+     "input_sha256": "9c7a5553529b309c64207b29d0a5be4c8e02c74c7a5890666c0bdcbd410a6fc6"
+    },
+    {
+     "i": 59,
+     "doc_id": "<urn:uuid:01c140c7-25a4-4f5b-8367-b50cdc1242b3>",
+     "url": "https://ko.wikipedia.org/wiki/%EA%B9%80_(%EC%9D%8C%EC%8B%9D)",
+     "n_tokens": 2048,
+     "input_sha256": "bc33c0f8e8cc1a47069db91709de911f5487969cc8ad6bc7b5a1f348a2795dc2"
+    },
+    {
+     "i": 60,
+     "doc_id": "<urn:uuid:5542d909-5439-47c7-a883-f3d59e654286>",
+     "url": "http://ko.wikipedia.org/wiki/%EB%94%94%EC%8B%9C%EC%9D%B8%EC%82%AC%EC%9D%B4%EB%93%9C",
+     "n_tokens": 1261,
+     "input_sha256": "09f21d8ad8d369834b96a2070561015323f0a55799396d6e27d7d7ac8591576a"
+    },
+    {
+     "i": 61,
+     "doc_id": "<urn:uuid:b3fb8659-2aba-4e4e-8853-fe60838812d4>",
+     "url": "http://ko.wikipedia.org/wiki/%EA%B3%BC%EC%9E%90",
+     "n_tokens": 258,
+     "input_sha256": "19d698e51dc4723a764c3c37e3bad5a0713d7e58e09ac77aaf6356d3e4166774"
+    },
+    {
+     "i": 62,
+     "doc_id": "<urn:uuid:978b9b70-72f7-4a7f-8e77-fb2306e62039>",
+     "url": "https://ko.wikipedia.org/wiki/%EC%97%98%EB%A0%88%ED%8C%90%ED%83%80%EC%84%AC",
+     "n_tokens": 247,
+     "input_sha256": "217098f4a1b8e4f3581ef9cd2842fe4912397c3e995c24e13b7eaf42ae197c77"
+    },
+    {
+     "i": 63,
+     "doc_id": "<urn:uuid:1b223fb0-13ab-430f-ad35-a638aa1e986c>",
+     "url": "https://ko.m.wikipedia.org/wiki/%EC%A1%B4_%EC%95%B0%EB%B8%8C%EB%A1%9C%EC%A6%88_%ED%94%8C%EB%A0%88%EB%B0%8D",
+     "n_tokens": 955,
+     "input_sha256": "0dbedb9b26a0d4bfbe4152099965deedbdf3633a47e86df52d4d9ae567acae6b"
+    }
+   ]
+  },
+  "KN": {
+   "n_docs": 64,
+   "n_tokens": 48921,
+   "docs": [
+    {
+     "i": 0,
+     "doc_id": "<urn:uuid:eb9c8b37-ff72-4d73-83dd-6db1110df42f>",
+     "url": "https://df.curma.cc/characters/671",
+     "n_tokens": 892,
+     "input_sha256": "6e5207489b77c8f54fcd1fb9d4d83cb022b596c78b20de404e2c1fe1125241cb"
+    },
+    {
+     "i": 1,
+     "doc_id": "<urn:uuid:fa52b3a5-ce9c-466c-9d6c-244e85cca575>",
+     "url": "http://m.munhwa.com/mnews/view.html?no=2019102201033012000001",
+     "n_tokens": 198,
+     "input_sha256": "843de902dae5970f3536241f63d2cf8faadf74dabe4404b985f3f8bec0a43a77"
+    },
+    {
+     "i": 2,
+     "doc_id": "<urn:uuid:bbea7412-c499-4221-a144-5da5a0496ff5>",
+     "url": "http://ohseyong.com/?p=355",
+     "n_tokens": 885,
+     "input_sha256": "7884395e17684417f595d3a37cf7962d7d9cb02174d9f84e70f679e2e1541eeb"
+    },
+    {
+     "i": 3,
+     "doc_id": "<urn:uuid:e6b7a066-9fc0-4f04-8eb3-ef4afecc5d8a>",
+     "url": "http://www.metroseoul.co.kr/news/newsview?newscd=2015040200166",
+     "n_tokens": 2048,
+     "input_sha256": "985fc0fd69cc419cff2be99f7c9c423cf8b4a3c2d1c8fa29cf6db8b6804c0473"
+    },
+    {
+     "i": 4,
+     "doc_id": "<urn:uuid:d2510928-786e-4b5d-b4e1-9c6470bad5f3>",
+     "url": "http://www.pusakacenter.com/%EC%82%B0-%EC%95%88%EB%93%9C%EB%A0%88%EC%95%84%EC%8A%A4-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/",
+     "n_tokens": 206,
+     "input_sha256": "46ab5802827adb6d61eda23b55d7b32ddd0afaa5d148b6b4fa74fb22d36ccd25"
+    },
+    {
+     "i": 5,
+     "doc_id": "<urn:uuid:3bf4d44f-efa7-4e7c-84ab-c1c7e60801ae>",
+     "url": "http://news.cgntv.net/player/home.cgn?c=401&v=143892&y=2019&m=11",
+     "n_tokens": 199,
+     "input_sha256": "4b789c8ddd3e6f65db7f39f3087abcc49088a807a78d7dc62e84a6b0fa923059"
+    },
+    {
+     "i": 6,
+     "doc_id": "<urn:uuid:b2e942d9-7dba-4ffb-b8ae-b9582d883eee>",
+     "url": "http://www.thebell.co.kr/free/Content/ArticleView.asp?key=202012211656470680104431&svccode=04",
+     "n_tokens": 1778,
+     "input_sha256": "4591a1195133472c392d3841bf7890778271ddf266c59604e3d5f2b0c6f5190a"
+    },
+    {
+     "i": 7,
+     "doc_id": "<urn:uuid:baead670-90b3-4685-adc3-b5776d63c066>",
+     "url": "https://lovedweb.com/295",
+     "n_tokens": 383,
+     "input_sha256": "f733ccf89945dacd97e6caa442876de5d99e26528431640fcc9838ebb781deaf"
+    },
+    {
+     "i": 8,
+     "doc_id": "<urn:uuid:d80445ad-90d4-498e-b0d6-e370b0a43bad>",
+     "url": "https://apkcombo.com/ko/video-editor-with-music/com.photovideozone.videoEditor/",
+     "n_tokens": 300,
+     "input_sha256": "abfc5c1088728901b423f217a08747c6b3fa835c150b3d6351a849a15ea7440b"
+    },
+    {
+     "i": 9,
+     "doc_id": "<urn:uuid:09900c72-a461-4297-875e-1d7e58e87c0b>",
+     "url": "http://przedszkole21poznan.pl/2020/02/07/%EC%95%A0%ED%94%84%ED%84%B0-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C/",
+     "n_tokens": 616,
+     "input_sha256": "4e79208f46c96e140ee4db6f1dd5cb9a7a356365efe9c9fa3e04dec628d24b1a"
+    },
+    {
+     "i": 10,
+     "doc_id": "<urn:uuid:288a0bf1-dcba-4bab-95c8-f2ec0351736c>",
+     "url": "http://weekly.cnbnews.com/news/article.html?no=124933",
+     "n_tokens": 2048,
+     "input_sha256": "42f638de4ae4671f8f6b0dcb832f783ad62d25bde46cf8b0451780e2b4d535bf"
+    },
+    {
+     "i": 11,
+     "doc_id": "<urn:uuid:7e8b6ae2-cd43-47be-a722-2c8b8c286211>",
+     "url": "https://fishpoint.tistory.com/tag/%ED%95%9C%EA%B5%AD%EC%97%AD%EC%82%AC%EC%97%B0%EA%B5%AC%ED%9A%8C",
+     "n_tokens": 373,
+     "input_sha256": "8fb124d51972915f1bf55416ba766342bf2adbd8e89fcd21b38728f238083975"
+    },
+    {
+     "i": 12,
+     "doc_id": "<urn:uuid:fe6d1fa4-84cf-4f37-88ed-519fc2de8564>",
+     "url": "http://www.thebell.co.kr/free/content/ArticleView.asp?key=202006121336164200105687&lcode=00",
+     "n_tokens": 564,
+     "input_sha256": "4425d1cf649e5e9a386166d47450dc3c756748c97c1348719932852e38f046db"
+    },
+    {
+     "i": 13,
+     "doc_id": "<urn:uuid:78163ff3-d0d6-40bb-8ef4-8add4d771c5c>",
+     "url": "http://www.nibp.kr/xe/index.php?mid=recruit&document_srl=162744&act=IS&where=document&search_target=tag&is_keyword=%EB%8C%80%EB%A6%AC%EB%AA%A8&page=5",
+     "n_tokens": 840,
+     "input_sha256": "55f25aa0f3223f22805f955a54e5861c63bcdaed7eb9fe8de172fdb5ca9b0670"
+    },
+    {
+     "i": 14,
+     "doc_id": "<urn:uuid:67686d4d-37bf-47f2-a482-d239baf350e8>",
+     "url": "http://support.microsoft.com/kb/822521/ko",
+     "n_tokens": 281,
+     "input_sha256": "bd02dfbc259f48f2c45a566c878490f0c6396236f9b72128b252d2fe680b2227"
+    },
+    {
+     "i": 15,
+     "doc_id": "<urn:uuid:b6d7a698-3638-40f0-87ae-ffa7d8d70a76>",
+     "url": "https://www.unnibege.co/aid-goddess-kim-hee-seon-now-43-years-old-jpg-lucky/",
+     "n_tokens": 232,
+     "input_sha256": "97ffaa401bad57599d21680e3840e146a8ba0bdce197ea21e468ad799cf7e3e4"
+    },
+    {
+     "i": 16,
+     "doc_id": "<urn:uuid:347dcaad-4941-4d9a-8d0f-801c4693159f>",
+     "url": "https://www.newstown.co.kr/news/articleView.html?idxno=494277",
+     "n_tokens": 378,
+     "input_sha256": "41a9d9ac081550f06deb83a2ddd4ed92c0c3a3cb315bd0fff30214a2c2a62a10"
+    },
+    {
+     "i": 17,
+     "doc_id": "<urn:uuid:99fa5140-d568-4f93-8f7c-20303a65f1d4>",
+     "url": "http://www.g-enews.com/list.php?ct=g130000&ssk=&sds=&nmd=1&pg=2457",
+     "n_tokens": 2048,
+     "input_sha256": "dc726a3e33cb5cd41b53576ffb2c3a80cefa2368fb1d0476d35906b9c71b6fea"
+    },
+    {
+     "i": 18,
+     "doc_id": "<urn:uuid:8b2581ba-c0ea-4d89-ba3c-ab6e8de9e5c8>",
+     "url": "https://www.kornferry.com/ko/industries/public-service/nonprofit",
+     "n_tokens": 216,
+     "input_sha256": "5111e707f25cf85d57c9ef1aaa56d84d7da97dd9fd17f98180ff900bfb9ee9a0"
+    },
+    {
+     "i": 19,
+     "doc_id": "<urn:uuid:d9288e96-a457-422b-9790-3eacf0d40f39>",
+     "url": "http://roompacker.co.kr/shop/shopdetail.html?branduid=83704&xcode=001&mcode=004&scode=&special=1&GfDT=bGZ3U1k%3D",
+     "n_tokens": 254,
+     "input_sha256": "40a99dc05311969ef38ad73b7cdc2359d113ce2aaf823b3352c3f146654d2ea1"
+    },
+    {
+     "i": 20,
+     "doc_id": "<urn:uuid:68b35672-0ccb-4386-8526-ab361268e569>",
+     "url": "http://alba2job.com/main/bbs/board.php?bo_table=tb11&wr_id=2297&cate_id=1020",
+     "n_tokens": 255,
+     "input_sha256": "bae03de881824581aece77409ad7fe2322acfbee018f643dfcb9e4e242c0b3ce"
+    },
+    {
+     "i": 21,
+     "doc_id": "<urn:uuid:e7785b0d-c202-4f58-91bf-db5206ee8583>",
+     "url": "http://baronoffreeport.com/%EB%93%B1%20%EA%B7%BC%EC%9C%A1%20%EA%B7%A0%EC%97%B4",
+     "n_tokens": 2048,
+     "input_sha256": "80c38bd1291c3088d5e8288300c1b954da05b623525274a0f481cd14a4e47dd3"
+    },
+    {
+     "i": 22,
+     "doc_id": "<urn:uuid:4169a397-5233-4290-950c-cdb9fd296e87>",
+     "url": "http://clak.or.kr/ver2/pyungshindo/webzine42ho.php?ptype=view&idx=8112&page=1&code=pyshdo42",
+     "n_tokens": 2048,
+     "input_sha256": "87b2b3067482cacdc0ab30893f396832cd95a9e4331dc9216441c60217259184"
+    },
+    {
+     "i": 23,
+     "doc_id": "<urn:uuid:7493c343-ecc6-42bd-bbe4-0fdff01fcfd8>",
+     "url": "http://www.lafranceenaction.com/index.php/static-H20-681-ENU_Dumps-040505",
+     "n_tokens": 1340,
+     "input_sha256": "cc03e3108dc557a8c6e13efe26ed067a704f48dd37debf79c171d5c0a5d1fd90"
+    },
+    {
+     "i": 24,
+     "doc_id": "<urn:uuid:2377555d-df4a-4b85-8b71-f6ee00d678d8>",
+     "url": "http://www.systemclub.co.kr/bbs/board.php?bo_table=12&wr_id=20991&page=1",
+     "n_tokens": 854,
+     "input_sha256": "a26fe36fed9f28c746514e3e83454341745134d4009854c70e8bb138f73b9123"
+    },
+    {
+     "i": 25,
+     "doc_id": "<urn:uuid:6a07b0bd-4b76-4594-b192-9d2d69ed6d18>",
+     "url": "https://kr.tradingview.com/chart/KOSPI/wOgPnaGk/",
+     "n_tokens": 273,
+     "input_sha256": "049601f43cda2dbfc5ce8019a27aecb3284a7267c4cc17b7c210e0544be1f1a5"
+    },
+    {
+     "i": 26,
+     "doc_id": "<urn:uuid:8b24013a-2e34-47d5-860e-64c355e17370>",
+     "url": "https://news.v.daum.net/v/20160821174502762",
+     "n_tokens": 794,
+     "input_sha256": "1bb0a0ed7e0a85ac5c505ffbdaa3bd0ff85c7a8aa269d30e7d24bb8c21c74089"
+    },
+    {
+     "i": 27,
+     "doc_id": "<urn:uuid:6c41bd68-0803-4876-ac93-c8321b096f7d>",
+     "url": "http://m.cine21.com/news/view/?mag_id=30757",
+     "n_tokens": 401,
+     "input_sha256": "d29c25b89108a6734f7528deee066c7700b0bfa3062b220660500e5e2010080e"
+    },
+    {
+     "i": 28,
+     "doc_id": "<urn:uuid:8ddf15be-8572-4553-afbc-10ea475fa714>",
+     "url": "https://jc-one.co.kr/jc-news/%EC%9D%B4%ED%9B%84%EC%82%BC-%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9B%90-%EB%8D%94%EB%B6%88%EC%96%B4%EB%AF%BC%EC%A3%BC%EB%8B%B9-%EC%A0%9C%EC%B2%9C%C2%B7%EB%8B%A8%EC%96%91-%EA%B2%BD%EC%84%A0%EA%B2%B0%EC%A0%95/",
+     "n_tokens": 156,
+     "input_sha256": "f11d9416124ccb628382b8e91b89f5489c310af54ae02a2d32d669ad42e82976"
+    },
+    {
+     "i": 29,
+     "doc_id": "<urn:uuid:4a4db77d-b20d-4f1e-a1fe-fd1f405d12c5>",
+     "url": "https://v.daum.net/v/20210127174603519",
+     "n_tokens": 1210,
+     "input_sha256": "272c2d1da3c8470bc66401ffebb8e1fabe014aa33aed0816c4ac4584dbc01ab6"
+    },
+    {
+     "i": 30,
+     "doc_id": "<urn:uuid:4b5b6dd3-554f-4699-b925-3fd8f446590b>",
+     "url": "https://www.huffingtonpost.kr/2016/01/31/story_n_9124378.html",
+     "n_tokens": 195,
+     "input_sha256": "697942c02fa1447fa80f005315455a2545ab21a586ac1bc062f4e43381c34c31"
+    },
+    {
+     "i": 31,
+     "doc_id": "<urn:uuid:2068e6d3-05d4-40c1-b771-fbcc5aefd155>",
+     "url": "http://reformednews.co.kr/8147",
+     "n_tokens": 2048,
+     "input_sha256": "e5749c03132e8d4674550fd7de25ec15e86adb35815aa60f0e71ee1797d2e475"
+    },
+    {
+     "i": 32,
+     "doc_id": "<urn:uuid:2db4ecfc-43a1-440e-affc-80280cfc5674>",
+     "url": "http://sfac.co.kr/skin_2017/product_view.php?part_idx=32&goods_data=aWR4PTExMyZfJnN0YXJ0UGFnZT0wJl8mbGlzdE5vPTQmXyZ0YWJsZT1jc19nb29kcyZfJnBhcnRfaWR4PTMyJl8mc2VhcmNoX2l0ZW09%7C%7C",
+     "n_tokens": 309,
+     "input_sha256": "76ed6948bde645f4e6d49ca37e263b9eeeffe9d5949ef932c4e1082f84887ed7"
+    },
+    {
+     "i": 33,
+     "doc_id": "<urn:uuid:eabb2ab3-334d-4c83-9262-04dded835b31>",
+     "url": "http://rjjckm.icu/a6bkon/953452.html",
+     "n_tokens": 419,
+     "input_sha256": "9786c52396b12b06c3631176766c3a7481d375dc3fbf624fdf591aaf3e239c4e"
+    },
+    {
+     "i": 34,
+     "doc_id": "<urn:uuid:063f465c-e81d-4384-a79b-6139a0bb8686>",
+     "url": "https://trip.pref.kanagawa.jp/ko/destination/narukawa-art-museum/1338",
+     "n_tokens": 210,
+     "input_sha256": "a5e0eb7553f9df29eb7ec4ba440d49f95024861b7d1bccd4b619c8e367283028"
+    },
+    {
+     "i": 35,
+     "doc_id": "<urn:uuid:372836d2-341d-4184-b29b-68e09b76487a>",
+     "url": "http://www.metroseoul.co.kr/news/newsview?newscd=2017061200039",
+     "n_tokens": 861,
+     "input_sha256": "108e9f75f694f641218acd79d6f455c54864f6aa2e67601da4b58bccb6d025ac"
+    },
+    {
+     "i": 36,
+     "doc_id": "<urn:uuid:29a60a6d-2d60-4aed-9e20-577402e6ce80>",
+     "url": "https://shindonga.donga.com/3/all/13/111320/1",
+     "n_tokens": 1231,
+     "input_sha256": "3f2971280c2397809bc0750715b2390d8218fd24fb8baf55ee8e7f78cb527bcc"
+    },
+    {
+     "i": 37,
+     "doc_id": "<urn:uuid:a608b92b-183f-4a6d-990b-d75fed7f82e5>",
+     "url": "http://venus678.com/?bbseGoods=22749&review_idx=46661&review_page=1",
+     "n_tokens": 272,
+     "input_sha256": "45e9e1c3019a5c71440babe35f8abd7515e80f2d1d0c1771258ed82b6a65fa57"
+    },
+    {
+     "i": 38,
+     "doc_id": "<urn:uuid:fec6e7ed-c318-4bc0-b25c-e5a13240e0ac>",
+     "url": "https://daintour.net/bbs/board.php?bo_table=giftshop04&wr_id=208",
+     "n_tokens": 423,
+     "input_sha256": "eb4db492d465560a5e5f2e743e5331f2dfd7f95267fad24cb7ee5d1a871c150a"
+    },
+    {
+     "i": 39,
+     "doc_id": "<urn:uuid:436e6244-236d-42d5-9fe3-2b1670f0ab22>",
+     "url": "http://www.ngonews.kr/118630",
+     "n_tokens": 221,
+     "input_sha256": "a33b0e6f4d52fabcb5e0b75ae1948d77f0f42674a845d9fa8f19018c9746e96f"
+    },
+    {
+     "i": 40,
+     "doc_id": "<urn:uuid:6ff61f5c-54bd-4e41-8b8e-6572260dcd2c>",
+     "url": "https://www.tripadvisor.co.kr/Restaurant_Review-g32859-d509373-Reviews-The_Terrace_at_The_Langham-Pasadena_California.html",
+     "n_tokens": 181,
+     "input_sha256": "12f062e0a568c3aa6c57092b6992f149359cf3b4065425672d3397565fc0fc2e"
+    },
+    {
+     "i": 41,
+     "doc_id": "<urn:uuid:4c3c50d6-c0c0-4543-8f27-38f5525181af>",
+     "url": "https://hugs.fnnews.com/article/202303271806306250",
+     "n_tokens": 201,
+     "input_sha256": "0b69fdaea32ab7b4c8a1241632c281c0b395a4ef94e1d7ce587ac53e26b24623"
+    },
+    {
+     "i": 42,
+     "doc_id": "<urn:uuid:013ddb8b-7f95-47ac-9ac5-7072a5021bad>",
+     "url": "https://www.redhat.com/ko/about/company/leadership/jennifer-dudeck",
+     "n_tokens": 219,
+     "input_sha256": "b07e05f690bfc7fc00a8a637519fb571176e10df020866affe6ede64e3f42ba6"
+    },
+    {
+     "i": 43,
+     "doc_id": "<urn:uuid:b68ebf63-cd01-49f8-bb0a-f256c09afbcc>",
+     "url": "http://www.newstown.co.kr/news/articleView.html?idxno=132839",
+     "n_tokens": 2048,
+     "input_sha256": "dbd261d96eec6a96db428d0e69914d733f81e3f4955fd17970b201c0e295218b"
+    },
+    {
+     "i": 44,
+     "doc_id": "<urn:uuid:5aee3d84-9634-45d9-a9a3-52da7696c227>",
+     "url": "https://www.okvit.com/EN/goods/view?seller_branduid=179975&seller_adminuser=hmc73",
+     "n_tokens": 2048,
+     "input_sha256": "ec9825c4aa33523e14bb6299d15d5305848dbdcf78c40e6f143f6fa9dd232e7f"
+    },
+    {
+     "i": 45,
+     "doc_id": "<urn:uuid:c27c07d3-cd0b-4bdb-976c-e6cf1f1f54d1>",
+     "url": "https://imnews.imbc.com/replay/2022/nw1400/article/6394470_35722.html",
+     "n_tokens": 252,
+     "input_sha256": "1b85cbb6fb19193bbff257c2044138d3c270e640208071ec95ad2a0767119537"
+    },
+    {
+     "i": 46,
+     "doc_id": "<urn:uuid:a802ac89-111d-4a2e-9ac3-fe9684fa4d19>",
+     "url": "http://www.doctorsnews.co.kr/news/articleView.html?idxno=106785",
+     "n_tokens": 1260,
+     "input_sha256": "45a1b46eb9f01020cacbf9c41055b2be42aa097856e5d8b50193aaaa7822f87e"
+    },
+    {
+     "i": 47,
+     "doc_id": "<urn:uuid:2ed06e57-d234-4dc1-a019-7483faea76d5>",
+     "url": "http://www.medical-tribune.co.kr/news/articleList.html?page=6&total=8946&sc_section_code=S1N23&sc_sub_section_code=&sc_serial_code=&sc_area=&sc_level=&sc_article_type=&sc_view_level=&sc_sdate=&sc_edate=&sc_serial_number=&sc_word=&sc_word2=&sc_andor=&sc_order_by=R&view_type=sm",
+     "n_tokens": 2048,
+     "input_sha256": "ac0cacdf26fed76a28a7309bb886222ce66fdd8c18b828731939500d644e9819"
+    },
+    {
+     "i": 48,
+     "doc_id": "<urn:uuid:04870475-0cf5-4e5a-bf9e-640716444a7a>",
+     "url": "http://labpeople.net/data/session/freeboard.php?sm=id604n&%EC%84%B9%EC%8A%A4yadong%E2%9C%93%EC%88%98%EC%9B%90%EC%97%AD%20%EB%A3%B8%EC%82%AC%EB%A1%B1%E2%9C%93%EA%B9%80%EC%B2%9C%EC%B6%9C%EC%9E%A5%EB%A7%88%EC%82%AC%EC%A7%80",
+     "n_tokens": 181,
+     "input_sha256": "546d3697084e7160a5434695cc56b69040d6c02011b384c88b9fac319c88b01a"
+    },
+    {
+     "i": 49,
+     "doc_id": "<urn:uuid:b9566219-224e-42f1-a85f-e5ea2c0807cf>",
+     "url": "http://gamey.kr/Ybi_bbs/bbs_list.php?code=A1&mode=view&idx=2141&PAGE=9",
+     "n_tokens": 389,
+     "input_sha256": "24f88950188e3bfdf26965c1930cade2f1f4b2c1ae5eb3b2c2fd81a575917ab7"
+    },
+    {
+     "i": 50,
+     "doc_id": "<urn:uuid:9ce2b29c-8ee9-482b-9272-baec1e8e5e93>",
+     "url": "https://www.ymca.pe.kr/tag/%EA%B2%B0%ED%98%BC",
+     "n_tokens": 2048,
+     "input_sha256": "1973cf347bc0c2df809571179cb08d9b756d8e3b4db19d72f6e298fbed889709"
+    },
+    {
+     "i": 51,
+     "doc_id": "<urn:uuid:93ce278c-7d63-436b-963d-f052a68fc65d>",
+     "url": "https://www.jobplanet.co.kr/companies/57757",
+     "n_tokens": 302,
+     "input_sha256": "a632751830387c0270bcde00bec69d2d7f8ca572624b86ad9e0b0d5dad2373ad"
+    },
+    {
+     "i": 52,
+     "doc_id": "<urn:uuid:af26498a-d14d-4745-99e1-827ff705c2b8>",
+     "url": "http://www.pedalparts.co.kr/shop/goods/goods_view.php?goodsno=186787469&category=",
+     "n_tokens": 126,
+     "input_sha256": "dd12d1f34364ea9cb7c660a613cef39d395b58d334789c102381faf2ed217d0c"
+    },
+    {
+     "i": 53,
+     "doc_id": "<urn:uuid:5f1c56de-0030-4c14-849a-9017bab0b4d9>",
+     "url": "https://www.airbnb.co.kr/rooms/33902114",
+     "n_tokens": 483,
+     "input_sha256": "ff4ed116f4a4cc6a4c0a4bb0c67f4faa13341495257ade29d6ca081982fb0073"
+    },
+    {
+     "i": 54,
+     "doc_id": "<urn:uuid:07bea210-e2ee-41ef-881d-0112b61db540>",
+     "url": "http://www.tripadvisor.co.kr/Hotel_Review-g255060-d256624-Reviews-Quay_West_Suites_Sydney-Sydney_New_South_Wales.html",
+     "n_tokens": 229,
+     "input_sha256": "96ee35d5b1c430ad662c7d7d38044edfe1a7984ae3c09d9cb6fd642c882d95f2"
+    },
+    {
+     "i": 55,
+     "doc_id": "<urn:uuid:a40c83e5-7a7c-4630-acf4-88dafaa13531>",
+     "url": "https://www.allreport.co.kr/search/detail.asp?sid=sitemap&pk=16040504",
+     "n_tokens": 646,
+     "input_sha256": "8d1e3838d49fe6bcf21a951b1cda65e091752df83a237ac044bf2706198a0e53"
+    },
+    {
+     "i": 56,
+     "doc_id": "<urn:uuid:63927778-f1e9-4932-b094-76f85747d6c4>",
+     "url": "https://pikicast.com/news/entertainment/",
+     "n_tokens": 329,
+     "input_sha256": "838dfefe9eb062550fe606f38bc800e9a99bb31e73869e973019015cc797ea75"
+    },
+    {
+     "i": 57,
+     "doc_id": "<urn:uuid:0b4754ff-4c7e-4ce4-8c08-cc06ed91cbf8>",
+     "url": "http://japankorea.co.kr/shop/item.php?it_id=1513661069",
+     "n_tokens": 313,
+     "input_sha256": "81e724168ce05c43a0ebca8524f0dd215351a99a58b509229df20c3b1a9c3258"
+    },
+    {
+     "i": 58,
+     "doc_id": "<urn:uuid:c2f9d7aa-b5cd-499e-8059-5404ab063384>",
+     "url": "https://kin.naver.com/tag/tagDetail.nhn?tag=%EC%95%84%ED%81%AC%EC%84%9C%EB%B0%94%EC%9D%B4%EB%B2%8C%EC%9D%B4%EB%B3%BC%EB%B8%8C%EB%93%9C%EB%AA%A8%EB%93%9C&listType=answer",
+     "n_tokens": 542,
+     "input_sha256": "d820d52016fdd232887a0b19f5b7a683a2ffce70e25977ce8343b2165a2a4e85"
+    },
+    {
+     "i": 59,
+     "doc_id": "<urn:uuid:81be8a77-da04-44dc-b89e-df9fed4e1e2e>",
+     "url": "https://compareprivateplanes.com/ko/articles/sustainable-aviation-fuel-saf-everything-you-need-to-know",
+     "n_tokens": 2048,
+     "input_sha256": "5cf580ec1557b4a99d54ba29b3222643638bbba04ee41532c99ae3a154c03983"
+    },
+    {
+     "i": 60,
+     "doc_id": "<urn:uuid:92e8e5a7-a4ec-4524-a8e8-bd57b80a65bc>",
+     "url": "https://windows789.com/ko/windows-11-10%EC%9A%A9-%EC%B5%9C%EA%B3%A0%EC%9D%98-%EB%AC%B4%EB%A3%8C-%ED%9C%B4%EB%8C%80%EC%9A%A9-%EC%8A%A4%ED%81%AC%EB%A6%B0-%EB%A0%88%EC%BD%94%EB%8D%94-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4",
+     "n_tokens": 1261,
+     "input_sha256": "e9759ca97dca22f18d310f3b57d69a04461f5f2ebcfe5c29752ec51615fcb7a4"
+    },
+    {
+     "i": 61,
+     "doc_id": "<urn:uuid:8b78772c-25ec-4141-907d-3f7b25bee468>",
+     "url": "http://news.einfomax.co.kr/news/articleView.html?idxno=4048259",
+     "n_tokens": 258,
+     "input_sha256": "b6351e9bd6b645a60cedb64c73a6e378f84279a4df20309bd05323283fda8466"
+    },
+    {
+     "i": 62,
+     "doc_id": "<urn:uuid:e25254ef-c7f4-41fb-b590-dd5b8682d904>",
+     "url": "http://www.younsung.com/sub/sub1_01.php?device=mobile",
+     "n_tokens": 247,
+     "input_sha256": "a23720e5ecf719ce24f19b6de8139c0608eb485b2e2c9ffc00105b5e7f063d5a"
+    },
+    {
+     "i": 63,
+     "doc_id": "<urn:uuid:b151f336-795b-487f-8dc3-8af8de70bb2f>",
+     "url": "https://www.sarangbang.or.kr/writing/2671",
+     "n_tokens": 955,
+     "input_sha256": "6c7849e02cb6e74768f72c24a2a8178e2bee039ebbb2555d101962ed60dd4f18"
+    }
+   ]
+  },
+  "EW": {
+   "n_docs": 64,
+   "n_tokens": 48921,
+   "docs": [
+    {
+     "i": 0,
+     "doc_id": "wikitext2_train/0558:Henry of Grosmont , 1st Duke of Lancaster",
+     "n_tokens": 892,
+     "input_sha256": "87c97e83e0864906ab64e38af3fbb6ab38dc3699178265fde061aa4e9e27dd96"
+    },
+    {
+     "i": 1,
+     "doc_id": "wikitext2_train/0118:Sandwich Day",
+     "n_tokens": 198,
+     "input_sha256": "0edde3724202486a97c1c275899601c2a6add181f3e9194f6645efad2639ebe2"
+    },
+    {
+     "i": 2,
+     "doc_id": "wikitext2_train/0158:U2 concert in Sarajevo",
+     "n_tokens": 885,
+     "input_sha256": "955f95cb58173704d4c390c24191773cc48fca8df12864f685f2aac5f2286779"
+    },
+    {
+     "i": 3,
+     "doc_id": "wikitext2_train/0481:Aerith Gainsborough",
+     "n_tokens": 2048,
+     "input_sha256": "34ee34008327c1b16a4913e27ca9b9e4e8ab8dedba6caac82607b2966018a54c"
+    },
+    {
+     "i": 4,
+     "doc_id": "wikitext2_train/0570:Iguanodon",
+     "n_tokens": 206,
+     "input_sha256": "629ddc2c7a384c77b6943ba23f99017ba8e95ca10cb128c8402fba44de38f876"
+    },
+    {
+     "i": 5,
+     "doc_id": "wikitext2_train/0317:Sclerodermatineae",
+     "n_tokens": 199,
+     "input_sha256": "caf0573c2bf4219d0a8b016963dc763e6aa6acd38bc3f0b09e0345192163b2e5"
+    },
+    {
+     "i": 6,
+     "doc_id": "wikitext2_train/0145:Bart vs. Australia",
+     "n_tokens": 1778,
+     "input_sha256": "a856303620091dcc5cb54d06779b4cdc2fffc7dac2e5d08fd2e87b1eb42fa417"
+    },
+    {
+     "i": 7,
+     "doc_id": "wikitext2_train/0200:Hi , Infidelity",
+     "n_tokens": 383,
+     "input_sha256": "d7e6f5ca6d938cd4762e12df416aeb3aa2bd7c57a281cb58eb699475ba9b19dc"
+    },
+    {
+     "i": 8,
+     "doc_id": "wikitext2_train/0003:Gambia women 's national football team",
+     "n_tokens": 300,
+     "input_sha256": "ebf26831622ce2f5d2c559bfd042679be570d30bc3d198d9951b0100e49a8f18"
+    },
+    {
+     "i": 9,
+     "doc_id": "wikitext2_train/0348:Xenon",
+     "n_tokens": 616,
+     "input_sha256": "4dfa431a91131179b6a16516680fd8affb6d47b02d05c9d7576a1349be02fe46"
+    },
+    {
+     "i": 10,
+     "doc_id": "wikitext2_train/0217:Crash Boom Bang !",
+     "n_tokens": 2048,
+     "input_sha256": "470ebaec8b3e92450e02f0d207e27373fb2a98c2a73ad034ecede7ae37324bbf"
+    },
+    {
+     "i": 11,
+     "doc_id": "wikitext2_train/0065:Portuguese ironclad Vasco da Gama",
+     "n_tokens": 373,
+     "input_sha256": "1d6ccfdb8a16fbf5ea9de9dca81037658d794bbf717b92323c7b27ad278653f6"
+    },
+    {
+     "i": 12,
+     "doc_id": "wikitext2_train/0434:A Month in the Country ( film )",
+     "n_tokens": 564,
+     "input_sha256": "9855e74f4b2102369b28a9312f2b2f9a0c61dbde320a48196678bcf6204f47c4"
+    },
+    {
+     "i": 13,
+     "doc_id": "wikitext2_train/0204:Super Mario Land",
+     "n_tokens": 840,
+     "input_sha256": "f44e6d31e29c880435487fdede3d675c6a01f3e851f0bcdddaffe84c15360f5b"
+    },
+    {
+     "i": 14,
+     "doc_id": "wikitext2_train/0295:Stephanolepis cirrhifer",
+     "n_tokens": 281,
+     "input_sha256": "b82493687f489338230f6d6e6718fcaf5a1ef4479045ddffa0ea4e51ed0b50b9"
+    },
+    {
+     "i": 15,
+     "doc_id": "wikitext2_train/0480:History of Bradford City A.F.C.",
+     "n_tokens": 232,
+     "input_sha256": "9f76ee95d03804611f102fcd62f89be6a3bbdf6a8c05097f8d6088879792de36"
+    },
+    {
+     "i": 16,
+     "doc_id": "wikitext2_train/0254:1981 European Cup Final",
+     "n_tokens": 378,
+     "input_sha256": "ea43728979693a1ef656a50bf833b907b01a5cb794a6f7bdb987bea743c63ba1"
+    },
+    {
+     "i": 17,
+     "doc_id": "wikitext2_train/0261:Dover Athletic F.C.",
+     "n_tokens": 2048,
+     "input_sha256": "41956af3255e2f2f7ee6b37e62228f5061e4bf2ef865d1148d1e1ef59aa80773"
+    },
+    {
+     "i": 18,
+     "doc_id": "wikitext2_train/0099:New Year 's Eve ( Up All Night )",
+     "n_tokens": 216,
+     "input_sha256": "551a51213295253b1baed149d9684d0d3e915c943deffc4f11a7661b6d7c844f"
+    },
+    {
+     "i": 19,
+     "doc_id": "wikitext2_train/0102:The Crab with the Golden Claws",
+     "n_tokens": 254,
+     "input_sha256": "73c68d0da0a815ba3385e14a8839d3fd07ec4d0c91ce6efbb137ccf1d5b48256"
+    },
+    {
+     "i": 20,
+     "doc_id": "wikitext2_train/0370:Tropical Storm Jose ( 2005 )",
+     "n_tokens": 255,
+     "input_sha256": "34b525ca62ae2501427f881c81dbc2b6559fc2f3c58b80ea4201f1fe14a41673"
+    },
+    {
+     "i": 21,
+     "doc_id": "wikitext2_train/0422:Comair Flight 5191",
+     "n_tokens": 2048,
+     "input_sha256": "bde9f322df03c12a16c21efebb0d48b731f84e20209fd3bb228d07e60dfe431e"
+    },
+    {
+     "i": 22,
+     "doc_id": "wikitext2_train/0410:The Dreamscape",
+     "n_tokens": 2048,
+     "input_sha256": "ae14bc5ce39dc6c2bd4887c969a9a65d377c8bbf5b59c2c6309bf3a2f28b25ca"
+    },
+    {
+     "i": 23,
+     "doc_id": "wikitext2_train/0371:Norsk Spisevognselskap",
+     "n_tokens": 1340,
+     "input_sha256": "6dd9469bf3c2b1f4769ef1e8f02ffcd5adf96d211ba4991a50a67794a517f4b8"
+    },
+    {
+     "i": 24,
+     "doc_id": "wikitext2_train/0272:Banksia violacea",
+     "n_tokens": 854,
+     "input_sha256": "ae5034fe6a6e7514821168da8a879066fc702e13751b5a20f5676a66601fb30f"
+    },
+    {
+     "i": 25,
+     "doc_id": "wikitext2_train/0525:Awakening ( Star Trek : Enterprise )",
+     "n_tokens": 273,
+     "input_sha256": "7eb3994c1c76cd7cafae26c2e63a4b5773379cdf5ff2163a3d54817e8d0c408b"
+    },
+    {
+     "i": 26,
+     "doc_id": "wikitext2_train/0445:Cyclone Graham",
+     "n_tokens": 794,
+     "input_sha256": "3b0ed73458daf423df559e286da94a4efb3582eb4aeffd3b4eb11468ff725cbe"
+    },
+    {
+     "i": 27,
+     "doc_id": "wikitext2_train/0187:M @-@ 114 ( Michigan highway )",
+     "n_tokens": 401,
+     "input_sha256": "4d966d886a7ef808bedbc0fdafb9cd54c855914b2382fd9b174ffc33cba6d16a"
+    },
+    {
+     "i": 28,
+     "doc_id": "wikitext2_train/0211:Tommy Lawton",
+     "n_tokens": 156,
+     "input_sha256": "c6f33c3338134afcf2c4f4c9e5f8f16be122aee4be79d0da632e2f5549e27b51"
+    },
+    {
+     "i": 29,
+     "doc_id": "wikitext2_train/0444:History of artificial intelligence",
+     "n_tokens": 1210,
+     "input_sha256": "66ac2bd51548f4beeafc79f0dc97c5b2cead6a201f79a2716bf355dd7ba3c93e"
+    },
+    {
+     "i": 30,
+     "doc_id": "wikitext2_train/0283:Something Borrowed ( Torchwood )",
+     "n_tokens": 195,
+     "input_sha256": "4b9a7739c5f3f13c87c83e8ab031e88b878aa4d38be3526481a432cb006afadb"
+    },
+    {
+     "i": 31,
+     "doc_id": "wikitext2_train/0609:Partington",
+     "n_tokens": 2048,
+     "input_sha256": "44ccf382989a37fec77d0ec80de97b0a8a0d212f5320cef3555a23d33b9dcf6b"
+    },
+    {
+     "i": 32,
+     "doc_id": "wikitext2_train/0114:Architecture of the Song dynasty",
+     "n_tokens": 309,
+     "input_sha256": "e4d56aca857b194b75ad31a8fb10df2ae47062c330620c2431a32b6b59badb09"
+    },
+    {
+     "i": 33,
+     "doc_id": "wikitext2_train/0473:Flash Gordon Strange Adventure Magazine",
+     "n_tokens": 419,
+     "input_sha256": "bb8bf26da131f0d14081992579f7215e6a66033325593a0d762731037394fce3"
+    },
+    {
+     "i": 34,
+     "doc_id": "wikitext2_train/0582:Wales national rugby union team",
+     "n_tokens": 210,
+     "input_sha256": "1392b1125a53694c6a42081854582f73da6dd105081428d0e50abea7ca217222"
+    },
+    {
+     "i": 35,
+     "doc_id": "wikitext2_train/0617:Wilhelm Busch",
+     "n_tokens": 861,
+     "input_sha256": "666f4e84b2b3e2a5649e43d9e0e639313cbd28ee6934b332787e41128b46eb4d"
+    },
+    {
+     "i": 36,
+     "doc_id": "wikitext2_train/0513:Inocybe praetervisa",
+     "n_tokens": 1231,
+     "input_sha256": "4528e0fe50080834ddb366be31c16551cc8c316c401fbb7b3d8ab0df3f5d207b"
+    },
+    {
+     "i": 37,
+     "doc_id": "wikitext2_train/0539:Bodyline",
+     "n_tokens": 272,
+     "input_sha256": "f6e689a948813ec752678dca96165e9b461dbc522cafeaba031f08bc45b23153"
+    },
+    {
+     "i": 38,
+     "doc_id": "wikitext2_train/0050:Saprang Kalayanamitr",
+     "n_tokens": 423,
+     "input_sha256": "afb203a6ba63fbac99449f894449d87c57f7ddee83ca8578bf06ce7c9819264a"
+    },
+    {
+     "i": 39,
+     "doc_id": "wikitext2_train/0128:Curtis Woodhouse",
+     "n_tokens": 221,
+     "input_sha256": "f430becfa040969de8a978fb9a3ffb6dc01eeed60532975902d5aa418d34dba4"
+    },
+    {
+     "i": 40,
+     "doc_id": "wikitext2_train/0580:Ghost in the Shell : Stand Alone Complex - Solid State Society",
+     "n_tokens": 181,
+     "input_sha256": "8259b53aea03ada8423d92268124b43ec2c340059208b3abfddf53bd4ee7666c"
+    },
+    {
+     "i": 41,
+     "doc_id": "wikitext2_train/0614:Mozambican War of Independence",
+     "n_tokens": 201,
+     "input_sha256": "3c1b5a3d5c44b0258e700e32dbae94398854dd9b74e9a2cde757f5810fc70b47"
+    },
+    {
+     "i": 42,
+     "doc_id": "wikitext2_train/0063:Art Ross",
+     "n_tokens": 219,
+     "input_sha256": "f67d69157bbbc8798db6c791df80e09f82eba8483d0c8299db80f75b67934dac"
+    },
+    {
+     "i": 43,
+     "doc_id": "wikitext2_train/0542:Mothers of the Disappeared",
+     "n_tokens": 2048,
+     "input_sha256": "4e4ce2ff73b08ffda715251f7fede4d429cca05adcc236e48547086c9188cecc"
+    },
+    {
+     "i": 44,
+     "doc_id": "wikitext2_train/0486:Mitsuyo Maeda",
+     "n_tokens": 2048,
+     "input_sha256": "1bafd2e97705d94c9339d91acb6e42c20db738b6f7c18587c40fea8b0b72ea90"
+    },
+    {
+     "i": 45,
+     "doc_id": "wikitext2_train/0067:Livin ' the Dream",
+     "n_tokens": 252,
+     "input_sha256": "3c2f2d45b03bdfe55e02847ce97cc9ed4aacf58e1d45a28fa50ef97683624c0c"
+    },
+    {
+     "i": 46,
+     "doc_id": "wikitext2_train/0446:Languedoc @-@ Roussillon wine",
+     "n_tokens": 1260,
+     "input_sha256": "c19edf3206be398ce360f1b38771bbcd583bb3e9e37a57a0453a1131d5ea00b8"
+    },
+    {
+     "i": 47,
+     "doc_id": "wikitext2_train/0038:Michael Jordan",
+     "n_tokens": 2048,
+     "input_sha256": "bf6a6cac3fd9340c17ca8ec1947a0354e2da733a4074de9d2ee2f24ee4c078d8"
+    },
+    {
+     "i": 48,
+     "doc_id": "wikitext2_train/0402:New York State Route 164",
+     "n_tokens": 181,
+     "input_sha256": "0f4374519380cf78c2356558c1c0919e81f55f5b1f645b15ac1729941664e9cc"
+    },
+    {
+     "i": 49,
+     "doc_id": "wikitext2_train/0458:President Evil",
+     "n_tokens": 389,
+     "input_sha256": "8362d1bc0a6156578fa3a1892f016f4f36f3633fd21197872db61be216d38179"
+    },
+    {
+     "i": 50,
+     "doc_id": "wikitext2_train/0358:Hoover Dam",
+     "n_tokens": 2048,
+     "input_sha256": "2e0b2cbbd8459950e85c9203dfcf62412335d43ef30d7931a670d7f294cb2ac5"
+    },
+    {
+     "i": 51,
+     "doc_id": "wikitext2_train/0085:Leanne Del Toso",
+     "n_tokens": 302,
+     "input_sha256": "4210f618d10e57efd2bd895beb9246c53fed2af06ec31bec5c5985ecb879916d"
+    },
+    {
+     "i": 52,
+     "doc_id": "wikitext2_train/0527:Maryland Route 194",
+     "n_tokens": 126,
+     "input_sha256": "ed8d8aa7423fed750c4b323835bd35a51f9b5aff050e5594d9f44aa4e4d47784"
+    },
+    {
+     "i": 53,
+     "doc_id": "wikitext2_train/0192:California State Route 243",
+     "n_tokens": 483,
+     "input_sha256": "62fdaa192b45c065b7b3fbabbe1e559db3b918b4110f9331229be53ccacd31c1"
+    },
+    {
+     "i": 54,
+     "doc_id": "wikitext2_train/0281:History of Braathens SAFE ( 1946 – 93 )",
+     "n_tokens": 229,
+     "input_sha256": "89617763b77812f0de9f3a87101b53641dee5bd2a2b52dfc05469e680308619c"
+    },
+    {
+     "i": 55,
+     "doc_id": "wikitext2_train/0409:Don 't Take It Personally , Babe , It Just Ain 't Your Story",
+     "n_tokens": 646,
+     "input_sha256": "ce491140d791d3e807c6a4cdc622c8d0587b323309a89af91d48c26f841a4584"
+    },
+    {
+     "i": 56,
+     "doc_id": "wikitext2_train/0116:Fastra II",
+     "n_tokens": 329,
+     "input_sha256": "28b49b9830ef4102a8f73786fd4a0e1b92a53606b89a1786846b05af94ab8844"
+    },
+    {
+     "i": 57,
+     "doc_id": "wikitext2_train/0443:HMS Comet ( H00 )",
+     "n_tokens": 313,
+     "input_sha256": "bfcf72974bb0d2038d66f52e8020fa7953b0ae3502b2e763d2c9ff2fd522b708"
+    },
+    {
+     "i": 58,
+     "doc_id": "wikitext2_train/0041:SMS Markgraf",
+     "n_tokens": 542,
+     "input_sha256": "97ae6dff947b631512ca0c29f7ead04873ccb3214e47bb713c6263a207fb7910"
+    },
+    {
+     "i": 59,
+     "doc_id": "wikitext2_train/0549:10 @.@ 6 ° compared to 7 ° for Mercury and 17 ° for Pluto ) and moderately eccentric ( e",
+     "n_tokens": 2048,
+     "input_sha256": "d007ccfc6134a9f7983955c823e29d316ebebd09897b6fcb7e4a248738b3096f"
+    },
+    {
+     "i": 60,
+     "doc_id": "wikitext2_train/0002:Cicely Mary Barker",
+     "n_tokens": 1261,
+     "input_sha256": "5c18b18a9fd05e29e11803e9c017e073ddf0dc4ca00fd53070e981e48ffd7aed"
+    },
+    {
+     "i": 61,
+     "doc_id": "wikitext2_train/0556:Michelle Rzepecki",
+     "n_tokens": 258,
+     "input_sha256": "9f2e4b2def9fc117febae8a20d389081e010671e75d8263fef2efeb731e07aba"
+    },
+    {
+     "i": 62,
+     "doc_id": "wikitext2_train/0241:No result , Pts",
+     "n_tokens": 247,
+     "input_sha256": "2ce7d8a60ea7ba6fa5f2f318d74ef88b5528ef3c9e3ef2c10f038f00e6a1939d"
+    },
+    {
+     "i": 63,
+     "doc_id": "wikitext2_train/0051:Grammy Award for Best Concept Music Video",
+     "n_tokens": 955,
+     "input_sha256": "2c1e324bf94c1ea184f3cbd761f7d4ce24b4f1d4b7d94d9c966e399e53e34060"
+    }
+   ]
+  }
+ }
+}

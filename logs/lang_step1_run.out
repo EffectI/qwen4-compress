@@ -1,0 +1,2 @@
+저장: results/lang/step1_counts.npz {'KW': (64, 40, 256), 'KN': (64, 40, 256), 'EW': (64, 40, 256)}
+로그: /home/data/qwen4-compression/logs/expert_usage_lang_step1_20261224_143345.log
