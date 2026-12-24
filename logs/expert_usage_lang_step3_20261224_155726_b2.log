@@ -1,0 +1,461 @@
+# 2026-12-24 16:18:02 lang_step3 회차 2: tha_Thai yor_Latn rus_Cyrl war_Latn lao_Laoo est_Latn nno_Latn kor_Hang ukr_Cyrl zho_Hans
+# model /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf
+# /home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats, 입력 100개, --ms-chunk 2048
+0.00.668.089 W model has unused tensor blk.40.hc_attn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.668.096 W model has unused tensor blk.40.hc_attn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.668.106 W model has unused tensor blk.40.hc_attn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.668.133 W model has unused tensor blk.40.hc_ffn_norm.weight (size = 32768 bytes) -- ignoring
+0.00.668.135 W model has unused tensor blk.40.hc_ffn_up.weight (size = 1441792 bytes) -- ignoring
+0.00.668.144 W model has unused tensor blk.40.hc_ffn_down_inject.weight (size = 1464320 bytes) -- ignoring
+0.00.668.181 W model has unused tensor blk.40.attn_q.weight (size = 11534336 bytes) -- ignoring
+0.00.668.190 W model has unused tensor blk.40.attn_k.weight (size = 720896 bytes) -- ignoring
+0.00.668.199 W model has unused tensor blk.40.attn_v.weight (size = 720896 bytes) -- ignoring
+0.00.668.212 W model has unused tensor blk.40.attn_output.weight (size = 5767168 bytes) -- ignoring
+0.00.668.221 W model has unused tensor blk.40.attn_q_norm.weight (size = 1024 bytes) -- ignoring
+0.00.668.223 W model has unused tensor blk.40.attn_k_norm.weight (size = 1024 bytes) -- ignoring
+0.00.668.225 W model has unused tensor blk.40.indexer.q_proj.weight (size = 2097152 bytes) -- ignoring
+0.00.668.235 W model has unused tensor blk.40.indexer.k_proj.weight (size = 524288 bytes) -- ignoring
+0.00.668.244 W model has unused tensor blk.40.indexer.q_norm.weight (size = 512 bytes) -- ignoring
+0.00.668.246 W model has unused tensor blk.40.indexer.k_norm.weight (size = 512 bytes) -- ignoring
+0.00.668.248 W model has unused tensor blk.40.ffn_gate_inp.weight (size = 2097152 bytes) -- ignoring
+0.00.668.257 W model has unused tensor blk.40.ffn_down_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.668.276 W model has unused tensor blk.40.ffn_gate_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.668.285 W model has unused tensor blk.40.ffn_up_exps.weight (size = 184549376 bytes) -- ignoring
+0.00.668.294 W model has unused tensor blk.40.ffn_gate_inp_shexp.weight (size = 8192 bytes) -- ignoring
+0.00.668.304 W model has unused tensor blk.40.ffn_gate_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.668.313 W model has unused tensor blk.40.ffn_up_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.668.323 W model has unused tensor blk.40.ffn_down_shexp.weight (size = 720896 bytes) -- ignoring
+0.00.668.332 W model has unused tensor blk.40.nextn.eh_proj.weight (size = 5767168 bytes) -- ignoring
+0.00.668.342 W model has unused tensor blk.40.nextn.enorm.weight (size = 8192 bytes) -- ignoring
+0.00.668.344 W model has unused tensor blk.40.nextn.hnorm.weight (size = 32768 bytes) -- ignoring
+0.00.668.347 W model has unused tensor blk.40.nextn.hc_head_norm.weight (size = 32768 bytes) -- ignoring
+0.00.668.349 W model has unused tensor blk.40.nextn.hc_head_down.weight (size = 1441792 bytes) -- ignoring
+0.00.668.359 W model has unused tensor blk.40.nextn.hc_head_up.weight (size = 1441792 bytes) -- ignoring
+0.08.841.891 I cmn          init: llama threadpool init, n_threads = 20
+0.08.841.929 I moe-stats: arch=qwen4exp block_count=41 nextn=1 -> n_layer=40 n_expert=256 n_used=8 add_bos=0
+0.08.852.071 I moe-stats: group tha_Thai_0 (calib/data/lang_step3/tha_Thai_0.jsonl) 29 sequences
+0.12.690.477 I moe-stats: tha_Thai_0 20/29 seq, 2594 tok, 3.8 s, 676 tok/s
+0.14.088.998 I moe-stats: tha_Thai_0 29/29 seq, 3648 tok, 5.2 s, 697 tok/s
+0.14.096.796 I moe-stats: group tha_Thai_0 done: 3648 tokens in 5.2 s
+0.14.107.501 I moe-stats: group tha_Thai_1 (calib/data/lang_step3/tha_Thai_1.jsonl) 28 sequences
+0.17.255.533 I moe-stats: tha_Thai_1 20/28 seq, 2391 tok, 3.1 s, 760 tok/s
+0.18.403.668 I moe-stats: tha_Thai_1 28/28 seq, 3225 tok, 4.3 s, 751 tok/s
+0.18.410.699 I moe-stats: group tha_Thai_1 done: 3225 tokens in 4.3 s
+0.18.421.341 I moe-stats: group tha_Thai_2 (calib/data/lang_step3/tha_Thai_2.jsonl) 28 sequences
+0.21.473.238 I moe-stats: tha_Thai_2 20/28 seq, 2294 tok, 3.1 s, 752 tok/s
+0.22.697.491 I moe-stats: tha_Thai_2 28/28 seq, 3219 tok, 4.3 s, 753 tok/s
+0.22.704.219 I moe-stats: group tha_Thai_2 done: 3219 tokens in 4.3 s
+0.22.715.772 I moe-stats: group tha_Thai_3 (calib/data/lang_step3/tha_Thai_3.jsonl) 28 sequences
+0.26.065.252 I moe-stats: tha_Thai_3 20/28 seq, 2620 tok, 3.3 s, 782 tok/s
+0.27.321.436 I moe-stats: tha_Thai_3 28/28 seq, 3577 tok, 4.6 s, 777 tok/s
+0.27.327.025 I moe-stats: group tha_Thai_3 done: 3577 tokens in 4.6 s
+0.27.337.204 I moe-stats: group tha_Thai_4 (calib/data/lang_step3/tha_Thai_4.jsonl) 28 sequences
+0.30.166.738 I moe-stats: tha_Thai_4 20/28 seq, 2024 tok, 2.8 s, 715 tok/s
+0.31.330.811 I moe-stats: tha_Thai_4 28/28 seq, 2861 tok, 4.0 s, 716 tok/s
+0.31.336.888 I moe-stats: group tha_Thai_4 done: 2861 tokens in 4.0 s
+0.31.347.089 I moe-stats: group tha_Thai_5 (calib/data/lang_step3/tha_Thai_5.jsonl) 28 sequences
+0.34.292.477 I moe-stats: tha_Thai_5 20/28 seq, 2151 tok, 2.9 s, 730 tok/s
+0.35.468.916 I moe-stats: tha_Thai_5 28/28 seq, 3017 tok, 4.1 s, 732 tok/s
+0.35.474.291 I moe-stats: group tha_Thai_5 done: 3017 tokens in 4.1 s
+0.35.484.617 I moe-stats: group tha_Thai_6 (calib/data/lang_step3/tha_Thai_6.jsonl) 28 sequences
+0.38.462.207 I moe-stats: tha_Thai_6 20/28 seq, 2212 tok, 3.0 s, 743 tok/s
+0.39.662.129 I moe-stats: tha_Thai_6 28/28 seq, 3115 tok, 4.2 s, 746 tok/s
+0.39.667.638 I moe-stats: group tha_Thai_6 done: 3115 tokens in 4.2 s
+0.39.677.823 I moe-stats: group tha_Thai_7 (calib/data/lang_step3/tha_Thai_7.jsonl) 28 sequences
+0.42.561.484 I moe-stats: tha_Thai_7 20/28 seq, 2107 tok, 2.9 s, 731 tok/s
+0.43.814.876 I moe-stats: tha_Thai_7 28/28 seq, 3068 tok, 4.1 s, 742 tok/s
+0.43.820.899 I moe-stats: group tha_Thai_7 done: 3068 tokens in 4.1 s
+0.43.831.497 I moe-stats: group tha_Thai_8 (calib/data/lang_step3/tha_Thai_8.jsonl) 28 sequences
+0.46.781.845 I moe-stats: tha_Thai_8 20/28 seq, 2145 tok, 3.0 s, 727 tok/s
+0.48.005.931 I moe-stats: tha_Thai_8 28/28 seq, 3078 tok, 4.2 s, 737 tok/s
+0.48.011.991 I moe-stats: group tha_Thai_8 done: 3078 tokens in 4.2 s
+0.48.022.722 I moe-stats: group tha_Thai_9 (calib/data/lang_step3/tha_Thai_9.jsonl) 28 sequences
+0.51.407.606 I moe-stats: tha_Thai_9 20/28 seq, 2389 tok, 3.4 s, 706 tok/s
+0.52.521.149 I moe-stats: tha_Thai_9 28/28 seq, 3198 tok, 4.5 s, 711 tok/s
+0.52.526.956 I moe-stats: group tha_Thai_9 done: 3198 tokens in 4.5 s
+0.52.532.619 I moe-stats: group yor_Latn_0 (calib/data/lang_step3/yor_Latn_0.jsonl) 29 sequences
+0.58.077.470 I moe-stats: yor_Latn_0 20/29 seq, 5150 tok, 5.5 s, 929 tok/s
+1.00.542.010 I moe-stats: yor_Latn_0 29/29 seq, 7556 tok, 8.0 s, 943 tok/s
+1.00.549.765 I moe-stats: group yor_Latn_0 done: 7556 tokens in 8.0 s
+1.00.555.225 I moe-stats: group yor_Latn_1 (calib/data/lang_step3/yor_Latn_1.jsonl) 28 sequences
+1.05.792.638 I moe-stats: yor_Latn_1 20/28 seq, 4933 tok, 5.2 s, 942 tok/s
+1.07.836.732 I moe-stats: yor_Latn_1 28/28 seq, 6847 tok, 7.3 s, 940 tok/s
+1.07.845.242 I moe-stats: group yor_Latn_1 done: 6847 tokens in 7.3 s
+1.07.850.659 I moe-stats: group yor_Latn_2 (calib/data/lang_step3/yor_Latn_2.jsonl) 28 sequences
+1.13.280.909 I moe-stats: yor_Latn_2 20/28 seq, 4931 tok, 5.4 s, 908 tok/s
+1.15.374.098 I moe-stats: yor_Latn_2 28/28 seq, 6972 tok, 7.5 s, 927 tok/s
+1.15.383.513 I moe-stats: group yor_Latn_2 done: 6972 tokens in 7.5 s
+1.15.389.077 I moe-stats: group yor_Latn_3 (calib/data/lang_step3/yor_Latn_3.jsonl) 28 sequences
+1.21.360.990 I moe-stats: yor_Latn_3 20/28 seq, 5466 tok, 6.0 s, 915 tok/s
+1.23.615.333 I moe-stats: yor_Latn_3 28/28 seq, 7657 tok, 8.2 s, 931 tok/s
+1.23.623.035 I moe-stats: group yor_Latn_3 done: 7657 tokens in 8.2 s
+1.23.628.096 I moe-stats: group yor_Latn_4 (calib/data/lang_step3/yor_Latn_4.jsonl) 28 sequences
+1.28.298.038 I moe-stats: yor_Latn_4 20/28 seq, 4235 tok, 4.7 s, 907 tok/s
+1.30.297.909 I moe-stats: yor_Latn_4 28/28 seq, 6131 tok, 6.7 s, 919 tok/s
+1.30.305.602 I moe-stats: group yor_Latn_4 done: 6131 tokens in 6.7 s
+1.30.311.015 I moe-stats: group yor_Latn_5 (calib/data/lang_step3/yor_Latn_5.jsonl) 28 sequences
+1.35.317.642 I moe-stats: yor_Latn_5 20/28 seq, 4653 tok, 5.0 s, 929 tok/s
+1.37.476.498 I moe-stats: yor_Latn_5 28/28 seq, 6690 tok, 7.2 s, 934 tok/s
+1.37.483.793 I moe-stats: group yor_Latn_5 done: 6690 tokens in 7.2 s
+1.37.489.268 I moe-stats: group yor_Latn_6 (calib/data/lang_step3/yor_Latn_6.jsonl) 28 sequences
+1.42.750.597 I moe-stats: yor_Latn_6 20/28 seq, 4967 tok, 5.3 s, 944 tok/s
+1.44.862.290 I moe-stats: yor_Latn_6 28/28 seq, 6941 tok, 7.4 s, 941 tok/s
+1.44.869.549 I moe-stats: group yor_Latn_6 done: 6941 tokens in 7.4 s
+1.44.874.980 I moe-stats: group yor_Latn_7 (calib/data/lang_step3/yor_Latn_7.jsonl) 28 sequences
+1.49.826.968 I moe-stats: yor_Latn_7 20/28 seq, 4599 tok, 5.0 s, 929 tok/s
+1.51.944.565 I moe-stats: yor_Latn_7 28/28 seq, 6597 tok, 7.1 s, 933 tok/s
+1.51.951.332 I moe-stats: group yor_Latn_7 done: 6597 tokens in 7.1 s
+1.51.956.671 I moe-stats: group yor_Latn_8 (calib/data/lang_step3/yor_Latn_8.jsonl) 28 sequences
+1.57.157.705 I moe-stats: yor_Latn_8 20/28 seq, 4844 tok, 5.2 s, 931 tok/s
+1.59.331.207 I moe-stats: yor_Latn_8 28/28 seq, 6922 tok, 7.4 s, 939 tok/s
+1.59.338.638 I moe-stats: group yor_Latn_8 done: 6922 tokens in 7.4 s
+1.59.343.945 I moe-stats: group yor_Latn_9 (calib/data/lang_step3/yor_Latn_9.jsonl) 28 sequences
+2.04.969.655 I moe-stats: yor_Latn_9 20/28 seq, 5044 tok, 5.6 s, 897 tok/s
+2.07.012.805 I moe-stats: yor_Latn_9 28/28 seq, 6949 tok, 7.7 s, 906 tok/s
+2.07.020.818 I moe-stats: group yor_Latn_9 done: 6949 tokens in 7.7 s
+2.07.027.847 I moe-stats: group rus_Cyrl_0 (calib/data/lang_step3/rus_Cyrl_0.jsonl) 29 sequences
+2.10.609.388 I moe-stats: rus_Cyrl_0 20/29 seq, 2892 tok, 3.6 s, 807 tok/s
+2.12.195.403 I moe-stats: rus_Cyrl_0 29/29 seq, 4155 tok, 5.2 s, 804 tok/s
+2.12.201.651 I moe-stats: group rus_Cyrl_0 done: 4155 tokens in 5.2 s
+2.12.208.289 I moe-stats: group rus_Cyrl_1 (calib/data/lang_step3/rus_Cyrl_1.jsonl) 28 sequences
+2.15.674.132 I moe-stats: rus_Cyrl_1 20/28 seq, 2746 tok, 3.5 s, 792 tok/s
+2.16.974.285 I moe-stats: rus_Cyrl_1 28/28 seq, 3753 tok, 4.8 s, 787 tok/s
+2.16.981.189 I moe-stats: group rus_Cyrl_1 done: 3753 tokens in 4.8 s
+2.16.987.744 I moe-stats: group rus_Cyrl_2 (calib/data/lang_step3/rus_Cyrl_2.jsonl) 28 sequences
+2.20.355.500 I moe-stats: rus_Cyrl_2 20/28 seq, 2672 tok, 3.4 s, 793 tok/s
+2.21.670.331 I moe-stats: rus_Cyrl_2 28/28 seq, 3709 tok, 4.7 s, 792 tok/s
+2.21.677.395 I moe-stats: group rus_Cyrl_2 done: 3709 tokens in 4.7 s
+2.21.684.032 I moe-stats: group rus_Cyrl_3 (calib/data/lang_step3/rus_Cyrl_3.jsonl) 28 sequences
+2.25.237.434 I moe-stats: rus_Cyrl_3 20/28 seq, 2898 tok, 3.6 s, 816 tok/s
+2.26.713.717 I moe-stats: rus_Cyrl_3 28/28 seq, 4004 tok, 5.0 s, 796 tok/s
+2.26.719.844 I moe-stats: group rus_Cyrl_3 done: 4004 tokens in 5.0 s
+2.26.726.010 I moe-stats: group rus_Cyrl_4 (calib/data/lang_step3/rus_Cyrl_4.jsonl) 28 sequences
+2.29.858.442 I moe-stats: rus_Cyrl_4 20/28 seq, 2362 tok, 3.1 s, 754 tok/s
+2.31.124.549 I moe-stats: rus_Cyrl_4 28/28 seq, 3324 tok, 4.4 s, 756 tok/s
+2.31.130.567 I moe-stats: group rus_Cyrl_4 done: 3324 tokens in 4.4 s
+2.31.136.941 I moe-stats: group rus_Cyrl_5 (calib/data/lang_step3/rus_Cyrl_5.jsonl) 28 sequences
+2.34.372.687 I moe-stats: rus_Cyrl_5 20/28 seq, 2465 tok, 3.2 s, 762 tok/s
+2.35.726.259 I moe-stats: rus_Cyrl_5 28/28 seq, 3532 tok, 4.6 s, 770 tok/s
+2.35.732.091 I moe-stats: group rus_Cyrl_5 done: 3532 tokens in 4.6 s
+2.35.738.693 I moe-stats: group rus_Cyrl_6 (calib/data/lang_step3/rus_Cyrl_6.jsonl) 28 sequences
+2.39.036.492 I moe-stats: rus_Cyrl_6 20/28 seq, 2551 tok, 3.3 s, 774 tok/s
+2.40.430.245 I moe-stats: rus_Cyrl_6 28/28 seq, 3651 tok, 4.7 s, 778 tok/s
+2.40.436.043 I moe-stats: group rus_Cyrl_6 done: 3651 tokens in 4.7 s
+2.40.442.498 I moe-stats: group rus_Cyrl_7 (calib/data/lang_step3/rus_Cyrl_7.jsonl) 28 sequences
+2.43.617.962 I moe-stats: rus_Cyrl_7 20/28 seq, 2437 tok, 3.2 s, 767 tok/s
+2.45.025.787 I moe-stats: rus_Cyrl_7 28/28 seq, 3560 tok, 4.6 s, 777 tok/s
+2.45.031.945 I moe-stats: group rus_Cyrl_7 done: 3560 tokens in 4.6 s
+2.45.038.456 I moe-stats: group rus_Cyrl_8 (calib/data/lang_step3/rus_Cyrl_8.jsonl) 28 sequences
+2.48.338.205 I moe-stats: rus_Cyrl_8 20/28 seq, 2589 tok, 3.3 s, 785 tok/s
+2.49.680.214 I moe-stats: rus_Cyrl_8 28/28 seq, 3658 tok, 4.6 s, 788 tok/s
+2.49.686.451 I moe-stats: group rus_Cyrl_8 done: 3658 tokens in 4.6 s
+2.49.692.652 I moe-stats: group rus_Cyrl_9 (calib/data/lang_step3/rus_Cyrl_9.jsonl) 28 sequences
+2.53.056.044 I moe-stats: rus_Cyrl_9 20/28 seq, 2688 tok, 3.4 s, 799 tok/s
+2.54.276.309 I moe-stats: rus_Cyrl_9 28/28 seq, 3604 tok, 4.6 s, 786 tok/s
+2.54.281.998 I moe-stats: group rus_Cyrl_9 done: 3604 tokens in 4.6 s
+2.54.287.502 I moe-stats: group war_Latn_0 (calib/data/lang_step3/war_Latn_0.jsonl) 29 sequences
+2.58.562.935 I moe-stats: war_Latn_0 20/29 seq, 3636 tok, 4.3 s, 850 tok/s
+3.00.488.084 I moe-stats: war_Latn_0 29/29 seq, 5340 tok, 6.2 s, 861 tok/s
+3.00.494.695 I moe-stats: group war_Latn_0 done: 5340 tokens in 6.2 s
+3.00.499.844 I moe-stats: group war_Latn_1 (calib/data/lang_step3/war_Latn_1.jsonl) 28 sequences
+3.04.718.286 I moe-stats: war_Latn_1 20/28 seq, 3498 tok, 4.2 s, 829 tok/s
+3.06.524.396 I moe-stats: war_Latn_1 28/28 seq, 4836 tok, 6.0 s, 803 tok/s
+3.06.532.499 I moe-stats: group war_Latn_1 done: 4836 tokens in 6.0 s
+3.06.537.757 I moe-stats: group war_Latn_2 (calib/data/lang_step3/war_Latn_2.jsonl) 28 sequences
+3.10.560.333 I moe-stats: war_Latn_2 20/28 seq, 3504 tok, 4.0 s, 871 tok/s
+3.12.273.745 I moe-stats: war_Latn_2 28/28 seq, 5021 tok, 5.7 s, 875 tok/s
+3.12.282.605 I moe-stats: group war_Latn_2 done: 5021 tokens in 5.7 s
+3.12.287.922 I moe-stats: group war_Latn_3 (calib/data/lang_step3/war_Latn_3.jsonl) 28 sequences
+3.16.694.016 I moe-stats: war_Latn_3 20/28 seq, 3851 tok, 4.4 s, 874 tok/s
+3.18.497.317 I moe-stats: war_Latn_3 28/28 seq, 5307 tok, 6.2 s, 855 tok/s
+3.18.503.746 I moe-stats: group war_Latn_3 done: 5307 tokens in 6.2 s
+3.18.508.796 I moe-stats: group war_Latn_4 (calib/data/lang_step3/war_Latn_4.jsonl) 28 sequences
+3.22.344.964 I moe-stats: war_Latn_4 20/28 seq, 3190 tok, 3.8 s, 832 tok/s
+3.23.991.790 I moe-stats: war_Latn_4 28/28 seq, 4600 tok, 5.5 s, 839 tok/s
+3.23.998.410 I moe-stats: group war_Latn_4 done: 4600 tokens in 5.5 s
+3.24.003.487 I moe-stats: group war_Latn_5 (calib/data/lang_step3/war_Latn_5.jsonl) 28 sequences
+3.27.875.472 I moe-stats: war_Latn_5 20/28 seq, 3236 tok, 3.9 s, 836 tok/s
+3.29.422.379 I moe-stats: war_Latn_5 28/28 seq, 4522 tok, 5.4 s, 834 tok/s
+3.29.428.730 I moe-stats: group war_Latn_5 done: 4522 tokens in 5.4 s
+3.29.433.992 I moe-stats: group war_Latn_6 (calib/data/lang_step3/war_Latn_6.jsonl) 28 sequences
+3.33.345.003 I moe-stats: war_Latn_6 20/28 seq, 3274 tok, 3.9 s, 837 tok/s
+3.35.148.979 I moe-stats: war_Latn_6 28/28 seq, 4704 tok, 5.7 s, 823 tok/s
+3.35.155.488 I moe-stats: group war_Latn_6 done: 4704 tokens in 5.7 s
+3.35.160.569 I moe-stats: group war_Latn_7 (calib/data/lang_step3/war_Latn_7.jsonl) 28 sequences
+3.38.994.156 I moe-stats: war_Latn_7 20/28 seq, 3201 tok, 3.8 s, 835 tok/s
+3.40.713.291 I moe-stats: war_Latn_7 28/28 seq, 4701 tok, 5.6 s, 847 tok/s
+3.40.720.247 I moe-stats: group war_Latn_7 done: 4701 tokens in 5.6 s
+3.40.725.478 I moe-stats: group war_Latn_8 (calib/data/lang_step3/war_Latn_8.jsonl) 28 sequences
+3.44.770.528 I moe-stats: war_Latn_8 20/28 seq, 3444 tok, 4.0 s, 851 tok/s
+3.46.499.391 I moe-stats: war_Latn_8 28/28 seq, 4974 tok, 5.8 s, 861 tok/s
+3.46.506.084 I moe-stats: group war_Latn_8 done: 4974 tokens in 5.8 s
+3.46.511.166 I moe-stats: group war_Latn_9 (calib/data/lang_step3/war_Latn_9.jsonl) 28 sequences
+3.50.647.519 I moe-stats: war_Latn_9 20/28 seq, 3433 tok, 4.1 s, 830 tok/s
+3.52.298.703 I moe-stats: war_Latn_9 28/28 seq, 4849 tok, 5.8 s, 838 tok/s
+3.52.305.075 I moe-stats: group war_Latn_9 done: 4849 tokens in 5.8 s
+3.52.312.301 I moe-stats: group lao_Laoo_0 (calib/data/lang_step3/lao_Laoo_0.jsonl) 29 sequences
+4.02.603.207 I moe-stats: lao_Laoo_0 20/29 seq, 9694 tok, 10.3 s, 942 tok/s
+4.07.305.807 I moe-stats: lao_Laoo_0 29/29 seq, 14344 tok, 15.0 s, 957 tok/s
+4.07.315.265 I moe-stats: group lao_Laoo_0 done: 14344 tokens in 15.0 s
+4.07.331.865 I moe-stats: group lao_Laoo_1 (calib/data/lang_step3/lao_Laoo_1.jsonl) 28 sequences
+4.16.105.809 I moe-stats: lao_Laoo_1 20/28 seq, 8779 tok, 8.8 s, 1001 tok/s
+4.19.804.987 I moe-stats: lao_Laoo_1 28/28 seq, 12413 tok, 12.5 s, 995 tok/s
+4.19.810.401 I moe-stats: group lao_Laoo_1 done: 12413 tokens in 12.5 s
+4.19.826.933 I moe-stats: group lao_Laoo_2 (calib/data/lang_step3/lao_Laoo_2.jsonl) 28 sequences
+4.28.963.939 I moe-stats: lao_Laoo_2 20/28 seq, 8682 tok, 9.1 s, 950 tok/s
+4.32.868.463 I moe-stats: lao_Laoo_2 28/28 seq, 12632 tok, 13.0 s, 969 tok/s
+4.32.881.860 I moe-stats: group lao_Laoo_2 done: 12632 tokens in 13.1 s
+4.32.898.799 I moe-stats: group lao_Laoo_3 (calib/data/lang_step3/lao_Laoo_3.jsonl) 28 sequences
+4.43.354.342 I moe-stats: lao_Laoo_3 20/28 seq, 10087 tok, 10.5 s, 965 tok/s
+4.47.145.930 I moe-stats: lao_Laoo_3 28/28 seq, 13924 tok, 14.2 s, 977 tok/s
+4.47.155.850 I moe-stats: group lao_Laoo_3 done: 13924 tokens in 14.3 s
+4.47.172.081 I moe-stats: group lao_Laoo_4 (calib/data/lang_step3/lao_Laoo_4.jsonl) 28 sequences
+4.55.289.219 I moe-stats: lao_Laoo_4 20/28 seq, 8146 tok, 8.1 s, 1004 tok/s
+4.58.938.929 I moe-stats: lao_Laoo_4 28/28 seq, 11792 tok, 11.8 s, 1002 tok/s
+4.58.949.806 I moe-stats: group lao_Laoo_4 done: 11792 tokens in 11.8 s
+4.58.966.403 I moe-stats: group lao_Laoo_5 (calib/data/lang_step3/lao_Laoo_5.jsonl) 28 sequences
+5.07.357.292 I moe-stats: lao_Laoo_5 20/28 seq, 8393 tok, 8.4 s, 1000 tok/s
+5.10.908.864 I moe-stats: lao_Laoo_5 28/28 seq, 11925 tok, 11.9 s, 999 tok/s
+5.10.917.303 I moe-stats: group lao_Laoo_5 done: 11925 tokens in 11.9 s
+5.10.933.899 I moe-stats: group lao_Laoo_6 (calib/data/lang_step3/lao_Laoo_6.jsonl) 28 sequences
+5.19.441.536 I moe-stats: lao_Laoo_6 20/28 seq, 8470 tok, 8.5 s, 996 tok/s
+5.22.943.799 I moe-stats: lao_Laoo_6 28/28 seq, 11967 tok, 12.0 s, 996 tok/s
+5.22.953.406 I moe-stats: group lao_Laoo_6 done: 11967 tokens in 12.0 s
+5.22.969.875 I moe-stats: group lao_Laoo_7 (calib/data/lang_step3/lao_Laoo_7.jsonl) 28 sequences
+5.31.263.576 I moe-stats: lao_Laoo_7 20/28 seq, 8337 tok, 8.3 s, 1005 tok/s
+5.35.001.106 I moe-stats: lao_Laoo_7 28/28 seq, 12117 tok, 12.0 s, 1007 tok/s
+5.35.011.935 I moe-stats: group lao_Laoo_7 done: 12117 tokens in 12.0 s
+5.35.024.296 I moe-stats: group lao_Laoo_8 (calib/data/lang_step3/lao_Laoo_8.jsonl) 28 sequences
+5.44.004.780 I moe-stats: lao_Laoo_8 20/28 seq, 9016 tok, 9.0 s, 1004 tok/s
+5.47.599.862 I moe-stats: lao_Laoo_8 28/28 seq, 12708 tok, 12.6 s, 1011 tok/s
+5.47.609.355 I moe-stats: group lao_Laoo_8 done: 12708 tokens in 12.6 s
+5.47.625.527 I moe-stats: group lao_Laoo_9 (calib/data/lang_step3/lao_Laoo_9.jsonl) 28 sequences
+5.57.805.409 I moe-stats: lao_Laoo_9 20/28 seq, 9489 tok, 10.2 s, 932 tok/s
+6.01.207.824 I moe-stats: lao_Laoo_9 28/28 seq, 12942 tok, 13.6 s, 953 tok/s
+6.01.217.033 I moe-stats: group lao_Laoo_9 done: 12942 tokens in 13.6 s
+6.01.233.373 I moe-stats: group est_Latn_0 (calib/data/lang_step3/est_Latn_0.jsonl) 29 sequences
+6.05.163.701 I moe-stats: est_Latn_0 20/29 seq, 3304 tok, 3.9 s, 841 tok/s
+6.06.974.033 I moe-stats: est_Latn_0 29/29 seq, 4844 tok, 5.7 s, 844 tok/s
+6.06.980.579 I moe-stats: group est_Latn_0 done: 4844 tokens in 5.7 s
+6.06.996.616 I moe-stats: group est_Latn_1 (calib/data/lang_step3/est_Latn_1.jsonl) 28 sequences
+6.10.820.468 I moe-stats: est_Latn_1 20/28 seq, 3188 tok, 3.8 s, 834 tok/s
+6.12.292.507 I moe-stats: est_Latn_1 28/28 seq, 4406 tok, 5.3 s, 832 tok/s
+6.12.300.202 I moe-stats: group est_Latn_1 done: 4406 tokens in 5.3 s
+6.12.316.354 I moe-stats: group est_Latn_2 (calib/data/lang_step3/est_Latn_2.jsonl) 28 sequences
+6.16.004.805 I moe-stats: est_Latn_2 20/28 seq, 3056 tok, 3.7 s, 829 tok/s
+6.17.562.544 I moe-stats: est_Latn_2 28/28 seq, 4379 tok, 5.2 s, 835 tok/s
+6.17.570.414 I moe-stats: group est_Latn_2 done: 4379 tokens in 5.2 s
+6.17.586.759 I moe-stats: group est_Latn_3 (calib/data/lang_step3/est_Latn_3.jsonl) 28 sequences
+6.21.620.779 I moe-stats: est_Latn_3 20/28 seq, 3433 tok, 4.0 s, 851 tok/s
+6.23.203.181 I moe-stats: est_Latn_3 28/28 seq, 4764 tok, 5.6 s, 848 tok/s
+6.23.209.507 I moe-stats: group est_Latn_3 done: 4764 tokens in 5.6 s
+6.23.225.016 I moe-stats: group est_Latn_4 (calib/data/lang_step3/est_Latn_4.jsonl) 28 sequences
+6.26.708.731 I moe-stats: est_Latn_4 20/28 seq, 2776 tok, 3.5 s, 797 tok/s
+6.28.208.522 I moe-stats: est_Latn_4 28/28 seq, 4023 tok, 5.0 s, 807 tok/s
+6.28.215.096 I moe-stats: group est_Latn_4 done: 4023 tokens in 5.0 s
+6.28.230.933 I moe-stats: group est_Latn_5 (calib/data/lang_step3/est_Latn_5.jsonl) 28 sequences
+6.31.781.341 I moe-stats: est_Latn_5 20/28 seq, 2874 tok, 3.6 s, 809 tok/s
+6.33.229.159 I moe-stats: est_Latn_5 28/28 seq, 4064 tok, 5.0 s, 813 tok/s
+6.33.235.176 I moe-stats: group est_Latn_5 done: 4064 tokens in 5.0 s
+6.33.250.913 I moe-stats: group est_Latn_6 (calib/data/lang_step3/est_Latn_6.jsonl) 28 sequences
+6.36.781.898 I moe-stats: est_Latn_6 20/28 seq, 2838 tok, 3.5 s, 804 tok/s
+6.38.309.706 I moe-stats: est_Latn_6 28/28 seq, 4113 tok, 5.1 s, 813 tok/s
+6.38.315.717 I moe-stats: group est_Latn_6 done: 4113 tokens in 5.1 s
+6.38.331.571 I moe-stats: group est_Latn_7 (calib/data/lang_step3/est_Latn_7.jsonl) 28 sequences
+6.41.838.753 I moe-stats: est_Latn_7 20/28 seq, 2840 tok, 3.5 s, 810 tok/s
+6.43.378.246 I moe-stats: est_Latn_7 28/28 seq, 4152 tok, 5.0 s, 823 tok/s
+6.43.384.654 I moe-stats: group est_Latn_7 done: 4152 tokens in 5.0 s
+6.43.400.404 I moe-stats: group est_Latn_8 (calib/data/lang_step3/est_Latn_8.jsonl) 28 sequences
+6.47.058.427 I moe-stats: est_Latn_8 20/28 seq, 3001 tok, 3.7 s, 820 tok/s
+6.48.602.632 I moe-stats: est_Latn_8 28/28 seq, 4298 tok, 5.2 s, 826 tok/s
+6.48.609.112 I moe-stats: group est_Latn_8 done: 4298 tokens in 5.2 s
+6.48.625.296 I moe-stats: group est_Latn_9 (calib/data/lang_step3/est_Latn_9.jsonl) 28 sequences
+6.52.351.798 I moe-stats: est_Latn_9 20/28 seq, 3129 tok, 3.7 s, 840 tok/s
+6.53.804.186 I moe-stats: est_Latn_9 28/28 seq, 4317 tok, 5.2 s, 834 tok/s
+6.53.809.981 I moe-stats: group est_Latn_9 done: 4317 tokens in 5.2 s
+6.53.825.648 I moe-stats: group nno_Latn_0 (calib/data/lang_step3/nno_Latn_0.jsonl) 29 sequences
+6.57.528.903 I moe-stats: nno_Latn_0 20/29 seq, 3008 tok, 3.7 s, 812 tok/s
+6.59.210.864 I moe-stats: nno_Latn_0 29/29 seq, 4393 tok, 5.4 s, 816 tok/s
+6.59.217.091 I moe-stats: group nno_Latn_0 done: 4393 tokens in 5.4 s
+6.59.232.015 I moe-stats: group nno_Latn_1 (calib/data/lang_step3/nno_Latn_1.jsonl) 28 sequences
+7.02.803.952 I moe-stats: nno_Latn_1 20/28 seq, 2850 tok, 3.6 s, 798 tok/s
+7.04.192.534 I moe-stats: nno_Latn_1 28/28 seq, 3949 tok, 5.0 s, 796 tok/s
+7.04.200.295 I moe-stats: group nno_Latn_1 done: 3949 tokens in 5.0 s
+7.04.215.153 I moe-stats: group nno_Latn_2 (calib/data/lang_step3/nno_Latn_2.jsonl) 28 sequences
+7.07.737.124 I moe-stats: nno_Latn_2 20/28 seq, 2837 tok, 3.5 s, 806 tok/s
+7.09.143.563 I moe-stats: nno_Latn_2 28/28 seq, 3964 tok, 4.9 s, 804 tok/s
+7.09.150.581 I moe-stats: group nno_Latn_2 done: 3964 tokens in 4.9 s
+7.09.165.906 I moe-stats: group nno_Latn_3 (calib/data/lang_step3/nno_Latn_3.jsonl) 28 sequences
+7.12.925.934 I moe-stats: nno_Latn_3 20/28 seq, 3121 tok, 3.8 s, 830 tok/s
+7.14.372.570 I moe-stats: nno_Latn_3 28/28 seq, 4284 tok, 5.2 s, 823 tok/s
+7.14.378.413 I moe-stats: group nno_Latn_3 done: 4284 tokens in 5.2 s
+7.14.393.326 I moe-stats: group nno_Latn_4 (calib/data/lang_step3/nno_Latn_4.jsonl) 28 sequences
+7.17.629.358 I moe-stats: nno_Latn_4 20/28 seq, 2489 tok, 3.2 s, 769 tok/s
+7.18.972.358 I moe-stats: nno_Latn_4 28/28 seq, 3547 tok, 4.6 s, 775 tok/s
+7.18.978.599 I moe-stats: group nno_Latn_4 done: 3547 tokens in 4.6 s
+7.18.993.838 I moe-stats: group nno_Latn_5 (calib/data/lang_step3/nno_Latn_5.jsonl) 28 sequences
+7.22.348.434 I moe-stats: nno_Latn_5 20/28 seq, 2603 tok, 3.4 s, 776 tok/s
+7.23.678.089 I moe-stats: nno_Latn_5 28/28 seq, 3630 tok, 4.7 s, 775 tok/s
+7.23.684.117 I moe-stats: group nno_Latn_5 done: 3630 tokens in 4.7 s
+7.23.699.532 I moe-stats: group nno_Latn_6 (calib/data/lang_step3/nno_Latn_6.jsonl) 28 sequences
+7.27.150.372 I moe-stats: nno_Latn_6 20/28 seq, 2701 tok, 3.5 s, 783 tok/s
+7.28.573.340 I moe-stats: nno_Latn_6 28/28 seq, 3830 tok, 4.9 s, 786 tok/s
+7.28.579.497 I moe-stats: group nno_Latn_6 done: 3830 tokens in 4.9 s
+7.28.594.711 I moe-stats: group nno_Latn_7 (calib/data/lang_step3/nno_Latn_7.jsonl) 28 sequences
+7.31.897.887 I moe-stats: nno_Latn_7 20/28 seq, 2545 tok, 3.3 s, 770 tok/s
+7.33.303.575 I moe-stats: nno_Latn_7 28/28 seq, 3664 tok, 4.7 s, 778 tok/s
+7.33.309.866 I moe-stats: group nno_Latn_7 done: 3664 tokens in 4.7 s
+7.33.325.025 I moe-stats: group nno_Latn_8 (calib/data/lang_step3/nno_Latn_8.jsonl) 28 sequences
+7.36.826.930 I moe-stats: nno_Latn_8 20/28 seq, 2786 tok, 3.5 s, 796 tok/s
+7.38.240.207 I moe-stats: nno_Latn_8 28/28 seq, 3939 tok, 4.9 s, 801 tok/s
+7.38.246.385 I moe-stats: group nno_Latn_8 done: 3939 tokens in 4.9 s
+7.38.260.972 I moe-stats: group nno_Latn_9 (calib/data/lang_step3/nno_Latn_9.jsonl) 28 sequences
+7.41.758.769 I moe-stats: nno_Latn_9 20/28 seq, 2833 tok, 3.5 s, 810 tok/s
+7.43.104.425 I moe-stats: nno_Latn_9 28/28 seq, 3891 tok, 4.8 s, 803 tok/s
+7.43.110.227 I moe-stats: group nno_Latn_9 done: 3891 tokens in 4.8 s
+7.43.126.582 I moe-stats: group kor_Hang_0 (calib/data/lang_step3/kor_Hang_0.jsonl) 29 sequences
+7.46.399.470 I moe-stats: kor_Hang_0 20/29 seq, 2509 tok, 3.3 s, 767 tok/s
+7.47.836.230 I moe-stats: kor_Hang_0 29/29 seq, 3595 tok, 4.7 s, 763 tok/s
+7.47.842.234 I moe-stats: group kor_Hang_0 done: 3595 tokens in 4.7 s
+7.47.858.312 I moe-stats: group kor_Hang_1 (calib/data/lang_step3/kor_Hang_1.jsonl) 28 sequences
+7.51.081.886 I moe-stats: kor_Hang_1 20/28 seq, 2478 tok, 3.2 s, 769 tok/s
+7.52.269.505 I moe-stats: kor_Hang_1 28/28 seq, 3350 tok, 4.4 s, 759 tok/s
+7.52.276.669 I moe-stats: group kor_Hang_1 done: 3350 tokens in 4.4 s
+7.52.292.625 I moe-stats: group kor_Hang_2 (calib/data/lang_step3/kor_Hang_2.jsonl) 28 sequences
+7.55.461.606 I moe-stats: kor_Hang_2 20/28 seq, 2418 tok, 3.2 s, 763 tok/s
+7.56.667.004 I moe-stats: kor_Hang_2 28/28 seq, 3328 tok, 4.4 s, 761 tok/s
+7.56.673.858 I moe-stats: group kor_Hang_2 done: 3328 tokens in 4.4 s
+7.56.689.610 I moe-stats: group kor_Hang_3 (calib/data/lang_step3/kor_Hang_3.jsonl) 28 sequences
+8.00.102.599 I moe-stats: kor_Hang_3 20/28 seq, 2674 tok, 3.4 s, 783 tok/s
+8.01.377.714 I moe-stats: kor_Hang_3 28/28 seq, 3654 tok, 4.7 s, 779 tok/s
+8.01.383.372 I moe-stats: group kor_Hang_3 done: 3654 tokens in 4.7 s
+8.01.398.746 I moe-stats: group kor_Hang_4 (calib/data/lang_step3/kor_Hang_4.jsonl) 28 sequences
+8.04.291.263 I moe-stats: kor_Hang_4 20/28 seq, 2078 tok, 2.9 s, 718 tok/s
+8.05.501.774 I moe-stats: kor_Hang_4 28/28 seq, 2976 tok, 4.1 s, 725 tok/s
+8.05.507.919 I moe-stats: group kor_Hang_4 done: 2976 tokens in 4.1 s
+8.05.523.315 I moe-stats: group kor_Hang_5 (calib/data/lang_step3/kor_Hang_5.jsonl) 28 sequences
+8.08.561.653 I moe-stats: kor_Hang_5 20/28 seq, 2233 tok, 3.0 s, 735 tok/s
+8.09.766.494 I moe-stats: kor_Hang_5 28/28 seq, 3123 tok, 4.2 s, 736 tok/s
+8.09.772.060 I moe-stats: group kor_Hang_5 done: 3123 tokens in 4.2 s
+8.09.787.630 I moe-stats: group kor_Hang_6 (calib/data/lang_step3/kor_Hang_6.jsonl) 28 sequences
+8.12.783.057 I moe-stats: kor_Hang_6 20/28 seq, 2213 tok, 3.0 s, 739 tok/s
+8.14.087.170 I moe-stats: kor_Hang_6 28/28 seq, 3215 tok, 4.3 s, 748 tok/s
+8.14.093.121 I moe-stats: group kor_Hang_6 done: 3215 tokens in 4.3 s
+8.14.109.318 I moe-stats: group kor_Hang_7 (calib/data/lang_step3/kor_Hang_7.jsonl) 28 sequences
+8.17.035.841 I moe-stats: kor_Hang_7 20/28 seq, 2126 tok, 2.9 s, 726 tok/s
+8.18.359.115 I moe-stats: kor_Hang_7 28/28 seq, 3155 tok, 4.2 s, 742 tok/s
+8.18.365.400 I moe-stats: group kor_Hang_7 done: 3155 tokens in 4.3 s
+8.18.381.247 I moe-stats: group kor_Hang_8 (calib/data/lang_step3/kor_Hang_8.jsonl) 28 sequences
+8.21.365.489 I moe-stats: kor_Hang_8 20/28 seq, 2226 tok, 3.0 s, 746 tok/s
+8.22.633.528 I moe-stats: kor_Hang_8 28/28 seq, 3199 tok, 4.3 s, 752 tok/s
+8.22.639.670 I moe-stats: group kor_Hang_8 done: 3199 tokens in 4.3 s
+8.22.655.518 I moe-stats: group kor_Hang_9 (calib/data/lang_step3/kor_Hang_9.jsonl) 28 sequences
+8.25.774.408 I moe-stats: kor_Hang_9 20/28 seq, 2395 tok, 3.1 s, 768 tok/s
+8.26.913.520 I moe-stats: kor_Hang_9 28/28 seq, 3215 tok, 4.3 s, 755 tok/s
+8.26.919.098 I moe-stats: group kor_Hang_9 done: 3215 tokens in 4.3 s
+8.26.936.719 I moe-stats: group ukr_Cyrl_0 (calib/data/lang_step3/ukr_Cyrl_0.jsonl) 29 sequences
+8.31.078.374 I moe-stats: ukr_Cyrl_0 20/29 seq, 3558 tok, 4.1 s, 859 tok/s
+8.32.969.614 I moe-stats: ukr_Cyrl_0 29/29 seq, 5205 tok, 6.0 s, 863 tok/s
+8.32.976.732 I moe-stats: group ukr_Cyrl_0 done: 5205 tokens in 6.0 s
+8.32.993.825 I moe-stats: group ukr_Cyrl_1 (calib/data/lang_step3/ukr_Cyrl_1.jsonl) 28 sequences
+8.36.951.415 I moe-stats: ukr_Cyrl_1 20/28 seq, 3383 tok, 4.0 s, 855 tok/s
+8.38.542.829 I moe-stats: ukr_Cyrl_1 28/28 seq, 4729 tok, 5.5 s, 852 tok/s
+8.38.551.003 I moe-stats: group ukr_Cyrl_1 done: 4729 tokens in 5.6 s
+8.38.567.967 I moe-stats: group ukr_Cyrl_2 (calib/data/lang_step3/ukr_Cyrl_2.jsonl) 28 sequences
+8.42.467.975 I moe-stats: ukr_Cyrl_2 20/28 seq, 3309 tok, 3.9 s, 848 tok/s
+8.44.053.289 I moe-stats: ukr_Cyrl_2 28/28 seq, 4643 tok, 5.5 s, 846 tok/s
+8.44.060.690 I moe-stats: group ukr_Cyrl_2 done: 4643 tokens in 5.5 s
+8.44.077.834 I moe-stats: group ukr_Cyrl_3 (calib/data/lang_step3/ukr_Cyrl_3.jsonl) 28 sequences
+8.48.337.425 I moe-stats: ukr_Cyrl_3 20/28 seq, 3714 tok, 4.3 s, 872 tok/s
+8.49.976.418 I moe-stats: ukr_Cyrl_3 28/28 seq, 5116 tok, 5.9 s, 867 tok/s
+8.49.982.951 I moe-stats: group ukr_Cyrl_3 done: 5116 tokens in 5.9 s
+8.49.999.442 I moe-stats: group ukr_Cyrl_4 (calib/data/lang_step3/ukr_Cyrl_4.jsonl) 28 sequences
+8.53.641.633 I moe-stats: ukr_Cyrl_4 20/28 seq, 2961 tok, 3.6 s, 813 tok/s
+8.55.196.639 I moe-stats: ukr_Cyrl_4 28/28 seq, 4261 tok, 5.2 s, 820 tok/s
+8.55.203.296 I moe-stats: group ukr_Cyrl_4 done: 4261 tokens in 5.2 s
+8.55.215.873 I moe-stats: group ukr_Cyrl_5 (calib/data/lang_step3/ukr_Cyrl_5.jsonl) 28 sequences
+8.58.999.975 I moe-stats: ukr_Cyrl_5 20/28 seq, 3154 tok, 3.8 s, 833 tok/s
+9.00.545.216 I moe-stats: ukr_Cyrl_5 28/28 seq, 4441 tok, 5.3 s, 833 tok/s
+9.00.551.114 I moe-stats: group ukr_Cyrl_5 done: 4441 tokens in 5.3 s
+9.00.567.868 I moe-stats: group ukr_Cyrl_6 (calib/data/lang_step3/ukr_Cyrl_6.jsonl) 28 sequences
+9.04.305.147 I moe-stats: ukr_Cyrl_6 20/28 seq, 3107 tok, 3.7 s, 831 tok/s
+9.05.927.152 I moe-stats: ukr_Cyrl_6 28/28 seq, 4488 tok, 5.4 s, 837 tok/s
+9.05.933.479 I moe-stats: group ukr_Cyrl_6 done: 4488 tokens in 5.4 s
+9.05.950.959 I moe-stats: group ukr_Cyrl_7 (calib/data/lang_step3/ukr_Cyrl_7.jsonl) 28 sequences
+9.09.664.371 I moe-stats: ukr_Cyrl_7 20/28 seq, 3093 tok, 3.7 s, 833 tok/s
+9.11.333.941 I moe-stats: ukr_Cyrl_7 28/28 seq, 4539 tok, 5.4 s, 843 tok/s
+9.11.340.542 I moe-stats: group ukr_Cyrl_7 done: 4539 tokens in 5.4 s
+9.11.357.568 I moe-stats: group ukr_Cyrl_8 (calib/data/lang_step3/ukr_Cyrl_8.jsonl) 28 sequences
+9.15.203.175 I moe-stats: ukr_Cyrl_8 20/28 seq, 3261 tok, 3.8 s, 848 tok/s
+9.16.846.469 I moe-stats: ukr_Cyrl_8 28/28 seq, 4688 tok, 5.5 s, 854 tok/s
+9.16.853.198 I moe-stats: group ukr_Cyrl_8 done: 4688 tokens in 5.5 s
+9.16.869.828 I moe-stats: group ukr_Cyrl_9 (calib/data/lang_step3/ukr_Cyrl_9.jsonl) 28 sequences
+9.20.770.437 I moe-stats: ukr_Cyrl_9 20/28 seq, 3323 tok, 3.9 s, 852 tok/s
+9.22.244.951 I moe-stats: ukr_Cyrl_9 28/28 seq, 4551 tok, 5.4 s, 847 tok/s
+9.22.250.982 I moe-stats: group ukr_Cyrl_9 done: 4551 tokens in 5.4 s
+9.22.260.806 I moe-stats: group zho_Hans_0 (calib/data/lang_step3/zho_Hans_0.jsonl) 29 sequences
+9.25.079.443 I moe-stats: zho_Hans_0 20/29 seq, 1976 tok, 2.8 s, 701 tok/s
+9.26.307.292 I moe-stats: zho_Hans_0 29/29 seq, 2816 tok, 4.0 s, 696 tok/s
+9.26.313.007 I moe-stats: group zho_Hans_0 done: 2816 tokens in 4.0 s
+9.26.329.766 I moe-stats: group zho_Hans_1 (calib/data/lang_step3/zho_Hans_1.jsonl) 28 sequences
+9.29.073.349 I moe-stats: zho_Hans_1 20/28 seq, 1875 tok, 2.7 s, 683 tok/s
+9.30.086.882 I moe-stats: zho_Hans_1 28/28 seq, 2533 tok, 3.8 s, 674 tok/s
+9.30.092.846 I moe-stats: group zho_Hans_1 done: 2533 tokens in 3.8 s
+9.30.100.696 I moe-stats: group zho_Hans_2 (calib/data/lang_step3/zho_Hans_2.jsonl) 28 sequences
+9.32.821.865 I moe-stats: zho_Hans_2 20/28 seq, 1858 tok, 2.7 s, 683 tok/s
+9.33.835.988 I moe-stats: zho_Hans_2 28/28 seq, 2525 tok, 3.7 s, 676 tok/s
+9.33.842.014 I moe-stats: group zho_Hans_2 done: 2525 tokens in 3.7 s
+9.33.858.984 I moe-stats: group zho_Hans_3 (calib/data/lang_step3/zho_Hans_3.jsonl) 28 sequences
+9.36.723.033 I moe-stats: zho_Hans_3 20/28 seq, 1999 tok, 2.9 s, 698 tok/s
+9.37.797.675 I moe-stats: zho_Hans_3 28/28 seq, 2726 tok, 3.9 s, 692 tok/s
+9.37.803.698 I moe-stats: group zho_Hans_3 done: 2726 tokens in 3.9 s
+9.37.819.840 I moe-stats: group zho_Hans_4 (calib/data/lang_step3/zho_Hans_4.jsonl) 28 sequences
+9.40.299.276 I moe-stats: zho_Hans_4 20/28 seq, 1567 tok, 2.5 s, 632 tok/s
+9.41.280.503 I moe-stats: zho_Hans_4 28/28 seq, 2194 tok, 3.5 s, 634 tok/s
+9.41.286.204 I moe-stats: group zho_Hans_4 done: 2194 tokens in 3.5 s
+9.41.295.856 I moe-stats: group zho_Hans_5 (calib/data/lang_step3/zho_Hans_5.jsonl) 28 sequences
+9.43.987.442 I moe-stats: zho_Hans_5 20/28 seq, 1798 tok, 2.7 s, 668 tok/s
+9.44.981.617 I moe-stats: zho_Hans_5 28/28 seq, 2429 tok, 3.7 s, 659 tok/s
+9.44.986.865 I moe-stats: group zho_Hans_5 done: 2429 tokens in 3.7 s
+9.45.003.428 I moe-stats: group zho_Hans_6 (calib/data/lang_step3/zho_Hans_6.jsonl) 28 sequences
+9.47.612.953 I moe-stats: zho_Hans_6 20/28 seq, 1732 tok, 2.6 s, 664 tok/s
+9.48.710.759 I moe-stats: zho_Hans_6 28/28 seq, 2473 tok, 3.7 s, 667 tok/s
+9.48.716.257 I moe-stats: group zho_Hans_6 done: 2473 tokens in 3.7 s
+9.48.732.931 I moe-stats: group zho_Hans_7 (calib/data/lang_step3/zho_Hans_7.jsonl) 28 sequences
+9.51.240.293 I moe-stats: zho_Hans_7 20/28 seq, 1612 tok, 2.5 s, 643 tok/s
+9.52.363.940 I moe-stats: zho_Hans_7 28/28 seq, 2391 tok, 3.6 s, 658 tok/s
+9.52.369.772 I moe-stats: group zho_Hans_7 done: 2391 tokens in 3.6 s
+9.52.386.702 I moe-stats: group zho_Hans_8 (calib/data/lang_step3/zho_Hans_8.jsonl) 28 sequences
+9.55.034.902 I moe-stats: zho_Hans_8 20/28 seq, 1769 tok, 2.6 s, 668 tok/s
+9.56.095.442 I moe-stats: zho_Hans_8 28/28 seq, 2480 tok, 3.7 s, 669 tok/s
+9.56.101.060 I moe-stats: group zho_Hans_8 done: 2480 tokens in 3.7 s
+9.56.117.194 I moe-stats: group zho_Hans_9 (calib/data/lang_step3/zho_Hans_9.jsonl) 28 sequences
+9.58.802.999 I moe-stats: zho_Hans_9 20/28 seq, 1849 tok, 2.7 s, 688 tok/s
+9.59.766.300 I moe-stats: zho_Hans_9 28/28 seq, 2457 tok, 3.6 s, 673 tok/s
+9.59.771.532 I moe-stats: group zho_Hans_9 done: 2457 tokens in 3.6 s
+10.00.157.984 I moe-stats: wrote calib/data/lang_step3/raw_2.json.part (bad_ids=0 max|wsum-1|=3e-07 mismatched=0)
+	Command being timed: "/home/data/qwen4-compression/tools/moe-stats/bin/llama-moe-stats --ms-input tha_Thai_0:jsonl:calib/data/lang_step3/tha_Thai_0.jsonl --ms-input tha_Thai_1:jsonl:calib/data/lang_step3/tha_Thai_1.jsonl --ms-input tha_Thai_2:jsonl:calib/data/lang_step3/tha_Thai_2.jsonl --ms-input tha_Thai_3:jsonl:calib/data/lang_step3/tha_Thai_3.jsonl --ms-input tha_Thai_4:jsonl:calib/data/lang_step3/tha_Thai_4.jsonl --ms-input tha_Thai_5:jsonl:calib/data/lang_step3/tha_Thai_5.jsonl --ms-input tha_Thai_6:jsonl:calib/data/lang_step3/tha_Thai_6.jsonl --ms-input tha_Thai_7:jsonl:calib/data/lang_step3/tha_Thai_7.jsonl --ms-input tha_Thai_8:jsonl:calib/data/lang_step3/tha_Thai_8.jsonl --ms-input tha_Thai_9:jsonl:calib/data/lang_step3/tha_Thai_9.jsonl --ms-input yor_Latn_0:jsonl:calib/data/lang_step3/yor_Latn_0.jsonl --ms-input yor_Latn_1:jsonl:calib/data/lang_step3/yor_Latn_1.jsonl --ms-input yor_Latn_2:jsonl:calib/data/lang_step3/yor_Latn_2.jsonl --ms-input yor_Latn_3:jsonl:calib/data/lang_step3/yor_Latn_3.jsonl --ms-input yor_Latn_4:jsonl:calib/data/lang_step3/yor_Latn_4.jsonl --ms-input yor_Latn_5:jsonl:calib/data/lang_step3/yor_Latn_5.jsonl --ms-input yor_Latn_6:jsonl:calib/data/lang_step3/yor_Latn_6.jsonl --ms-input yor_Latn_7:jsonl:calib/data/lang_step3/yor_Latn_7.jsonl --ms-input yor_Latn_8:jsonl:calib/data/lang_step3/yor_Latn_8.jsonl --ms-input yor_Latn_9:jsonl:calib/data/lang_step3/yor_Latn_9.jsonl --ms-input rus_Cyrl_0:jsonl:calib/data/lang_step3/rus_Cyrl_0.jsonl --ms-input rus_Cyrl_1:jsonl:calib/data/lang_step3/rus_Cyrl_1.jsonl --ms-input rus_Cyrl_2:jsonl:calib/data/lang_step3/rus_Cyrl_2.jsonl --ms-input rus_Cyrl_3:jsonl:calib/data/lang_step3/rus_Cyrl_3.jsonl --ms-input rus_Cyrl_4:jsonl:calib/data/lang_step3/rus_Cyrl_4.jsonl --ms-input rus_Cyrl_5:jsonl:calib/data/lang_step3/rus_Cyrl_5.jsonl --ms-input rus_Cyrl_6:jsonl:calib/data/lang_step3/rus_Cyrl_6.jsonl --ms-input rus_Cyrl_7:jsonl:calib/data/lang_step3/rus_Cyrl_7.jsonl --ms-input rus_Cyrl_8:jsonl:calib/data/lang_step3/rus_Cyrl_8.jsonl --ms-input rus_Cyrl_9:jsonl:calib/data/lang_step3/rus_Cyrl_9.jsonl --ms-input war_Latn_0:jsonl:calib/data/lang_step3/war_Latn_0.jsonl --ms-input war_Latn_1:jsonl:calib/data/lang_step3/war_Latn_1.jsonl --ms-input war_Latn_2:jsonl:calib/data/lang_step3/war_Latn_2.jsonl --ms-input war_Latn_3:jsonl:calib/data/lang_step3/war_Latn_3.jsonl --ms-input war_Latn_4:jsonl:calib/data/lang_step3/war_Latn_4.jsonl --ms-input war_Latn_5:jsonl:calib/data/lang_step3/war_Latn_5.jsonl --ms-input war_Latn_6:jsonl:calib/data/lang_step3/war_Latn_6.jsonl --ms-input war_Latn_7:jsonl:calib/data/lang_step3/war_Latn_7.jsonl --ms-input war_Latn_8:jsonl:calib/data/lang_step3/war_Latn_8.jsonl --ms-input war_Latn_9:jsonl:calib/data/lang_step3/war_Latn_9.jsonl --ms-input lao_Laoo_0:jsonl:calib/data/lang_step3/lao_Laoo_0.jsonl --ms-input lao_Laoo_1:jsonl:calib/data/lang_step3/lao_Laoo_1.jsonl --ms-input lao_Laoo_2:jsonl:calib/data/lang_step3/lao_Laoo_2.jsonl --ms-input lao_Laoo_3:jsonl:calib/data/lang_step3/lao_Laoo_3.jsonl --ms-input lao_Laoo_4:jsonl:calib/data/lang_step3/lao_Laoo_4.jsonl --ms-input lao_Laoo_5:jsonl:calib/data/lang_step3/lao_Laoo_5.jsonl --ms-input lao_Laoo_6:jsonl:calib/data/lang_step3/lao_Laoo_6.jsonl --ms-input lao_Laoo_7:jsonl:calib/data/lang_step3/lao_Laoo_7.jsonl --ms-input lao_Laoo_8:jsonl:calib/data/lang_step3/lao_Laoo_8.jsonl --ms-input lao_Laoo_9:jsonl:calib/data/lang_step3/lao_Laoo_9.jsonl --ms-input est_Latn_0:jsonl:calib/data/lang_step3/est_Latn_0.jsonl --ms-input est_Latn_1:jsonl:calib/data/lang_step3/est_Latn_1.jsonl --ms-input est_Latn_2:jsonl:calib/data/lang_step3/est_Latn_2.jsonl --ms-input est_Latn_3:jsonl:calib/data/lang_step3/est_Latn_3.jsonl --ms-input est_Latn_4:jsonl:calib/data/lang_step3/est_Latn_4.jsonl --ms-input est_Latn_5:jsonl:calib/data/lang_step3/est_Latn_5.jsonl --ms-input est_Latn_6:jsonl:calib/data/lang_step3/est_Latn_6.jsonl --ms-input est_Latn_7:jsonl:calib/data/lang_step3/est_Latn_7.jsonl --ms-input est_Latn_8:jsonl:calib/data/lang_step3/est_Latn_8.jsonl --ms-input est_Latn_9:jsonl:calib/data/lang_step3/est_Latn_9.jsonl --ms-input nno_Latn_0:jsonl:calib/data/lang_step3/nno_Latn_0.jsonl --ms-input nno_Latn_1:jsonl:calib/data/lang_step3/nno_Latn_1.jsonl --ms-input nno_Latn_2:jsonl:calib/data/lang_step3/nno_Latn_2.jsonl --ms-input nno_Latn_3:jsonl:calib/data/lang_step3/nno_Latn_3.jsonl --ms-input nno_Latn_4:jsonl:calib/data/lang_step3/nno_Latn_4.jsonl --ms-input nno_Latn_5:jsonl:calib/data/lang_step3/nno_Latn_5.jsonl --ms-input nno_Latn_6:jsonl:calib/data/lang_step3/nno_Latn_6.jsonl --ms-input nno_Latn_7:jsonl:calib/data/lang_step3/nno_Latn_7.jsonl --ms-input nno_Latn_8:jsonl:calib/data/lang_step3/nno_Latn_8.jsonl --ms-input nno_Latn_9:jsonl:calib/data/lang_step3/nno_Latn_9.jsonl --ms-input kor_Hang_0:jsonl:calib/data/lang_step3/kor_Hang_0.jsonl --ms-input kor_Hang_1:jsonl:calib/data/lang_step3/kor_Hang_1.jsonl --ms-input kor_Hang_2:jsonl:calib/data/lang_step3/kor_Hang_2.jsonl --ms-input kor_Hang_3:jsonl:calib/data/lang_step3/kor_Hang_3.jsonl --ms-input kor_Hang_4:jsonl:calib/data/lang_step3/kor_Hang_4.jsonl --ms-input kor_Hang_5:jsonl:calib/data/lang_step3/kor_Hang_5.jsonl --ms-input kor_Hang_6:jsonl:calib/data/lang_step3/kor_Hang_6.jsonl --ms-input kor_Hang_7:jsonl:calib/data/lang_step3/kor_Hang_7.jsonl --ms-input kor_Hang_8:jsonl:calib/data/lang_step3/kor_Hang_8.jsonl --ms-input kor_Hang_9:jsonl:calib/data/lang_step3/kor_Hang_9.jsonl --ms-input ukr_Cyrl_0:jsonl:calib/data/lang_step3/ukr_Cyrl_0.jsonl --ms-input ukr_Cyrl_1:jsonl:calib/data/lang_step3/ukr_Cyrl_1.jsonl --ms-input ukr_Cyrl_2:jsonl:calib/data/lang_step3/ukr_Cyrl_2.jsonl --ms-input ukr_Cyrl_3:jsonl:calib/data/lang_step3/ukr_Cyrl_3.jsonl --ms-input ukr_Cyrl_4:jsonl:calib/data/lang_step3/ukr_Cyrl_4.jsonl --ms-input ukr_Cyrl_5:jsonl:calib/data/lang_step3/ukr_Cyrl_5.jsonl --ms-input ukr_Cyrl_6:jsonl:calib/data/lang_step3/ukr_Cyrl_6.jsonl --ms-input ukr_Cyrl_7:jsonl:calib/data/lang_step3/ukr_Cyrl_7.jsonl --ms-input ukr_Cyrl_8:jsonl:calib/data/lang_step3/ukr_Cyrl_8.jsonl --ms-input ukr_Cyrl_9:jsonl:calib/data/lang_step3/ukr_Cyrl_9.jsonl --ms-input zho_Hans_0:jsonl:calib/data/lang_step3/zho_Hans_0.jsonl --ms-input zho_Hans_1:jsonl:calib/data/lang_step3/zho_Hans_1.jsonl --ms-input zho_Hans_2:jsonl:calib/data/lang_step3/zho_Hans_2.jsonl --ms-input zho_Hans_3:jsonl:calib/data/lang_step3/zho_Hans_3.jsonl --ms-input zho_Hans_4:jsonl:calib/data/lang_step3/zho_Hans_4.jsonl --ms-input zho_Hans_5:jsonl:calib/data/lang_step3/zho_Hans_5.jsonl --ms-input zho_Hans_6:jsonl:calib/data/lang_step3/zho_Hans_6.jsonl --ms-input zho_Hans_7:jsonl:calib/data/lang_step3/zho_Hans_7.jsonl --ms-input zho_Hans_8:jsonl:calib/data/lang_step3/zho_Hans_8.jsonl --ms-input zho_Hans_9:jsonl:calib/data/lang_step3/zho_Hans_9.jsonl --ms-out calib/data/lang_step3/raw_2.json.part --ms-chunk 2048 -m /home/data/qwen4-compression/models/Qwen4-35B-A3B-GGUF/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf -ngl 999 -fa on -ot per_layer_token_embd=CPU -c 2048 -b 2048 -ub 512"
+	User time (seconds): 605.98
+	System time (seconds): 11.98
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:01.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14198580
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 5278543
+	Voluntary context switches: 176601
+	Involuntary context switches: 6603
+	Swaps: 0
+	File system inputs: 3536504
+	File system outputs: 206832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+끝: 2026-12-24 16:28:03 rc=0
+bfc50b66c060b549fdb900c806f5384dd9430c19a05288e141cecf5e8185f248  calib/data/lang_step3/raw_2.json
